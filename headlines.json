@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-07T09:44:01+00:00",
+ "generated_utc": "2026-12-07T11:20:25+00:00",
  "status": [
   {
    "name": "BBC",
@@ -41,7 +41,7 @@
    "topic": "fin",
    "url": "https://feeds.nos.nl/nosnieuwseconomie",
    "ok": true,
-   "items": 5
+   "items": 4
   },
   {
    "name": "NU.nl",
@@ -117,9 +117,8 @@
    "name": "Indian Express",
    "topic": "india",
    "url": "https://indianexpress.com/section/india/feed/",
-   "ok": false,
-   "items": 0,
-   "error": "HTTPError: HTTP Error 403: Forbidden"
+   "ok": true,
+   "items": 8
   },
   {
    "name": "Mint",
@@ -174,8 +173,9 @@
    "name": "Fierce Pharma",
    "topic": "health",
    "url": "https://www.fiercepharma.com/rss/xml",
-   "ok": true,
-   "items": 0
+   "ok": false,
+   "items": 0,
+   "error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
    "name": "Spaceflight Now",
@@ -187,11 +187,354 @@
  ],
  "items": [
   {
+   "source": "Mint",
+   "topic": "india",
+   "title": "Balochistan’s copper and gold reserves: How the Reko Diq attack threatens Pakistan’s mining ambitions",
+   "url": "https://www.livemint.com/news/world/balochistans-copper-and-gold-reserves-how-the-reko-diq-attack-threatens-pakistan-s-mining-ambitions-11796639732438.html",
+   "date": "2026-12-07T11:14:26+00:00"
+  },
+  {
+   "source": "Mint",
+   "topic": "india",
+   "title": "US may take longer to process H-1B, green card applications even after extra fees: What is changing? Check details",
+   "url": "https://www.livemint.com/news/world/us-may-take-longer-to-process-h-1b-green-card-applications-even-after-extra-fees-what-is-changing-check-details-11796636416221.html",
+   "date": "2026-12-07T11:13:26+00:00"
+  },
+  {
+   "source": "de Volkskrant",
+   "topic": "nl",
+   "title": "Alweer mistig en grijs: waarom eigenlijk al dat sombere weer?",
+   "url": "https://www.volkskrant.nl/wetenschap/alweer-mistig-en-grijs-waarom-eigenlijk-al-dat-sombere-weer~b4fa68f0/",
+   "date": "2026-12-07T11:09:57+00:00"
+  },
+  {
+   "source": "CNBC",
+   "topic": "fin",
+   "title": "China tested space weapon that can intercept missiles from orbit in 'first ever,' top U.S. official says",
+   "url": "https://www.cnbc.com/2026/12/07/space-weapons-china-test-orbit.html",
+   "date": "2026-12-07T11:08:31+00:00"
+  },
+  {
+   "source": "DW",
+   "topic": "geo",
+   "title": "Syria 2 years after Assad's ouster: Progress, but obstacles remain",
+   "url": "https://www.dw.com/en/syria-2-years-after-assad-s-ouster-progress-but-obstacles-remain/a-80143413?maca=en-rss-en-all-1573-rdf",
+   "date": "2026-12-07T11:07:00+00:00"
+  },
+  {
+   "source": "NOS",
+   "topic": "nl",
+   "title": "Meevaller voor bezitter thuisbatterij: geen dubbele belasting meer",
+   "url": "https://nos.nl/l/2642703",
+   "date": "2026-12-07T11:05:32+00:00"
+  },
+  {
+   "source": "Indian Express",
+   "topic": "india",
+   "title": "Vandalur Zoo releases footage of escaped tiger, search intensifies",
+   "url": "https://indianexpress.com/article/india/vandalur-zoo-escaped-tiger-t37-spotted-camera-cctv-footage-10994986/",
+   "date": "2026-12-07T11:02:15+00:00"
+  },
+  {
+   "source": "Politico Europe",
+   "topic": "geo",
+   "title": "UK signs upgraded free trade agreement with Switzerland",
+   "url": "https://www.politico.eu/article/uk-signs-upgraded-free-trade-agreement-with-switzerland/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+   "date": "2026-12-07T11:01:04+00:00"
+  },
+  {
+   "source": "Financial Times",
+   "topic": "fin",
+   "title": "Nvidia shares fall 4% in pre-market trading after delay to quarterly report",
+   "url": "https://www.ft.com/content/54af2c26-88e7-4e4a-8371-a02648bab32a?syn-25a6b1a6=1",
+   "date": "2026-12-07T11:01:03+00:00"
+  },
+  {
+   "source": "CNBC",
+   "topic": "fin",
+   "title": "Asset managers have bet big on the dollar. The surprise jobs miss could upend the trade",
+   "url": "https://www.cnbc.com/2026/12/07/dollar-rally-fed-jobs-report.html",
+   "date": "2026-12-07T11:01:00+00:00"
+  },
+  {
+   "source": "The Hindu",
+   "topic": "india",
+   "title": "Canada: Rupture and Reset in Ties with India",
+   "url": "https://www.thehindu.com/news/national/canada-rupture-and-reset-in-ties-with-india/article71786640.ece",
+   "date": "2026-12-07T11:00:50+00:00"
+  },
+  {
+   "source": "The Guardian",
+   "topic": "geo",
+   "title": "‘Black people are on the outskirts’: map project reveals racial segregation in Brazil",
+   "url": "https://www.theguardian.com/world/2026/dec/07/black-people-outskirts-map-project-reveals-racial-segregation-brazil",
+   "date": "2026-12-07T11:00:24+00:00"
+  },
+  {
+   "source": "Wired",
+   "topic": "tech",
+   "title": "ICE Admits It Paused Training That Top Officials Swore Under Oath Was Happening",
+   "url": "https://www.wired.com/story/ice-admits-it-paused-training-that-top-officials-swore-under-oath-was-happening/",
+   "date": "2026-12-07T11:00:00+00:00"
+  },
+  {
+   "source": "Wired",
+   "topic": "tech",
+   "title": "The Potential Case—Sorry, Cases—Against Jensen Huang",
+   "url": "https://www.wired.com/story/the-potential-case-sorry-cases-against-jensen-huang/",
+   "date": "2026-12-07T11:00:00+00:00"
+  },
+  {
+   "source": "Wired",
+   "topic": "tech",
+   "title": "The Best Portable CD Players (2026)",
+   "url": "https://www.wired.com/story/best-portable-cd-player/",
+   "date": "2026-12-07T11:00:00+00:00"
+  },
+  {
+   "source": "New Scientist",
+   "topic": "sci",
+   "title": "Blade Runner 2099 is the best science-fiction show of the year",
+   "url": "https://www.newscientist.com/article/2602613-blade-runner-2099-is-the-best-science-fiction-show-of-the-year/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+   "date": "2026-12-07T11:00:00+00:00"
+  },
+  {
+   "source": "NOS",
+   "topic": "nl",
+   "title": "Wiek van ruim 115 meter breekt af in windpark op de Noordzee",
+   "url": "https://nos.nl/l/2642701",
+   "date": "2026-12-07T10:57:18+00:00"
+  },
+  {
+   "source": "The Hindu",
+   "topic": "india",
+   "title": "Invest Telangana Global Summit in Hyderabad LIVE: Govt unveils new policies, 51 industrial parks",
+   "url": "https://www.thehindu.com/news/national/telangana/invest-telangana-global-summit-hyderabad-live-updates-december-7-2026/article71785729.ece",
+   "date": "2026-12-07T10:57:07+00:00"
+  },
+  {
+   "source": "The Hindu",
+   "topic": "india",
+   "title": "Supreme Court refuses to stay Madhya Pradesh HC order on OBC quota, issues notices to State on pleas",
+   "url": "https://www.thehindu.com/news/national/madhya-pradesh/supreme-court-refuses-to-stay-madhya-pradesh-hc-order-on-obc-quota-issues-notices-to-state-on-pleas/article71786624.ece",
+   "date": "2026-12-07T10:57:01+00:00"
+  },
+  {
+   "source": "The Hindu",
+   "topic": "india",
+   "title": "Will visit Ayodhya when Lord Ram calls me: Akhilesh Yadav",
+   "url": "https://www.thehindu.com/news/national/uttar-pradesh/will-visit-ayodhya-when-lord-ram-calls-me-akhilesh-yadav/article71786553.ece",
+   "date": "2026-12-07T10:55:40+00:00"
+  },
+  {
+   "source": "The Hindu",
+   "topic": "india",
+   "title": "West Bengal Assembly passes Bills to simplify investment clearances, decriminalise minor offences",
+   "url": "https://www.thehindu.com/news/national/west-bengal/west-bengal-assembly-session-updates-december-7-2026/article71786608.ece",
+   "date": "2026-12-07T10:55:16+00:00"
+  },
+  {
+   "source": "The Hindu",
+   "topic": "india",
+   "title": "Telangana to host next global investment summit in June 2027: CM Revanth Reddy",
+   "url": "https://www.thehindu.com/news/national/telangana/telangana-to-host-next-global-investment-summit-in-june-2027-cm-revanth-reddy/article71786564.ece",
+   "date": "2026-12-07T10:54:39+00:00"
+  },
+  {
+   "source": "The Hindu",
+   "topic": "india",
+   "title": "Candidates’ absence at UPPSC exam a ‘vote of no confidence’ in Yogi government: Rahul Gandhi",
+   "url": "https://www.thehindu.com/news/national/uttar-pradesh/candidates-absence-at-uppsc-exam-a-vote-of-no-confidence-in-yogi-government-rahul-gandhi/article71786128.ece",
+   "date": "2026-12-07T10:53:07+00:00"
+  },
+  {
+   "source": "NRC",
+   "topic": "nl",
+   "title": "Ook iconen moeten een keer stoppen, zelfs Ivo Niehe",
+   "url": "https://www.nrc.nl/nieuws/2026/12/07/ook-iconen-moeten-een-keer-stoppen-zelfs-ivo-niehe-a4943190",
+   "date": "2026-12-07T10:49:38+00:00"
+  },
+  {
+   "source": "BBC",
+   "topic": "geo",
+   "title": "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says",
+   "url": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-07T10:49:32+00:00"
+  },
+  {
+   "source": "NOS",
+   "topic": "nl",
+   "title": "Noodtoestand in Stille Oceaan en extreme hitte in Australië door 'super-El Niño'",
+   "url": "https://nos.nl/l/2642700",
+   "date": "2026-12-07T10:49:13+00:00"
+  },
+  {
+   "source": "The Hindu",
+   "topic": "india",
+   "title": "Allow gadgets in session, move to paperless legislature, members tell Karnataka’s Council Chairperson",
+   "url": "https://www.thehindu.com/news/national/karnataka/allow-gadgets-in-session-move-to-paperless-legislature-members-tell-karnatakas-council-chairperson/article71786478.ece",
+   "date": "2026-12-07T10:48:18+00:00"
+  },
+  {
+   "source": "BBC",
+   "topic": "tech",
+   "title": "OpenAI boss says US government wants closer ties with AI firms over security risks",
+   "url": "https://www.bbc.co.uk/news/articles/c60mdjxzvrero?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-07T10:47:52+00:00"
+  },
+  {
+   "source": "DW",
+   "topic": "geo",
+   "title": "Germany: 'White Tiger' online abuser gets over 9 years in jail",
+   "url": "https://www.dw.com/en/germany-white-tiger-online-abuser-gets-over-9-years-in-jail/a-80157407?maca=en-rss-en-all-1573-rdf",
+   "date": "2026-12-07T10:47:00+00:00"
+  },
+  {
+   "source": "NOS",
+   "topic": "nl",
+   "title": "Trouwen wordt mogelijk in Stonehenge, maar slechts beperkt en zeer prijzig",
+   "url": "https://nos.nl/l/2642698",
+   "date": "2026-12-07T10:42:44+00:00"
+  },
+  {
+   "source": "NU.nl",
+   "topic": "nl",
+   "title": "Femke Kok herstelt orde op 500 meter: 'Einde aan zegereeks was opluchting'",
+   "url": "https://www.nu.nl/schaatsen/6418994/femke-kok-herstelt-orde-op-500-meter-einde-aan-zegereeks-was-opluchting.html",
+   "date": "2026-12-07T10:41:40+00:00"
+  },
+  {
+   "source": "CNBC",
+   "topic": "fin",
+   "title": "Nasdaq futures fall as traders eye tech trade and wait for Fed rate decision: Live updates",
+   "url": "https://www.cnbc.com/2026/12/06/stock-market-today-live-updates.html",
+   "date": "2026-12-07T10:38:40+00:00"
+  },
+  {
+   "source": "Wired",
+   "topic": "tech",
+   "title": "Best Organic Mattresses (2026): Certified Nontoxic, Natural Sleep",
+   "url": "https://www.wired.com/story/the-best-organic-mattresses/",
+   "date": "2026-12-07T10:38:00+00:00"
+  },
+  {
+   "source": "Indian Express",
+   "topic": "india",
+   "title": "‘Misa changed disha’: Minister’s swipe at Tejashwi Yadav over marriage remark",
+   "url": "https://indianexpress.com/article/india/tejashwi-yadav-misa-bharti-shreyasi-singh-bihar-assembly-10995217/",
+   "date": "2026-12-07T10:36:51+00:00"
+  },
+  {
+   "source": "CNBC",
+   "topic": "fin",
+   "title": "Bezos' Blue Origin valued at roughly $140 billion after closing first outside funding round",
+   "url": "https://www.cnbc.com/2026/12/07/blue-origin-funding-round-valuation.html",
+   "date": "2026-12-07T10:30:01+00:00"
+  },
+  {
+   "source": "New Scientist",
+   "topic": "sci",
+   "title": "We can now hack cells’ secret control panel to fight disease in a whole new way",
+   "url": "https://www.newscientist.com/article/2601219-we-can-now-hack-cells-secret-control-panel-to-fight-disease-in-a-whole-new-way/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+   "date": "2026-12-07T10:30:00+00:00"
+  },
+  {
+   "source": "Al Jazeera",
+   "topic": "geo",
+   "title": "Thailand PM Anutin Charnvirakul faces no-confidence debate in parliament",
+   "url": "https://www.aljazeera.com/news/2026/12/7/thailand-pm-anutin-charnvirakul-faces-no-confidence-debate-in-parliament?traffic_source=rss",
+   "date": "2026-12-07T10:29:01+00:00"
+  },
+  {
+   "source": "CNBC",
+   "topic": "fin",
+   "title": "Binance co-CEO dismisses imminent quantum risk, says bitcoin is ‘near the bottom’",
+   "url": "https://www.cnbc.com/2026/12/07/binance-ceo-richard-teng-bitcoin-quantum.html",
+   "date": "2026-12-07T10:25:36+00:00"
+  },
+  {
+   "source": "NOS",
+   "topic": "nl",
+   "title": "OM looft beloning van 20.000 euro uit na dood van man (45) in Delfgauw in 2024",
+   "url": "https://nos.nl/l/2642696",
+   "date": "2026-12-07T10:24:12+00:00"
+  },
+  {
+   "source": "Al Jazeera",
+   "topic": "geo",
+   "title": "Who are the figures behind Gadi Eisenkot’s potential new Israeli gov’t?",
+   "url": "https://www.aljazeera.com/news/2026/12/7/who-are-the-figures-behind-gadi-eisenkots-potential-new-israeli-coalition?traffic_source=rss",
+   "date": "2026-12-07T10:19:08+00:00"
+  },
+  {
+   "source": "NU.nl",
+   "topic": "nl",
+   "title": "Waterstofleiding Maasvlakte raakte beschadigd bij graafwerkzaamheden",
+   "url": "https://www.nu.nl/binnenland/6419042/waterstofleiding-maasvlakte-raakte-beschadigd-bij-graafwerkzaamheden.html",
+   "date": "2026-12-07T10:14:38+00:00"
+  },
+  {
+   "source": "de Volkskrant",
+   "topic": "nl",
+   "title": "Rusland valt Oekraïense gasfabriek aan, zeker één dode",
+   "url": "https://www.volkskrant.nl/buitenland/rusland-valt-oekraiense-gasfabriek-aan-zeker-een-dode~b6fb5c65/",
+   "date": "2026-12-07T10:14:00+00:00"
+  },
+  {
+   "source": "NU.nl",
+   "topic": "nl",
+   "title": "Zaak Ruby Rose over vermeend seksueel misbruik door Katy Perry gesloten",
+   "url": "https://www.nu.nl/achterklap/6419037/zaak-ruby-rose-over-vermeend-seksueel-misbruik-door-katy-perry-gesloten.html",
+   "date": "2026-12-07T10:13:56+00:00"
+  },
+  {
+   "source": "Indian Express",
+   "topic": "india",
+   "title": "After joining hands on delimitation, Stalin’s ‘inappropriate’ jab at PM",
+   "url": "https://indianexpress.com/article/india/mk-stalin-criticises-pm-modi-thirupparankundram-lamp-remarks-calls-cm-vijay-mouna-samiyar-delimitation-10995187/",
+   "date": "2026-12-07T10:13:42+00:00"
+  },
+  {
+   "source": "NU.nl",
+   "topic": "nl",
+   "title": "Schoencadeaus van Lidl moeten retour omdat ze onveilig zijn",
+   "url": "https://www.nu.nl/economie/6419033/schoencadeaus-van-lidl-moeten-retour-omdat-ze-onveilig-zijn.html",
+   "date": "2026-12-07T10:08:47+00:00"
+  },
+  {
+   "source": "Politico Europe",
+   "topic": "geo",
+   "title": "Toulouse mayor will snub US Ambassador Kushner during visit",
+   "url": "https://www.politico.eu/article/france-toulouse-mayor-us-ambassador-jared-kushner-during-visit/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+   "date": "2026-12-07T10:06:36+00:00"
+  },
+  {
+   "source": "Al Jazeera",
+   "topic": "geo",
+   "title": "Israeli air strike in Gaza kills at least two Palestinians",
+   "url": "https://www.aljazeera.com/news/2026/12/7/israeli-air-strike-in-gaza-kills-at-least-two-palestinians?traffic_source=rss",
+   "date": "2026-12-07T10:02:39+00:00"
+  },
+  {
+   "source": "NU.nl",
+   "topic": "nl",
+   "title": "Oproep | Ben jij niet religieus opgevoed, maar ga je uit jezelf naar de kerk?",
+   "url": "https://www.nu.nl/vragenoproep/6418958/ben-jij-niet-religieus-opgevoed-maar-ga-je-uit-jezelf-naar-de-kerk.html",
+   "date": "2026-12-07T09:58:56+00:00"
+  },
+  {
+   "source": "Al Jazeera",
+   "topic": "geo",
+   "title": "Driver loses control of bus in Turkiye and veers off road",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/driver-loses-control-of-bus-in-turkiye-and-veers-off-road?traffic_source=rss",
+   "date": "2026-12-07T09:55:04+00:00"
+  },
+  {
    "source": "CNBC",
    "topic": "fin",
    "title": "CIA chief says Putin unlikely to end Ukraine war this winter as Zelenskyy urges U.S. rethink",
    "url": "https://www.cnbc.com/2026/12/07/putin-ukraine-peace-talks-ratcliffe.html",
-   "date": "2026-12-07T09:43:34+00:00"
+   "date": "2026-12-07T09:54:25+00:00"
   },
   {
    "source": "Al Jazeera",
@@ -208,17 +551,10 @@
    "date": "2026-12-07T09:36:15+00:00"
   },
   {
-   "source": "The Hindu",
-   "topic": "india",
-   "title": "Supreme Court notes Govt.’s new panel to review UGC diversity rules, declines to press for names",
-   "url": "https://www.thehindu.com/news/national/supreme-court-notes-govts-new-panel-to-review-ugc-diversity-rules-declines-to-press-for-names/article71786467.ece",
-   "date": "2026-12-07T09:35:33+00:00"
-  },
-  {
    "source": "DW",
    "topic": "geo",
-   "title": "Malaysia resumes search for missing flight MH370",
-   "url": "https://www.dw.com/en/malaysia-resumes-search-for-missing-flight-mh370/a-80155166?maca=en-rss-en-all-1573-rdf",
+   "title": "Malaysia confirms MH370 search has resumed",
+   "url": "https://www.dw.com/en/malaysia-confirms-mh370-search-has-resumed/a-80155166?maca=en-rss-en-all-1573-rdf",
    "date": "2026-12-07T09:35:00+00:00"
   },
   {
@@ -236,30 +572,9 @@
    "date": "2026-12-07T09:34:16+00:00"
   },
   {
-   "source": "The Hindu",
-   "topic": "india",
-   "title": "Rahul, Revanth attend wedding reception of YS Sharmila’s daughter",
-   "url": "https://www.thehindu.com/news/national/telangana/rahul-revanth-attend-reception-of-ys-sharmilas-daughter/article71781930.ece",
-   "date": "2026-12-07T09:33:57+00:00"
-  },
-  {
-   "source": "CNBC",
-   "topic": "fin",
-   "title": "‘Unfounded rumors’: Binance co-CEO dismisses imminent quantum risk as bitcoin rebounds",
-   "url": "https://www.cnbc.com/2026/12/07/binance-ceo-richard-teng-bitcoin-quantum.html",
-   "date": "2026-12-07T09:30:20+00:00"
-  },
-  {
-   "source": "The Hindu",
-   "topic": "india",
-   "title": "Why didn’t you register FIR against Deputy Speaker, Madras High Court asks Tiruchi police",
-   "url": "https://www.thehindu.com/news/national/tamil-nadu/why-didnt-you-register-fir-against-deputy-speaker-madras-high-court-asks-tiruchi-police/article71786092.ece",
-   "date": "2026-12-07T09:29:59+00:00"
-  },
-  {
    "source": "Mint",
    "topic": "india",
-   "title": "Chhattisgarh consumer panel finds PNB guilty of not transferring auctioned property; asked to refund  ₹74.5 lakh",
+   "title": "Chhattisgarh consumer panel finds PNB guilty of not transferring auctioned property; bank asked to refund  ₹74.5 lakh",
    "url": "https://www.livemint.com/news/india/chhattisgarh-consumer-panel-finds-pnb-guilty-of-not-transferring-auctioned-property-asked-to-refund-rs-74-5-lakh-11796635010225.html",
    "date": "2026-12-07T09:28:39+00:00"
   },
@@ -280,44 +595,23 @@
   {
    "source": "NU.nl",
    "topic": "nl",
-   "title": "In beeld | Prinses Amalia is vandaag 23 jaar geworden: zo zag haar 2026 eruit",
-   "url": "https://www.nu.nl/koningshuis/6419035/prinses-amalia-is-vandaag-23-jaar-geworden-zo-zag-haar-2026-eruit.html",
+   "title": "In beeld | Prinses Amalia viert 23e verjaardag: zo zag haar 2026 eruit",
+   "url": "https://www.nu.nl/koningshuis/6419035/prinses-amalia-viert-23e-verjaardag-zo-zag-haar-2026-eruit.html",
    "date": "2026-12-07T09:27:32+00:00"
   },
   {
-   "source": "The Hindu",
+   "source": "Indian Express",
    "topic": "india",
-   "title": "DRI Hyderabad unit secures second preventive detention of man",
-   "url": "https://www.thehindu.com/news/national/telangana/dri-hyderabad-unit-secures-second-preventive-detention-of-man/article71785939.ece",
-   "date": "2026-12-07T09:26:57+00:00"
+   "title": "‘Even tigers are escaping’: EPS jibe at Vijay’s Tamil Nadu government over jailbreaks",
+   "url": "https://indianexpress.com/article/india/even-tigers-are-escaping-eps-jibe-at-vijays-tamil-nadu-government-over-jailbreaks-10995111/",
+   "date": "2026-12-07T09:25:11+00:00"
   },
   {
-   "source": "The Hindu",
+   "source": "Indian Express",
    "topic": "india",
-   "title": "Manipur sexual violence: Supreme Court asks CBI to arrange interpreter for recording of third survivor's testimony",
-   "url": "https://www.thehindu.com/news/national/manipur/manipur-sexual-violence-supreme-court-asks-cbi-to-arrange-interpreter-for-recording-of-third-survivors-testimony/article71786418.ece",
-   "date": "2026-12-07T09:26:09+00:00"
-  },
-  {
-   "source": "The Hindu",
-   "topic": "india",
-   "title": "Writers must bear social responsibility, says D. S. Chougale",
-   "url": "https://www.thehindu.com/news/national/karnataka/writers-must-bear-social-responsibility-says-d-s-chougale/article71785713.ece",
-   "date": "2026-12-07T09:25:21+00:00"
-  },
-  {
-   "source": "The Hindu",
-   "topic": "india",
-   "title": "UP CM Adityanath claims he is cleaning up State’s scam ridden 'Munna Bhai' recruitment process",
-   "url": "https://www.thehindu.com/sci-tech/science/up-cm-adityanath-claims-he-is-cleaning-up-states-scam-ridden-munna-bhai-recruitment-process/article71786299.ece",
-   "date": "2026-12-07T09:25:16+00:00"
-  },
-  {
-   "source": "The Hindu",
-   "topic": "india",
-   "title": "Andhra Deputy CM Pawan Kalyan asks Telangana to put Telugu interests above party on delimitation Bill",
-   "url": "https://www.thehindu.com/news/national/andhra-pradesh/andhra-deputy-cm-pawan-kalyan-asks-telangana-to-put-telugu-interests-above-party-on-delimitation-bill/article71786087.ece",
-   "date": "2026-12-07T09:25:01+00:00"
+   "title": "Scooter stolen, BJP MLA walks to Madhya Pradesh Assembly. His advice: ‘Don’t think it can’t happen to you’",
+   "url": "https://indianexpress.com/article/india/mp-bjp-mla-pritam-lodhi-walks-to-assembly-stolen-scooter-winter-session-10995113/",
+   "date": "2026-12-07T09:21:14+00:00"
   },
   {
    "source": "Al Jazeera",
@@ -325,6 +619,13 @@
    "title": "FIFA facing ‘moral crisis’, says presidential challenger Philippe Diallo",
    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/fifa-facing-moral-crisis-says-presidential-challenger-philippe-diallo?traffic_source=rss",
    "date": "2026-12-07T09:20:22+00:00"
+  },
+  {
+   "source": "Financial Times",
+   "topic": "fin",
+   "title": "China touts stealth fighters and humanoid robots at Zhuhai air show",
+   "url": "https://www.ft.com/content/a0fe7fae-3a7a-45b3-ac22-cae3a2c074e6?syn-25a6b1a6=1",
+   "date": "2026-12-07T09:17:32+00:00"
   },
   {
    "source": "Al Jazeera",
@@ -348,16 +649,9 @@
    "date": "2026-12-07T09:12:43+00:00"
   },
   {
-   "source": "Al Jazeera",
-   "topic": "geo",
-   "title": "Nepal flood survivors wait for aid as winter sets in",
-   "url": "https://www.aljazeera.com/news/2026/12/7/nepal-flood-survivors-wait-for-aid-as-winter-sets-in?traffic_source=rss",
-   "date": "2026-12-07T09:12:26+00:00"
-  },
-  {
    "source": "NOS",
    "topic": "nl",
-   "title": "Affakkelen waterstof op Maasvlakte duurt mogelijk dagen, nachtploegen zitten vast",
+   "title": "Waterstofleiding Maasvlakte beschadigd bij graafwerkzaamheden, nachtploegen kunnen niet weg",
    "url": "https://nos.nl/l/2642689",
    "date": "2026-12-07T09:11:40+00:00"
   },
@@ -397,18 +691,18 @@
    "date": "2026-12-07T08:56:00+00:00"
   },
   {
-   "source": "Al Jazeera",
-   "topic": "geo",
-   "title": "HRW accuses UAE of training Colombian fighters in Sudan: What we know",
-   "url": "https://www.aljazeera.com/news/2026/12/7/hrw-accuses-uae-of-training-colombian-fighters-in-sudan-what-we-know?traffic_source=rss",
-   "date": "2026-12-07T08:53:59+00:00"
+   "source": "Indian Express",
+   "topic": "india",
+   "title": "India hits back after Pakistan comments on Babri demolition anniversary",
+   "url": "https://indianexpress.com/article/india/ministry-of-external-affairs-rejects-pakistan-babri-remarks-india-minorities-10995080/",
+   "date": "2026-12-07T08:51:00+00:00"
   },
   {
-   "source": "Al Jazeera",
-   "topic": "geo",
-   "title": "‘Eisenkot’s new government will be more stable than people think’",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/eisenkots-new-government-will-be-more-stable-than-people?traffic_source=rss",
-   "date": "2026-12-07T08:51:35+00:00"
+   "source": "Indian Express",
+   "topic": "india",
+   "title": "Train connectivity in Nagaland: Indian Railways targets 2029 completion of Dimapur-Kohima new line",
+   "url": "https://indianexpress.com/article/india/dimapur-kohima-railway-line-project-completion-2029-10995040/",
+   "date": "2026-12-07T08:50:25+00:00"
   },
   {
    "source": "Politico Europe",
@@ -453,13 +747,6 @@
    "date": "2026-12-07T08:37:10+00:00"
   },
   {
-   "source": "NOS",
-   "topic": "nl",
-   "title": "Nieuwe zoektocht in Indische Oceaan naar verdwenen vlucht MH370",
-   "url": "https://nos.nl/l/2642680",
-   "date": "2026-12-07T08:36:09+00:00"
-  },
-  {
    "source": "NU.nl",
    "topic": "nl",
    "title": "Volop lof in het buitenland voor 'Mad Max' Verstappen: 'Een van de besten ooit'",
@@ -467,18 +754,18 @@
    "date": "2026-12-07T08:33:38+00:00"
   },
   {
+   "source": "Indian Express",
+   "topic": "india",
+   "title": "Watch: Madhya Pradesh BJP MLA walks to assembly after scooty stolen from home",
+   "url": "https://indianexpress.com/article/india/watch-madhya-pradesh-bjp-mla-pritam-lodhi-walks-assembly-scooty-stolen-bhopal-video-10994975/",
+   "date": "2026-12-07T08:33:09+00:00"
+  },
+  {
    "source": "Politico Europe",
    "topic": "geo",
    "title": "The owl has landed: Europe’s new bank chief is no Draghi or Lagarde",
    "url": "https://www.politico.eu/article/pablo-hernandez-de-cos-new-european-central-bank-president/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
    "date": "2026-12-07T08:31:15+00:00"
-  },
-  {
-   "source": "NU.nl",
-   "topic": "nl",
-   "title": "Deel van leraren worstelt met opkomst van AI: 'Nooit van Claude gehoord'",
-   "url": "https://www.nu.nl/binnenland/6418972/deel-van-leraren-worstelt-met-opkomst-van-ai-nooit-van-claude-gehoord.html",
-   "date": "2026-12-07T08:30:20+00:00"
   },
   {
    "source": "Mint",
@@ -502,39 +789,11 @@
    "date": "2026-12-07T08:24:07+00:00"
   },
   {
-   "source": "NU.nl",
-   "topic": "nl",
-   "title": "10cc-zanger en -drummer en videoclippionier Kevin Godley (81) overleden",
-   "url": "https://www.nu.nl/achterklap/6419029/10cc-zanger-en-drummer-en-videoclippionier-kevin-godley-81-overleden.html",
-   "date": "2026-12-07T08:14:15+00:00"
-  },
-  {
-   "source": "CNBC",
-   "topic": "fin",
-   "title": "Nasdaq futures fall as traders eye tech trade and wait for Fed rate decision: Live updates",
-   "url": "https://www.cnbc.com/2026/12/06/stock-market-today-live-updates.html",
-   "date": "2026-12-07T08:12:19+00:00"
-  },
-  {
-   "source": "Al Jazeera",
-   "topic": "geo",
-   "title": "US military attacks LPG tanker in Gulf of Oman",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/us-military-attacks-lpg-tanker-in-gulf-of-oman?traffic_source=rss",
-   "date": "2026-12-07T08:07:35+00:00"
-  },
-  {
    "source": "The Guardian",
    "topic": "clim",
    "title": "Deep cuts to home battery program could affect 430,000 Australian households, modelling shows",
    "url": "https://www.theguardian.com/environment/2026/dec/07/cheaper-home-batteries-program-cuts-energy-bills-australia-mid-year-budget",
    "date": "2026-12-07T08:01:07+00:00"
-  },
-  {
-   "source": "NU.nl",
-   "topic": "nl",
-   "title": "Video | Meghan Markle schiet bijna vol door kerstboodschap van kinderen: 'Ho, ho, ho'",
-   "url": "https://www.nu.nl/332980/video/meghan-markle-schiet-bijna-vol-door-kerstboodschap-van-kinderen-ho-ho-ho.html",
-   "date": "2026-12-07T07:58:30+00:00"
   },
   {
    "source": "Mint",
@@ -551,20 +810,6 @@
    "date": "2026-12-07T07:55:38+00:00"
   },
   {
-   "source": "NOS",
-   "topic": "nl",
-   "title": "Vliegtuigje dat flyers boven Cuba uitstrooide vermist na noodlanding in Florida",
-   "url": "https://nos.nl/l/2642671",
-   "date": "2026-12-07T07:52:40+00:00"
-  },
-  {
-   "source": "NU.nl",
-   "topic": "nl",
-   "title": "Zoektocht naar op mysterieuze wijze verdwenen vlucht MH370 weer hervat",
-   "url": "https://www.nu.nl/buitenland/6419024/zoektocht-naar-op-mysterieuze-wijze-verdwenen-vlucht-mh370-weer-hervat.html",
-   "date": "2026-12-07T07:42:14+00:00"
-  },
-  {
    "source": "BBC",
    "topic": "geo",
    "title": "Zelensky warns UK that Russia 'hates you'",
@@ -572,25 +817,11 @@
    "date": "2026-12-07T07:41:57+00:00"
   },
   {
-   "source": "NU.nl",
-   "topic": "nl",
-   "title": "20.000 euro voor gouden tip over man die overleed in brandende bestelbus",
-   "url": "https://www.nu.nl/misdaad/6419025/20000-euro-voor-gouden-tip-over-man-die-overleed-in-brandende-bestelbus.html",
-   "date": "2026-12-07T07:41:56+00:00"
-  },
-  {
    "source": "BBC",
    "topic": "geo",
-   "title": "Search for missing MH370 plane resumes as families cling to hope for answers",
+   "title": "Search for MH370 plane which vanished 12 years ago resumes as families cling to hope",
    "url": "https://www.bbc.co.uk/news/articles/cmz9d05ypvzqo?at_medium=RSS&at_campaign=rss",
    "date": "2026-12-07T07:39:15+00:00"
-  },
-  {
-   "source": "Mint",
-   "topic": "india",
-   "title": "Sunil Kumar takes over as ONGC chairman",
-   "url": "https://www.livemint.com/news/sunil-kumar-takes-over-as-ongc-chairman-11796627026220.html",
-   "date": "2026-12-07T07:37:53+00:00"
   },
   {
    "source": "de Volkskrant",
@@ -607,32 +838,18 @@
    "date": "2026-12-07T07:00:00+00:00"
   },
   {
-   "source": "NOS",
+   "source": "NRC",
    "topic": "nl",
-   "title": "10cc-zanger en baanbrekend videoclipmaker Kevin Godley (81) overleden",
-   "url": "https://nos.nl/l/2642667",
-   "date": "2026-12-07T06:58:21+00:00"
+   "title": "Maasvlakte volledig afgesloten vanwege grote onzichtbare waterstofbrand, waterstofleiding beschadigd",
+   "url": "https://www.nrc.nl/nieuws/2026/12/07/maasvlakte-volledig-afgesloten-vanwege-grote-onzichtbare-waterstofbrand-rijkswaterstaat-verwacht-grote-verkeershinder-a4943165",
+   "date": "2026-12-07T06:24:28+00:00"
   },
   {
    "source": "CNBC",
    "topic": "fin",
-   "title": "China has the world’s highest carbon emissions. It’s also the world's biggest exporter of green technology — by miles",
-   "url": "https://www.cnbc.com/2026/12/05/china-clean-tech-exports-carbon-emissions.html",
-   "date": "2026-12-07T06:47:44+00:00"
-  },
-  {
-   "source": "Mint",
-   "topic": "india",
-   "title": "Anand Mahindra wants tourists to look beyond Jaipur, Udaipur and Jaisalmer; says Kota deserves a spot on Rajasthan's map",
-   "url": "https://www.livemint.com/news/trends/anand-mahindra-wants-tourists-to-look-beyond-jaipur-udaipur-and-jaisalmer-says-kota-deserves-a-spot-on-rajasthans-map-11796625453611.html",
-   "date": "2026-12-07T06:47:25+00:00"
-  },
-  {
-   "source": "NRC",
-   "topic": "nl",
-   "title": "Maasvlakte volledig afgesloten vanwege grote onzichtbare waterstofbrand, waterstof wordt ‘gecontroleerd afgefakkeld’",
-   "url": "https://www.nrc.nl/nieuws/2026/12/07/maasvlakte-volledig-afgesloten-vanwege-grote-onzichtbare-waterstofbrand-rijkswaterstaat-verwacht-grote-verkeershinder-a4943165",
-   "date": "2026-12-07T06:24:28+00:00"
+   "title": "Elon Musk’s ‘solar tool shop’ deal could push SpaceX supplier 249% higher, Deutsche Bank says",
+   "url": "https://www.cnbc.com/2026/12/07/singulus-spacex-solar-deutsche.html",
+   "date": "2026-12-07T06:10:11+00:00"
   },
   {
    "source": "The Guardian",
@@ -642,11 +859,11 @@
    "date": "2026-12-07T05:58:28+00:00"
   },
   {
-   "source": "NOS",
-   "topic": "nl",
-   "title": "Wekdienst 7/12: Laatste onthulling na renovatie Notre Dame • Mona Keijzer lanceert partij",
-   "url": "https://nos.nl/l/2642659",
-   "date": "2026-12-07T05:24:41+00:00"
+   "source": "CNBC",
+   "topic": "fin",
+   "title": "TikTok's $300 million settlement reportedly used for Trump's D.C. makeover, NYT says",
+   "url": "https://www.cnbc.com/2026/12/07/tiktok-settlement-trump-dc-makeover.html",
+   "date": "2026-12-07T05:49:05+00:00"
   },
   {
    "source": "Politico Europe",
@@ -672,13 +889,6 @@
   {
    "source": "Financial Times",
    "topic": "fin",
-   "title": "UK will finally scrap paper shares next year in digital transformation",
-   "url": "https://www.ft.com/content/3af02ff4-2e0f-4468-8686-d31a0c927d39?syn-25a6b1a6=1",
-   "date": "2026-12-07T05:00:24+00:00"
-  },
-  {
-   "source": "Financial Times",
-   "topic": "fin",
    "title": "Greg Brockman: OpenAI’s leader-in-waiting",
    "url": "https://www.ft.com/content/e75dabaf-1e94-41b7-8d85-8e10d5e69cf8?syn-25a6b1a6=1",
    "date": "2026-12-07T05:00:15+00:00"
@@ -689,20 +899,6 @@
    "title": "The bond yield that rules the world",
    "url": "https://www.ft.com/content/1d222396-7af9-45f5-a2b7-92e50b906f67?syn-25a6b1a6=1",
    "date": "2026-12-07T05:00:06+00:00"
-  },
-  {
-   "source": "Financial Times",
-   "topic": "fin",
-   "title": "Russia’s A7 payments group met senior Ghanaians over gold-for-oil deal",
-   "url": "https://www.ft.com/content/c6cc10a7-b5c6-40ed-ab3d-a83438241730?syn-25a6b1a6=1",
-   "date": "2026-12-07T05:00:06+00:00"
-  },
-  {
-   "source": "CNBC",
-   "topic": "fin",
-   "title": "Wall Street is no longer going to sleep. What does that mean for global investors?",
-   "url": "https://www.cnbc.com/2026/12/07/nasdaq-nyse-arca-23-5-trading-impact.html",
-   "date": "2026-12-07T04:36:05+00:00"
   },
   {
    "source": "Politico Europe",
@@ -726,41 +922,6 @@
    "date": "2026-12-07T04:00:35+00:00"
   },
   {
-   "source": "de Volkskrant",
-   "topic": "nl",
-   "title": "Omringd door conservatieve denkers mikt Mona Keijzer op de verweesde radicaal-rechtse kiezer",
-   "url": "https://www.volkskrant.nl/politiek/omringd-door-conservatieve-denkers-mikt-mona-keijzer-op-de-verweesde-radicaal-rechtse-kiezer~b4e5a9df/",
-   "date": "2026-12-07T04:00:00+00:00"
-  },
-  {
-   "source": "Politico Europe",
-   "topic": "geo",
-   "title": "Microsoft enabling ‘large-scale’ surveillance of Palestinians via Dutch data center, complaint claims",
-   "url": "https://www.politico.eu/article/microsoft-israel-palestinian-surveillance-data-netherlands/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-   "date": "2026-12-07T03:00:00+00:00"
-  },
-  {
-   "source": "Politico Europe",
-   "topic": "geo",
-   "title": "Inside the German far right’s plan to take real power and humiliate Merz",
-   "url": "https://www.politico.eu/article/inside-german-far-right-plan-to-take-power-humiliate-merz/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-   "date": "2026-12-07T03:00:00+00:00"
-  },
-  {
-   "source": "CNBC",
-   "topic": "fin",
-   "title": "U.S. says it disabled tanker trying to run Iran blockade as Hormuz talks stall",
-   "url": "https://www.cnbc.com/2026/12/07/iran-trump-war-hormuz-oil.html",
-   "date": "2026-12-07T02:47:29+00:00"
-  },
-  {
-   "source": "NOS",
-   "topic": "nl",
-   "title": "Maasvlakte dicht om lastige brand in waterstofleiding, nog urenlang overlast",
-   "url": "https://nos.nl/l/2642655",
-   "date": "2026-12-07T02:37:32+00:00"
-  },
-  {
    "source": "DW",
    "topic": "geo",
    "title": "US military kills 2 in Caribbean boat strike",
@@ -773,20 +934,6 @@
    "title": "Trump reportedly used TikTok settlement to fund DC arch and ballroom projects",
    "url": "https://www.theverge.com/policy/1051105/trump-tiktok-settlement-fund-dc-makeover",
    "date": "2026-12-07T01:05:21+00:00"
-  },
-  {
-   "source": "CNBC",
-   "topic": "fin",
-   "title": "China’s $3 trillion succession-planning test for Beijing’s ‘common prosperity’",
-   "url": "https://www.cnbc.com/2026/12/07/china-wealth-succession-common-prosperity.html",
-   "date": "2026-12-07T00:52:54+00:00"
-  },
-  {
-   "source": "BBC",
-   "topic": "geo",
-   "title": "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says",
-   "url": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-07T00:45:21+00:00"
   },
   {
    "source": "BBC",
@@ -824,20 +971,6 @@
    "date": "2026-12-07T00:00:03+00:00"
   },
   {
-   "source": "NRC",
-   "topic": "nl",
-   "title": "Woordzoeker",
-   "url": "https://www.nrc.nl/puzzels/woordzoeker/2026/12/07/",
-   "date": "2026-12-07T00:00:03+00:00"
-  },
-  {
-   "source": "de Volkskrant",
-   "topic": "nl",
-   "title": "Nieuwe Oekraïense legerchef: aantal dode en vermiste soldaten met kwart gedaald sinds zijn aantreden",
-   "url": "https://www.volkskrant.nl/buitenland/nieuwe-oekraiense-legerchef-aantal-dode-en-vermiste-soldaten-met-kwart-gedaald-sinds-zijn-aantreden~b1338fef6/",
-   "date": "2026-12-06T23:50:00+00:00"
-  },
-  {
    "source": "DW",
    "topic": "geo",
    "title": "US F-16 downed near Iran mistakenly targeted by own side, US says",
@@ -864,20 +997,6 @@
    "title": "Aerials show tornado destruction in Arkansas as severe weather hits southern US – video",
    "url": "https://www.theguardian.com/us-news/video/2026/dec/06/aerial-footage-arkansas-tornado-storms-south",
    "date": "2026-12-06T19:50:59+00:00"
-  },
-  {
-   "source": "DW",
-   "topic": "geo",
-   "title": "Gadi Eisenkot: A former IDF general and Israel's next prime minister",
-   "url": "https://www.dw.com/en/gadi-eisenkot-a-former-idf-general-and-israel-s-next-prime-minister/a-80119153?maca=en-rss-en-all-1573-rdf",
-   "date": "2026-12-06T19:30:00+00:00"
-  },
-  {
-   "source": "DW",
-   "topic": "geo",
-   "title": "Israel: Gadi Eisenkot tells president he can form government",
-   "url": "https://www.dw.com/en/israel-gadi-eisenkot-tells-president-he-can-form-government/a-80110414?maca=en-rss-en-all-1573-rdf",
-   "date": "2026-12-06T19:20:00+00:00"
   },
   {
    "source": "The Verge",
@@ -950,13 +1069,6 @@
    "date": "2026-12-06T15:00:57+00:00"
   },
   {
-   "source": "CNBC",
-   "topic": "fin",
-   "title": "U.S. stock exchanges begin 23/5 trading, moving ever closer to continuous equity market",
-   "url": "https://www.cnbc.com/2026/12/06/nasdaq-nyse-arca-23-5-trading.html",
-   "date": "2026-12-06T14:19:33+00:00"
-  },
-  {
    "source": "The Guardian",
    "topic": "geo",
    "title": "Australia lags behind Asian trading partners in electrification, report finds",
@@ -1027,13 +1139,6 @@
    "date": "2026-12-06T10:17:43+00:00"
   },
   {
-   "source": "Wired",
-   "topic": "tech",
-   "title": "A Few Questions for the Guy Who Went Snorkeling in a Home Depot Retention Pond",
-   "url": "https://www.wired.com/story/a-few-questions-for-the-guy-who-went-snorkeling-in-a-home-depot-retention-pond/",
-   "date": "2026-12-06T10:00:00+00:00"
-  },
-  {
    "source": "The Verge",
    "topic": "tech",
    "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
@@ -1069,32 +1174,11 @@
    "date": "2026-12-05T13:01:34+00:00"
   },
   {
-   "source": "Wired",
-   "topic": "tech",
-   "title": "Vagueposting Is Fueling AI-Related Encryption Panic",
-   "url": "https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic/",
-   "date": "2026-12-05T13:00:00+00:00"
-  },
-  {
    "source": "Ars Technica",
    "topic": "tech",
    "title": "How TikTok turns teenage insecurity into an algorithmic rabbit hole",
    "url": "https://arstechnica.com/tech-policy/2026/12/tiktok-pushed-looksmaxxing-self-harm-videos-to-fake-teen-accounts/",
    "date": "2026-12-05T12:00:40+00:00"
-  },
-  {
-   "source": "Wired",
-   "topic": "tech",
-   "title": "Scientists Found the Universe’s Oldest ‘Little Red Dot’ Yet. They Still Don’t Know What It Is",
-   "url": "https://www.wired.com/story/scientists-found-the-universes-oldest-little-red-dot-yet-they-still-dont-know-what-it-is/",
-   "date": "2026-12-05T12:00:00+00:00"
-  },
-  {
-   "source": "Wired",
-   "topic": "tech",
-   "title": "Dyson’s Leaking CameraJet Toothbrush Is Back, and We Now Know Why It Failed",
-   "url": "https://www.wired.com/story/dyson-leaking-camerajet-toothbrush-is-back-and-we-now-know-why-it-failed/",
-   "date": "2026-12-05T11:30:00+00:00"
   },
   {
    "source": "BBC",
@@ -1113,8 +1197,8 @@
   {
    "source": "NU.nl",
    "topic": "tech",
-   "title": "YouTube betaalt niet langer voor muziek die volledig door AI is gemaakt",
-   "url": "https://www.nu.nl/tech/6418865/youtube-betaalt-niet-langer-voor-muziek-die-volledig-door-ai-is-gemaakt.html",
+   "title": "YouTube gaat niet langer betalen voor muziek die volledig door AI is gemaakt",
+   "url": "https://www.nu.nl/tech/6418865/youtube-gaat-niet-langer-betalen-voor-muziek-die-volledig-door-ai-is-gemaakt.html",
    "date": "2026-12-05T08:35:47+00:00"
   },
   {
@@ -1165,13 +1249,6 @@
    "title": "SpaceX launches Canadian radar-imaging satellites from Cape Canaveral",
    "url": "https://spaceflightnow.com/2026/12/04/spacex-launches-canadian-radar-imaging-satellites-from-cape-canaveral/",
    "date": "2026-12-04T21:48:47+00:00"
-  },
-  {
-   "source": "BBC",
-   "topic": "tech",
-   "title": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
-   "url": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-04T21:14:42+00:00"
   },
   {
    "source": "Ars Technica",
@@ -1267,16 +1344,9 @@
   {
    "source": "New Scientist",
    "topic": "sci",
-   "title": "OpenAI solved a huge problem in computer science and didn’t even notice",
+   "title": "OpenAI solved a huge problem in computer science and didn’t say anything",
    "url": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
    "date": "2026-12-04T14:00:00+00:00"
-  },
-  {
-   "source": "The Guardian",
-   "topic": "geo",
-   "title": "‘A dark chapter in our history’: France returns remains of six Indigenous people kept in ‘human zoo’",
-   "url": "https://www.theguardian.com/world/2026/dec/04/france-returns-remains-indigenous-people-human-zoo-paris",
-   "date": "2026-12-04T13:55:17+00:00"
   },
   {
    "source": "The Guardian",
@@ -1305,27 +1375,6 @@
    "title": "Republicans attack climate program teaching judges about ties to fossil fuels",
    "url": "https://www.theguardian.com/us-news/2026/dec/04/republicans-attack-climate-science-us-courts-fossil-fuels",
    "date": "2026-12-04T12:30:52+00:00"
-  },
-  {
-   "source": "New Scientist",
-   "topic": "sci",
-   "title": "Hydrogen planes could avoid contrails as well as CO2 emissions",
-   "url": "https://www.newscientist.com/article/2602242-hydrogen-planes-could-avoid-contrails-as-well-as-co2-emissions/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-   "date": "2026-12-04T12:00:00+00:00"
-  },
-  {
-   "source": "NOS",
-   "topic": "fin",
-   "title": "Gerechtshof moet tariefverhogingen van Vattenfall opnieuw beoordelen",
-   "url": "https://nos.nl/l/2642215",
-   "date": "2026-12-04T10:18:33+00:00"
-  },
-  {
-   "source": "New Scientist",
-   "topic": "sci",
-   "title": "Brain benefits of exercise could be transferred in a blood sample",
-   "url": "https://www.newscientist.com/article/2602321-brain-benefits-of-exercise-could-be-transferred-in-a-blood-sample/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-   "date": "2026-12-04T10:00:00+00:00"
   }
  ]
 }
