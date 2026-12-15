@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-15T21:31:32+00:00",
+ "generated_utc": "2026-12-15T22:55:17+00:00",
  "status": [
   {
    "name": "BBC",
@@ -117,9 +117,8 @@
    "name": "Indian Express",
    "topic": "india",
    "url": "https://indianexpress.com/section/india/feed/",
-   "ok": false,
-   "items": 0,
-   "error": "HTTPError: HTTP Error 403: Forbidden"
+   "ok": true,
+   "items": 8
   },
   {
    "name": "Mint",
@@ -188,6 +187,174 @@
  ],
  "items": [
   {
+   "source": "Mint",
+   "topic": "india",
+   "title": "US Computer Exports to Southeast Asia Surged Before Latest Curbs",
+   "url": "https://www.livemint.com/news/us-news/us-computer-exports-to-southeast-asia-surged-before-latest-curbs-11797374975304.html",
+   "date": "2026-12-15T22:49:34+00:00"
+  },
+  {
+   "source": "Al Jazeera",
+   "topic": "geo",
+   "title": "What is TRIPP, the Asia-Europe trade corridor Trump expanded at the G20?",
+   "url": "https://www.aljazeera.com/news/2026/12/15/what-is-tripp-the-asia-europe-trade-corridor-trump-expanded-at-the-g20?traffic_source=rss",
+   "date": "2026-12-15T22:40:47+00:00"
+  },
+  {
+   "source": "Financial Times",
+   "topic": "fin",
+   "title": "Border patrol agent charged with murder over Minneapolis shooting",
+   "url": "https://www.ft.com/content/601d7694-6e50-46d6-9169-c0555e30a5d2?syn-25a6b1a6=1",
+   "date": "2026-12-15T22:34:46+00:00"
+  },
+  {
+   "source": "NU.nl",
+   "topic": "nl",
+   "title": "Stunt op WK darts: Jonny Clayton uitgeschakeld door nummer 84 van de wereld",
+   "url": "https://www.nu.nl/darts/6420009/stunt-op-wk-darts-jonny-clayton-uitgeschakeld-door-nummer-84-van-de-wereld.html",
+   "date": "2026-12-15T22:33:46+00:00"
+  },
+  {
+   "source": "NOS",
+   "topic": "nl",
+   "title": "Agent die in Minneapolis Alex Pretti doodschoot aangeklaagd voor moord",
+   "url": "https://nos.nl/l/2644093",
+   "date": "2026-12-15T22:28:19+00:00"
+  },
+  {
+   "source": "NU.nl",
+   "topic": "nl",
+   "title": "Slachtoffer van steekpartij op Dordtse school woonde in pleeggezin",
+   "url": "https://www.nu.nl/binnenland/6420003/slachtoffer-van-steekpartij-op-dordtse-school-woonde-in-pleeggezin.html",
+   "date": "2026-12-15T22:25:39+00:00"
+  },
+  {
+   "source": "CNBC",
+   "topic": "fin",
+   "title": "Kalshi asks Supreme Court to send rulings on sports contracts back to appeals courts",
+   "url": "https://www.cnbc.com/2026/12/15/kalshi-asks-supreme-court-to-send-rulings-on-sports-contracts-back-to-appeals-courts.html",
+   "date": "2026-12-15T22:25:03+00:00"
+  },
+  {
+   "source": "Al Jazeera",
+   "topic": "geo",
+   "title": "Trump says Erdogan’s Turkiye to finally get F-35s. What changed at G20?",
+   "url": "https://www.aljazeera.com/news/2026/12/15/trump-says-erdogans-turkiye-to-finally-get-f-35s-what-changed-at-g20?traffic_source=rss",
+   "date": "2026-12-15T22:23:41+00:00"
+  },
+  {
+   "source": "NOS",
+   "topic": "nl",
+   "title": "Britse oorlogsveteraan (101) die meevocht bij Operatie Market Garden overleden",
+   "url": "https://nos.nl/l/2644092",
+   "date": "2026-12-15T22:18:17+00:00"
+  },
+  {
+   "source": "CNBC",
+   "topic": "fin",
+   "title": "UnitedHealth issues mixed 2027 outlook as it works on turnaround",
+   "url": "https://www.cnbc.com/2026/12/15/unitedhealth-2027-financial-outlook.html",
+   "date": "2026-12-15T22:17:06+00:00"
+  },
+  {
+   "source": "CNBC",
+   "topic": "fin",
+   "title": "SEC gives WisdomTree 'no-action' blessing for tokenization of core U.S. stock market index ETF",
+   "url": "https://www.cnbc.com/2026/12/15/wisdomtree-tokenized-etf-sec-no-action-letter.html",
+   "date": "2026-12-15T22:12:47+00:00"
+  },
+  {
+   "source": "The Guardian",
+   "topic": "clim",
+   "title": "Lisa’s children played in the dirt near a proposed NSW mine. She’s ‘blown away’ with relief the project has been rejected",
+   "url": "https://www.theguardian.com/australia-news/2026/dec/15/comminity-relief-nsw-mine-bowdens-silver-project-near-mudgee-rejected-health-effects",
+   "date": "2026-12-15T22:06:06+00:00"
+  },
+  {
+   "source": "DW",
+   "topic": "geo",
+   "title": "Germany: Success of AfD puts democracy to the test",
+   "url": "https://www.dw.com/en/germany-success-of-afd-puts-democracy-to-the-test/a-80229498?maca=en-rss-en-all-1573-rdf",
+   "date": "2026-12-15T22:06:00+00:00"
+  },
+  {
+   "source": "The Hindu",
+   "topic": "india",
+   "title": "Bengal mine explosion HIGHLIGHTS: Army joins rescue operations at Asansol coal mine accident site; death toll rises to five",
+   "url": "https://www.thehindu.com/news/national/west-bengal/west-bengal-asansol-coal-mine-explosion-workers-trapped-rescue-operations-live-updates-december-15-2026/article71816419.ece",
+   "date": "2026-12-15T22:04:31+00:00"
+  },
+  {
+   "source": "Al Jazeera",
+   "topic": "geo",
+   "title": "US immigration agent who shot Alex Pretti charged with second-degree murder",
+   "url": "https://www.aljazeera.com/news/2026/12/15/us-immigration-agent-who-shot-alex-pretti-charged-with-second-degree-murder?traffic_source=rss",
+   "date": "2026-12-15T22:03:24+00:00"
+  },
+  {
+   "source": "Al Jazeera",
+   "topic": "geo",
+   "title": "Residents return to wrecked homes after deadly Serbia factory blast",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/residents-return-to-wrecked-homes-after-deadly-serbia-factory-blast?traffic_source=rss",
+   "date": "2026-12-15T22:00:42+00:00"
+  },
+  {
+   "source": "NOS",
+   "topic": "nl",
+   "title": "Britse premier in verlegenheid door uitlekken memo van ambassadeur in VS",
+   "url": "https://nos.nl/l/2644091",
+   "date": "2026-12-15T22:00:05+00:00"
+  },
+  {
+   "source": "CNBC",
+   "topic": "fin",
+   "title": "People from all walks of life are using AI more than ever before, CNBC survey finds",
+   "url": "https://www.cnbc.com/2026/12/15/ai-usage-survey.html",
+   "date": "2026-12-15T21:48:51+00:00"
+  },
+  {
+   "source": "CNBC",
+   "topic": "fin",
+   "title": "H&R Block to pay $5 million in refunds in free tax filing settlement",
+   "url": "https://www.cnbc.com/2026/12/15/hr-block-free-tax-filing-settlement.html",
+   "date": "2026-12-15T21:46:32+00:00"
+  },
+  {
+   "source": "Al Jazeera",
+   "topic": "geo",
+   "title": "Merz: EU to keep ‘pressure’ on Russia in Ukraine peace talks",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/merz-eu-to-keep-pressure-on-russia-in-ukraine-peace-talks?traffic_source=rss",
+   "date": "2026-12-15T21:45:45+00:00"
+  },
+  {
+   "source": "The Verge",
+   "topic": "tech",
+   "title": "Gemini’s computer use is now free on Mac",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
+   "date": "2026-12-15T21:45:14+00:00"
+  },
+  {
+   "source": "NOS",
+   "topic": "nl",
+   "title": "Bijna 300 doden bij offensief tegen bendes in Haïti, VN bezorgd over burgers",
+   "url": "https://nos.nl/l/2644088",
+   "date": "2026-12-15T21:40:47+00:00"
+  },
+  {
+   "source": "Al Jazeera",
+   "topic": "geo",
+   "title": "Who’s in control of the Strait of Hormuz?",
+   "url": "https://www.aljazeera.com/video/inside-story/2026/12/15/whos-in-control-of-the-strait-of-hormuz?traffic_source=rss",
+   "date": "2026-12-15T21:36:53+00:00"
+  },
+  {
+   "source": "BBC",
+   "topic": "geo",
+   "title": "Russia and Ukraine begin largest prisoner exchange of the war",
+   "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-15T21:32:38+00:00"
+  },
+  {
    "source": "NOS",
    "topic": "nl",
    "title": "Servische overheid wist dat er te veel explosieven lagen in ontplofte fabriek",
@@ -195,11 +362,11 @@
    "date": "2026-12-15T21:26:34+00:00"
   },
   {
-   "source": "CNBC",
-   "topic": "fin",
-   "title": "UnitedHealth issues mixed 2027 outlook as it cuts costs",
-   "url": "https://www.cnbc.com/2026/12/15/unitedhealth-2027-financial-outlook.html",
-   "date": "2026-12-15T21:23:39+00:00"
+   "source": "Al Jazeera",
+   "topic": "geo",
+   "title": "Could Sudan’s war spill into a wider conflict in the Horn of Africa?",
+   "url": "https://www.aljazeera.com/news/2026/12/15/could-sudans-war-spill-into-a-wider-conflict-in-the-horn-of-africa?traffic_source=rss",
+   "date": "2026-12-15T21:24:55+00:00"
   },
   {
    "source": "CNBC",
@@ -214,13 +381,6 @@
    "title": "Marianne Thieme voorgedragen als nieuwe burgemeester van Renkum",
    "url": "https://nos.nl/l/2644083",
    "date": "2026-12-15T21:20:53+00:00"
-  },
-  {
-   "source": "BBC",
-   "topic": "geo",
-   "title": "Russia and Ukraine begin largest prisoner exchange of the war",
-   "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-15T21:20:37+00:00"
   },
   {
    "source": "The Verge",
@@ -239,8 +399,8 @@
   {
    "source": "NU.nl",
    "topic": "nl",
-   "title": "Koningin Máxima met spoed naar Argentinië na val en heupbreuk moeder (82)",
-   "url": "https://www.nu.nl/koningshuis/6420002/koningin-maxima-met-spoed-naar-argentinie-na-val-en-heupbreuk-moeder-82.html",
+   "title": "Koningin Máxima met spoed naar Argentinië na heupbreuk moeder (82)",
+   "url": "https://www.nu.nl/koningshuis/6420002/koningin-maxima-met-spoed-naar-argentinie-na-heupbreuk-moeder-82.html",
    "date": "2026-12-15T21:05:20+00:00"
   },
   {
@@ -279,18 +439,18 @@
    "date": "2026-12-15T20:53:54+00:00"
   },
   {
-   "source": "CNBC",
-   "topic": "fin",
-   "title": "Border Patrol agent charged with murder of Alex Pretti in Minneapolis",
-   "url": "https://www.cnbc.com/2026/12/15/alex-pretti-murder-dhs-jesus-ochoa-minneapolis.html",
-   "date": "2026-12-15T20:49:39+00:00"
-  },
-  {
    "source": "de Volkskrant",
    "topic": "nl",
    "title": "AI-bedrijven treden op tegen misleidende Russische wervingscampagne",
    "url": "https://www.volkskrant.nl/tech/ai-bedrijven-treden-op-tegen-misleidende-russische-wervingscampagne~b7417701/",
    "date": "2026-12-15T20:45:00+00:00"
+  },
+  {
+   "source": "NU.nl",
+   "topic": "nl",
+   "title": "Video | Reyes stopt na twee triple 20’s met darten vanwege boegeroep publiek",
+   "url": "https://www.nu.nl/333253/video/spanjaard-stopt-na-twee-triple-20s-met-darten-vanwege-boegeroep-vanuit-publiek.html",
+   "date": "2026-12-15T20:39:35+00:00"
   },
   {
    "source": "The Hindu",
@@ -335,20 +495,6 @@
    "date": "2026-12-15T20:19:21+00:00"
   },
   {
-   "source": "CNBC",
-   "topic": "fin",
-   "title": "As the AI trade cracks, Apple's options are doing something unusual. Here's one way to play it",
-   "url": "https://www.cnbc.com/2026/12/15/as-the-ai-trade-cracks-apples-options-are-doing-something-unusual-heres-one-way-to-play-it.html",
-   "date": "2026-12-15T20:10:10+00:00"
-  },
-  {
-   "source": "Al Jazeera",
-   "topic": "geo",
-   "title": "Putin in, Zelenskyy out: Is Russia’s isolation ending at the G20?",
-   "url": "https://www.aljazeera.com/news/2026/12/15/putin-in-zelenskyy-out-is-russias-isolation-ending-at-the-g20?traffic_source=rss",
-   "date": "2026-12-15T20:04:26+00:00"
-  },
-  {
    "source": "Wired",
    "topic": "tech",
    "title": "Border Patrol Agent Charged With Murder in Alex Pretti’s Killing",
@@ -356,11 +502,11 @@
    "date": "2026-12-15T20:01:22+00:00"
   },
   {
-   "source": "Al Jazeera",
-   "topic": "geo",
-   "title": "Russia and Ukraine free 1,000 prisoners of war",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/russia-and-ukraine-free-1000-prisoners-of-war?traffic_source=rss",
-   "date": "2026-12-15T19:58:29+00:00"
+   "source": "The Hindu",
+   "topic": "india",
+   "title": "J&K’s 5-yr district vision document bureaucracy-centric, undermines legislators: Sajad Lone, M.Y. Tarigami",
+   "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/jks-5-yr-district-vision-document-bureaucracy-centric-undermines-legislators-sajad-lone-my-tarigami/article71818599.ece",
+   "date": "2026-12-15T20:00:24+00:00"
   },
   {
    "source": "NU.nl",
@@ -368,6 +514,13 @@
    "title": "Na Patty Brard verlaat ook Tooske Ragas Shownieuws vanwege nieuwe koers",
    "url": "https://www.nu.nl/media/6419995/na-patty-brard-verlaat-ook-tooske-ragas-shownieuws-vanwege-nieuwe-koers.html",
    "date": "2026-12-15T19:54:00+00:00"
+  },
+  {
+   "source": "The Hindu",
+   "topic": "india",
+   "title": "‘BJP leaders deserved a gold medal for squandering state’s resources,’ says Himachal CM Sukhu",
+   "url": "https://www.thehindu.com/news/national/himachal-pradesh/bjp-leaders-deserved-a-gold-medal-for-squandering-states-resources-says-himachal-cm-sukhu/article71818627.ece",
+   "date": "2026-12-15T19:53:57+00:00"
   },
   {
    "source": "DW",
@@ -382,20 +535,6 @@
    "title": "Chhattisgarh government blames Congress over vandalism inside Assembly",
    "url": "https://www.thehindu.com/news/national/chhattisgarh/chhattisgarh-government-blames-congress-over-vandalism-inside-assembly/article71819739.ece",
    "date": "2026-12-15T19:51:19+00:00"
-  },
-  {
-   "source": "Al Jazeera",
-   "topic": "geo",
-   "title": "US House Democrats lay out plan to renew Epstein investigation next year",
-   "url": "https://www.aljazeera.com/news/2026/12/15/us-house-democrats-lay-out-plan-to-renew-epstein-investigation-next-year?traffic_source=rss",
-   "date": "2026-12-15T19:47:40+00:00"
-  },
-  {
-   "source": "The Hindu",
-   "topic": "india",
-   "title": "6-month ban on Vinesh Phogat to remain suspended till Jan 20: Delhi High Court",
-   "url": "https://www.thehindu.com/news/national/six-month-wfi-ban-on-vinesh-phogat-suspended-says-delhi-high-court/article71816994.ece",
-   "date": "2026-12-15T19:45:57+00:00"
   },
   {
    "source": "Financial Times",
@@ -419,32 +558,11 @@
    "date": "2026-12-15T19:38:04+00:00"
   },
   {
-   "source": "CNBC",
-   "topic": "fin",
-   "title": "People from all walks of life are using AI more than ever before, CNBC survey finds",
-   "url": "https://www.cnbc.com/2026/12/15/ai-usage-survey.html",
-   "date": "2026-12-15T19:37:12+00:00"
-  },
-  {
    "source": "NRC",
    "topic": "nl",
    "title": "Eerste Kamer akkoord met nieuwe box 3-regels: vanaf 2029 valt het gros van het vermogen onder een winstbelasting",
    "url": "https://www.nrc.nl/nieuws/2026/12/15/senaat-akkoord-met-nieuwe-box-3-regels-vanaf-2029-valt-het-gros-van-het-vermogen-onder-een-winstbelasting-a4943880",
    "date": "2026-12-15T19:36:27+00:00"
-  },
-  {
-   "source": "The Hindu",
-   "topic": "india",
-   "title": "Pesticide residue found in cumin seeds of Karnataka-based company; FSSAI sanctions prosecution",
-   "url": "https://www.thehindu.com/news/national/karnataka/pesticide-residue-found-in-cumin-seeds-of-karnataka-based-company-fssai-sanctions-prosecution/article71819199.ece",
-   "date": "2026-12-15T19:36:01+00:00"
-  },
-  {
-   "source": "Al Jazeera",
-   "topic": "geo",
-   "title": "Israeli forces kill Palestinian man during raid in the occupied West Bank",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/israeli-forces-kill-palestinian-man-during-raid-in-the-occupied-west-bank?traffic_source=rss",
-   "date": "2026-12-15T19:33:46+00:00"
   },
   {
    "source": "The Verge",
@@ -475,13 +593,6 @@
    "date": "2026-12-15T19:29:14+00:00"
   },
   {
-   "source": "The Hindu",
-   "topic": "india",
-   "title": "Bengal mine explosion LIVE: Army joins rescue operations at Asansol coal mine accident site; death toll rises to five",
-   "url": "https://www.thehindu.com/news/national/west-bengal/west-bengal-asansol-coal-mine-explosion-workers-trapped-rescue-operations-live-updates-december-15-2026/article71816419.ece",
-   "date": "2026-12-15T19:26:29+00:00"
-  },
-  {
    "source": "The Economist",
    "topic": "fin",
    "title": "Europe’s banks measure up to America’s better than you might think",
@@ -508,20 +619,6 @@
    "title": "How Germany wants to attract more people to voluntary service",
    "url": "https://www.dw.com/en/how-germany-wants-to-attract-more-people-to-voluntary-service/a-80220322?maca=en-rss-en-all-1573-rdf",
    "date": "2026-12-15T19:15:00+00:00"
-  },
-  {
-   "source": "Al Jazeera",
-   "topic": "geo",
-   "title": "Trump to sit for deposition in BBC defamation lawsuit starting January 19",
-   "url": "https://www.aljazeera.com/news/2026/12/15/trump-to-sit-for-deposition-in-bbc-defamation-lawsuit-starting-january-19?traffic_source=rss",
-   "date": "2026-12-15T19:10:18+00:00"
-  },
-  {
-   "source": "NU.nl",
-   "topic": "nl",
-   "title": "Sicilië is toeristen bij maffiagraven in Corleone zat en gaat selfies beboeten",
-   "url": "https://www.nu.nl/opmerkelijk/6419985/sicilie-is-toeristen-bij-maffiagraven-in-corleone-zat-en-gaat-selfies-beboeten.html",
-   "date": "2026-12-15T19:07:20+00:00"
   },
   {
    "source": "The Verge",
@@ -573,32 +670,11 @@
    "date": "2026-12-15T18:54:46+00:00"
   },
   {
-   "source": "Al Jazeera",
-   "topic": "geo",
-   "title": "African champs Mamelodi Sundowns eye Intercontinental Cup shock over PSG",
-   "url": "https://www.aljazeera.com/sports/2026/12/15/african-champs-mamelodi-sundowns-eye-intercontinental-cup-shock-over-psg?traffic_source=rss",
-   "date": "2026-12-15T18:54:34+00:00"
-  },
-  {
    "source": "Politico Europe",
    "topic": "geo",
    "title": "US trade chief dismisses UK leadership on AI at G20",
    "url": "https://www.politico.eu/article/us-trade-chief-rejects-uk-ai-leadership-g20/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
    "date": "2026-12-15T18:52:31+00:00"
-  },
-  {
-   "source": "Al Jazeera",
-   "topic": "geo",
-   "title": "Trump to host new Israeli Prime Minister Gadi Eisenkot",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/trump-to-host-new-israeli-prime-minister-gadi-eisenkot?traffic_source=rss",
-   "date": "2026-12-15T18:51:59+00:00"
-  },
-  {
-   "source": "NU.nl",
-   "topic": "nl",
-   "title": "Na jaren eindelijk duidelijkheid: senaat stemt in met nieuw box 3-stelsel",
-   "url": "https://www.nu.nl/politiek/6419958/na-jaren-eindelijk-duidelijkheid-senaat-stemt-in-met-nieuw-box-3-stelsel.html",
-   "date": "2026-12-15T18:49:27+00:00"
   },
   {
    "source": "Ars Technica",
@@ -613,20 +689,6 @@
    "title": "Putin Tells Aides He’ll Take All of Ukraine’s Donbas by June",
    "url": "https://www.livemint.com/news/world/putin-tells-aides-he-ll-take-all-of-ukraine-s-donbas-by-june-11797360481862.html",
    "date": "2026-12-15T18:48:01+00:00"
-  },
-  {
-   "source": "The Verge",
-   "topic": "tech",
-   "title": "Muse AI now has a Windows app",
-   "url": "https://www.theverge.com/games/1056824/meta-muse-windows-app",
-   "date": "2026-12-15T18:46:25+00:00"
-  },
-  {
-   "source": "Financial Times",
-   "topic": "fin",
-   "title": "LA Lakers’ cable-TV brawl mixes sport with high drama",
-   "url": "https://www.ft.com/content/d416e7fc-2f2e-4ec0-b7d1-2f726cb066a6?syn-25a6b1a6=1",
-   "date": "2026-12-15T18:39:10+00:00"
   },
   {
    "source": "Mint",
@@ -648,13 +710,6 @@
    "title": "Unpaid contractor dues hit  ₹40,287 crore in Maharashtra, admits state govt in assembly: Which dept tops tally? | List",
    "url": "https://www.livemint.com/news/india/unpaid-contractor-dues-hit-40-287-crore-in-maharashtra-admits-state-govt-in-assembly-which-dept-tops-tally-list-11797351873700.html",
    "date": "2026-12-15T18:32:51+00:00"
-  },
-  {
-   "source": "NU.nl",
-   "topic": "nl",
-   "title": "Hockey, paardensport en waterpolo verdwijnen mogelijk van Olympische Spelen",
-   "url": "https://www.nu.nl/sport-overig/6419983/hockey-paardensport-en-waterpolo-verdwijnen-mogelijk-van-olympische-spelen.html",
-   "date": "2026-12-15T18:24:15+00:00"
   },
   {
    "source": "de Volkskrant",
@@ -685,11 +740,11 @@
    "date": "2026-12-15T18:16:00+00:00"
   },
   {
-   "source": "CNBC",
+   "source": "Financial Times",
    "topic": "fin",
-   "title": "Gas prices fall to the lowest since early March but are stubbornly high for mid-December",
-   "url": "https://www.cnbc.com/2026/12/15/gas-diesel-oil-price-iran-strait-hormuz-ukraine-war.html",
-   "date": "2026-12-15T18:04:42+00:00"
+   "title": "If the AI boom is going to unravel, now would be a good time",
+   "url": "https://www.ft.com/content/cbe4e120-977d-48a1-b307-1ff53b30118a?syn-25a6b1a6=1",
+   "date": "2026-12-15T18:05:11+00:00"
   },
   {
    "source": "Mint",
@@ -727,25 +782,11 @@
    "date": "2026-12-15T17:59:00+00:00"
   },
   {
-   "source": "NOS",
-   "topic": "nl",
-   "title": "Kabinet moet gebarentolk regelen bij alle persconferenties, vindt de Kamer",
-   "url": "https://nos.nl/l/2644064",
-   "date": "2026-12-15T17:56:44+00:00"
-  },
-  {
    "source": "de Volkskrant",
    "topic": "nl",
    "title": "Europese Commissie: minder weggooien, meer hergebruik en als de wiedeweerga oude mobieltjes recyclen",
    "url": "https://www.volkskrant.nl/economie/brussel-minder-weggooien-meer-hergebruik-en-als-de-wiedeweerga-oude-mobieltjes-recyclen~b418cdb6/",
    "date": "2026-12-15T17:53:54+00:00"
-  },
-  {
-   "source": "NOS",
-   "topic": "nl",
-   "title": "Trump akkoord met verkoop van F-35's aan Turkije",
-   "url": "https://nos.nl/l/2644063",
-   "date": "2026-12-15T17:51:01+00:00"
   },
   {
    "source": "Ars Technica",
@@ -755,13 +796,6 @@
    "date": "2026-12-15T17:39:31+00:00"
   },
   {
-   "source": "NOS",
-   "topic": "nl",
-   "title": "Europese leiders botsen hard met virtueel aanwezige Poetin op G20-top in Miami",
-   "url": "https://nos.nl/l/2644062",
-   "date": "2026-12-15T17:37:02+00:00"
-  },
-  {
    "source": "Mint",
    "topic": "india",
    "title": "India Post takes Gen Z on a postman’s beat",
@@ -769,11 +803,11 @@
    "date": "2026-12-15T17:36:52+00:00"
   },
   {
-   "source": "NOS",
-   "topic": "nl",
-   "title": "Verdriet om doodgestoken Abi (17) bij school Dordrecht: 'Dit mag niet gebeuren'",
-   "url": "https://nos.nl/l/2644061",
-   "date": "2026-12-15T17:36:19+00:00"
+   "source": "Indian Express",
+   "topic": "india",
+   "title": "J&K Lt Governor nominates 5 to assembly, including killed Kashmiri Pandits’ children; NC protests",
+   "url": "https://indianexpress.com/article/india/lieutenant-governor-five-members-to-jk-house-undemocratic-deeply-unethical-national-conference-legislative-assembly-rechata-tickoo-rajinder-koul-premi-11007321/",
+   "date": "2026-12-15T17:34:10+00:00"
   },
   {
    "source": "The Guardian",
@@ -888,6 +922,13 @@
    "date": "2026-12-15T16:12:03+00:00"
   },
   {
+   "source": "Indian Express",
+   "topic": "india",
+   "title": "Can’t call somebody Bangladeshi just on suspicion: Assam Assembly Speaker",
+   "url": "https://indianexpress.com/article/india/assam-assembly-speaker-ranjeet-kumar-dass-says-use-suspected-bangladeshi-instead-after-minister-jayanta-mallabaruah-remark-sparks-uproar-11007250/",
+   "date": "2026-12-15T16:07:11+00:00"
+  },
+  {
    "source": "The Guardian",
    "topic": "clim",
    "title": "US environment agency shutting down key tool to fight climate crisis and pollution",
@@ -916,18 +957,18 @@
    "date": "2026-12-15T16:00:00+00:00"
   },
   {
+   "source": "Indian Express",
+   "topic": "india",
+   "title": "A Rs 90 lakh bribe plot, a ‘Virat Kohli’ link, and 3 ED officials arrested",
+   "url": "https://indianexpress.com/article/india/virat-kohli-657-code-cbi-arrests-3-ed-officers-90-lakh-bribe-delhi-businessman-11007258/",
+   "date": "2026-12-15T15:59:24+00:00"
+  },
+  {
    "source": "Mint",
    "topic": "india",
    "title": "‘Priceless heritage deserves better’: Instagrammer questions poor upkeep of Raja Ravi Varma paintings at Mysuru museum",
    "url": "https://www.livemint.com/news/trends/priceless-heritage-deserves-better-instagrammer-questions-poor-upkeep-of-raja-ravi-varma-paintings-at-mysuru-museum-11797344672615.html",
    "date": "2026-12-15T15:51:04+00:00"
-  },
-  {
-   "source": "Mint",
-   "topic": "india",
-   "title": "Shots fired outside Ekta Kapoor's Mumbai office; Lawrence Bishnoi gang-linked account claims attack",
-   "url": "https://www.livemint.com/news/india/shots-fired-outside-ekta-kapoors-mumbai-office-lawrence-bishnoi-gang-linked-account-claims-attack-11797349270261.html",
-   "date": "2026-12-15T15:48:02+00:00"
   },
   {
    "source": "Politico Europe",
@@ -1042,6 +1083,13 @@
    "date": "2026-12-15T13:59:00+00:00"
   },
   {
+   "source": "Indian Express",
+   "topic": "india",
+   "title": "Ladakh voted; now a question: When will new councillors take oath?",
+   "url": "https://indianexpress.com/article/india/ladakh-hill-councils-lahdc-formation-cec-elections-11007109/",
+   "date": "2026-12-15T13:56:35+00:00"
+  },
+  {
    "source": "The Guardian",
    "topic": "geo",
    "title": "Venezuela announces presidential pardon for more than 1,000 political prisoners",
@@ -1056,13 +1104,6 @@
    "date": "2026-12-15T13:30:00+00:00"
   },
   {
-   "source": "DW",
-   "topic": "geo",
-   "title": "India-EU trade deal: The real test begins for Indian firms",
-   "url": "https://www.dw.com/en/india-eu-trade-deal-the-real-test-begins-for-indian-firms/a-80229748?maca=en-rss-en-all-1573-rdf",
-   "date": "2026-12-15T13:22:00+00:00"
-  },
-  {
    "source": "BBC",
    "topic": "tech",
    "title": "Dangerous AI incident could be weeks away, warns PM",
@@ -1072,7 +1113,7 @@
   {
    "source": "Financial Times",
    "topic": "fin",
-   "title": "G20: Trump says he will discuss AI ‘guardrails’ with China’s Xi",
+   "title": "G20: Trump holds press conference",
    "url": "https://www.ft.com/content/20c8b381-cea0-4ad4-b26b-02fd89c126af?syn-25a6b1a6=1",
    "date": "2026-12-15T13:19:15+00:00"
   },
@@ -1105,6 +1146,13 @@
    "date": "2026-12-15T12:30:00+00:00"
   },
   {
+   "source": "Indian Express",
+   "topic": "india",
+   "title": "‘Utter disgrace’: Shashi Tharoor on denial of speaking platform to former ASI regional director",
+   "url": "https://indianexpress.com/article/india/shashi-tharoor-kk-muhammed-free-speech-kerala-protests-11006756/",
+   "date": "2026-12-15T12:05:29+00:00"
+  },
+  {
    "source": "Financial Times",
    "topic": "fin",
    "title": "Whoever masters AI phobia will succeed Trump",
@@ -1117,6 +1165,13 @@
    "title": "Best Wireless Earbuds I’d Buy Right Now (2026): Apple, Beats, Bose, and More",
    "url": "https://www.wired.com/story/best-wireless-earbuds/",
    "date": "2026-12-15T12:02:00+00:00"
+  },
+  {
+   "source": "Indian Express",
+   "topic": "india",
+   "title": "Thousands of tribal protesters storm Chhattisgarh Assembly building; CM, ministers evacuated",
+   "url": "https://indianexpress.com/article/india/tribal-protesters-storm-chhattisgarh-assembly-premises-vandalise-building-11006895/",
+   "date": "2026-12-15T11:35:56+00:00"
   },
   {
    "source": "BBC",
@@ -1147,11 +1202,25 @@
    "date": "2026-12-15T11:00:07+00:00"
   },
   {
+   "source": "Indian Express",
+   "topic": "india",
+   "title": "Murli Manohar Joshi claims X account hacked after post questioning Modi’s Canada visit surfaces",
+   "url": "https://indianexpress.com/article/india/murli-manohar-joshi-x-account-hacked-modi-canada-visit-11006734/",
+   "date": "2026-12-15T10:11:41+00:00"
+  },
+  {
    "source": "BBC",
    "topic": "tech",
    "title": "Karan Johar on ending 'Koffee', single parenting and AI",
    "url": "https://www.bbc.co.uk/news/videos/ckx27ze80x2zo?at_medium=RSS&at_campaign=rss",
    "date": "2026-12-15T10:00:20+00:00"
+  },
+  {
+   "source": "Indian Express",
+   "topic": "india",
+   "title": "A city being rebuilt: Haridwar gets ready for 2027 Ardh Kumbh",
+   "url": "https://indianexpress.com/article/india/haridwar-2027-ardh-kumbh-preparations-ganga-corridor-infrastructure-cleanup-11006706/",
+   "date": "2026-12-15T09:51:58+00:00"
   },
   {
    "source": "New Scientist",
@@ -1173,20 +1242,6 @@
    "title": "Quantum computers are now closer than ever to being useful – and dangerous",
    "url": "https://www.newscientist.com/article/2595626-quantum-computers-are-now-closer-than-ever-to-being-useful-and-dangerous/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
    "date": "2026-12-15T07:00:00+00:00"
-  },
-  {
-   "source": "The Guardian",
-   "topic": "clim",
-   "title": "Burnham urged to hold Covid-style briefing on scale of climate crisis",
-   "url": "https://www.theguardian.com/environment/2026/dec/15/calls-for-burnham-covid-style-briefing-climate-crisis",
-   "date": "2026-12-15T06:00:14+00:00"
-  },
-  {
-   "source": "Financial Times",
-   "topic": "fin",
-   "title": "State Street explores deals for UBS businesses",
-   "url": "https://www.ft.com/content/304ef6b2-c945-471b-87a0-f7ad7a916e64?syn-25a6b1a6=1",
-   "date": "2026-12-15T05:00:18+00:00"
   },
   {
    "source": "The Guardian",
