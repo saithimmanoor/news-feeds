@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Collect headlines + links from public RSS/Atom feeds into headlines.json.
 Standard library only. A failing feed never stops the run; its status is recorded."""
-import json, sys, time, datetime as dt
+import json, sys, time, re, html, datetime as dt
 import urllib.request, urllib.error
 import xml.etree.ElementTree as ET
 from email.utils import parsedate_to_datetime
@@ -25,6 +25,40 @@ def atom_link(el):
             if c.get('href') and c.get('rel', 'alternate') == 'alternate':
                 return c.get('href').strip()
     return ''
+
+IMG_RE = re.compile(r'<img[^>]+src=["\']([^"\']+)["\']', re.I)
+
+def item_image(el):
+    """Best image URL an RSS/Atom item carries: media:thumbnail, media:content,
+    an image enclosure, or the first <img> in its description or content."""
+    best, best_w = '', -1
+    for c in el.iter():
+        name = local(c.tag)
+        url = (c.get('url') or c.get('href') or '').strip()
+        typ = (c.get('type') or '').lower()
+        if name == 'thumbnail' and url:
+            cand = url
+        elif name == 'content' and url and (c.get('medium') == 'image' or typ.startswith('image/')):
+            cand = url
+        elif name in ('enclosure', 'link') and url and typ.startswith('image/') and (name == 'enclosure' or c.get('rel') == 'enclosure'):
+            cand = url
+        else:
+            continue
+        try:
+            w = int(c.get('width') or 0)
+        except ValueError:
+            w = 0
+        if w > best_w:
+            best, best_w = cand, w
+    if not best:
+        for c in el:
+            if local(c.tag) in ('description', 'encoded', 'content', 'summary') and c.text:
+                m = IMG_RE.search(c.text)
+                if m:
+                    best = m.group(1)
+                    break
+    best = html.unescape(best)
+    return best if best.startswith('http') else ''
 
 def parse_date(s):
     if not s:
@@ -51,7 +85,7 @@ def parse_feed(data):
         date = parse_date(child_text(el, 'pubDate') or child_text(el, 'published')
                           or child_text(el, 'updated') or child_text(el, 'date'))
         if title and link.startswith('http'):
-            items.append((title, link, date))
+            items.append((title, link, date, item_image(el)))
     return items
 
 def fetch(url):
@@ -69,14 +103,17 @@ def main(cfg_path, out_path):
         try:
             items = parse_feed(fetch(f['url']))
             kept = 0
-            for title, link, date in items:
+            for title, link, date, image in items:
                 if link in seen:
                     continue
                 if date and date < cutoff:
                     continue
                 seen.add(link)
-                out_items.append({"source": f['name'], "topic": f['topic'], "title": title,
-                                  "url": link, "date": date.isoformat() if date else ""})
+                rec = {"source": f['name'], "topic": f['topic'], "title": title,
+                       "url": link, "date": date.isoformat() if date else ""}
+                if image:
+                    rec["image"] = image
+                out_items.append(rec)
                 kept += 1
                 if kept >= MAX_PER_FEED:
                     break
