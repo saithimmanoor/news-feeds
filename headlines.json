@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-23T08:39:21+00:00",
+ "generated_utc": "2026-12-23T09:49:15+00:00",
  "status": [
   {
    "name": "BBC",
@@ -146,8 +146,9 @@
    "name": "Politico Europe",
    "topic": "geo",
    "url": "https://www.politico.eu/feed/",
-   "ok": true,
-   "items": 8
+   "ok": false,
+   "items": 0,
+   "error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
    "name": "The Economist",
@@ -190,6 +191,174 @@
   {
    "source": "NOS",
    "topic": "nl",
+   "title": "Studentenlijst Servië draagt voormalig hoofd nationale bank voor als premier",
+   "url": "https://nos.nl/l/2645103",
+   "date": "2026-12-23T09:47:01+00:00",
+   "image": "https://images.cdn.nos.nl/8/F/U/W/B/j/Kmjwb2Mjx4vaSAvoaFQkV1DpB35NCQuwH9jtYEM/8x95x3984x2241-1024x576.webp"
+  },
+  {
+   "source": "CNBC",
+   "topic": "fin",
+   "title": "Ukrainian debt ‘unsustainable,’ IMF warns, ahead of holiday ceasefire with Russia",
+   "url": "https://www.cnbc.com/2026/12/23/imf-ukraine-debt-ceasfire-russia.html",
+   "date": "2026-12-23T09:44:20+00:00"
+  },
+  {
+   "source": "The Hindu",
+   "topic": "india",
+   "title": "Four workers killed at a private steel plant in Durgapur after inhaling toxic gas",
+   "url": "https://www.thehindu.com/news/national/west-bengal/several-killed-toxic-gas-inhalement-durgapur-steel-plant/article71847908.ece",
+   "date": "2026-12-23T09:37:47+00:00",
+   "image": "https://th-i.thgim.com/public/incoming/puilp4/article71847933.ece/alternates/LANDSCAPE_1200/HP144660.jpg"
+  },
+  {
+   "source": "The Hindu",
+   "topic": "india",
+   "title": "Brother of main shooter arrested in Balaji Telefilms firing case; eight held so far",
+   "url": "https://www.thehindu.com/news/national/maharashtra/brother-of-main-shooter-arrested-in-balaji-telefilms-firing-case-eight-held-so-far/article71848342.ece",
+   "date": "2026-12-23T09:37:42+00:00",
+   "image": "https://th-i.thgim.com/public/incoming/3idi0s/article71848367.ece/alternates/LANDSCAPE_1200/PTI12_22_2026_000267B.jpg"
+  },
+  {
+   "source": "The Hindu",
+   "topic": "india",
+   "title": "Vishwanathan Anand meets CM Vijay to discuss hosting global chess tournament in Chennai",
+   "url": "https://www.thehindu.com/news/national/tamil-nadu/vishwanathan-anand-meets-cm-vijay-to-discuss-hosting-global-chess-tournament-in-chennai/article71848306.ece",
+   "date": "2026-12-23T09:36:49+00:00",
+   "image": "https://th-i.thgim.com/public/news/national/tamil-nadu/qol5t1/article71848312.ece/alternates/LANDSCAPE_1200/WhatsApp%20Image%202026-12-23%20at%2014.28.03.jpeg"
+  },
+  {
+   "source": "The Hindu",
+   "topic": "india",
+   "title": "Northeast MPs unite to demand urgent action against Brahmaputra Board officials over alleged obstruction, graft",
+   "url": "https://www.thehindu.com/news/national/bjp-and-congress-mps-from-four-states-in-the-region-raised-serious-allegations-of-corruption-and-misconduct-against-the-boards-general-manager-abhay-kumar/article71848117.ece",
+   "date": "2026-12-23T09:36:07+00:00"
+  },
+  {
+   "source": "de Volkskrant",
+   "topic": "nl",
+   "title": "Live: Stroomuitval in Kyiv door Russische luchtaanval op laatste dag voor kerstbestand",
+   "url": "https://www.volkskrant.nl/buitenland/live-stroomuitval-in-kyiv-door-russische-luchtaanval-op-laatste-dag-voor-kerstbestand~bbecbf32/",
+   "date": "2026-12-23T09:36:00+00:00",
+   "image": "https://image.volkskrant.nl/281576670/feature-crop/320/320/schade-aan-een-flatgebouw-in-kyiv-na-een-russische-luchtaanv"
+  },
+  {
+   "source": "NU.nl",
+   "topic": "nl",
+   "title": "Duitser zonder rijbewijs vlucht met 250 kilometer per uur voor politie",
+   "url": "https://www.nu.nl/opmerkelijk/6420778/duitser-zonder-rijbewijs-vlucht-met-250-kilometer-per-uur-voor-politie.html",
+   "date": "2026-12-23T09:31:26+00:00",
+   "image": "https://images.nu.nl/m/z01xt03a29cz_sqr256/444/1/1413/1413/duitser-zonder-rijbewijs-vlucht-met-250-kilometer-per-uur-voor-politie.jpg"
+  },
+  {
+   "source": "The Hindu",
+   "topic": "india",
+   "title": "Parliament Winter Session Day 3 LIVE updates: Govt refutes under-reporting of Asansol mining victims",
+   "url": "https://www.thehindu.com/news/national/parliament-winter-session-lok-sabha-rajya-sabha-live-updates-december-23-2026/article71847610.ece",
+   "date": "2026-12-23T09:29:48+00:00"
+  },
+  {
+   "source": "Mint",
+   "topic": "india",
+   "title": "From faster MSME payments to banking reforms: How Parliament changed India's tax and business laws in 2026",
+   "url": "https://www.livemint.com/news/india/from-faster-msme-payments-to-banking-reforms-how-parliament-changed-indias-tax-and-business-laws-in-2026-11798016507556.html",
+   "date": "2026-12-23T09:27:36+00:00",
+   "image": "https://www.livemint.com/lm-img/img/2026/12/23/1600x900/logo/Parliament_session_1798017141714_NIAX_1798017148123_MziC_2635664b-e149-458c-9331-7a258ec2414b_sBC0.png"
+  },
+  {
+   "source": "de Volkskrant",
+   "topic": "nl",
+   "title": "Trump en Eisenkot vinden elkaar in eerste ontmoeting: voorlopig geen nieuwe aanvallen op Iran",
+   "url": "https://www.volkskrant.nl/buitenland/trump-en-eisenkot-vinden-elkaar-in-eerste-ontmoeting-voorlopig-geen-nieuwe-aanvallen-op-iran~be6c0460/",
+   "date": "2026-12-23T09:26:59+00:00",
+   "image": "https://image.volkskrant.nl/281574655/feature-crop/320/320/afbeelding"
+  },
+  {
+   "source": "BBC",
+   "topic": "geo",
+   "title": "Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire",
+   "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-23T09:23:59+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6a55/live/d66d9860-fead-11f1-83aa-1be806eb3ef7.jpg"
+  },
+  {
+   "source": "The Hindu",
+   "topic": "india",
+   "title": "Keralam Cabinet reinstates M.R. Ajith Kumar, but probe into ‘interference’ in Youth Congress workers’ assault case to continue",
+   "url": "https://www.thehindu.com/news/national/kerala/keralam-cabinet-reinstates-mr-ajith-kumar-but-probe-into-interference-in-youth-congress-workers-assault-case-to-continue/article71848286.ece",
+   "date": "2026-12-23T09:22:44+00:00",
+   "image": "https://th-i.thgim.com/public/incoming/dqgqta/article71848290.ece/alternates/LANDSCAPE_1200/M.R._Ajith_Kumar2.jpg"
+  },
+  {
+   "source": "Al Jazeera",
+   "topic": "geo",
+   "title": "Deadly Russian strikes hit Ukraine ahead of Christmas ceasefire",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/deadly-russian-strikes-hit-ukraine-ahead-of-christmas-ceasefire?traffic_source=rss",
+   "date": "2026-12-23T09:22:23+00:00"
+  },
+  {
+   "source": "NU.nl",
+   "topic": "nl",
+   "title": "Jongen (12) houdt neurologische klachten over aan onrust tijdens Friese derby",
+   "url": "https://www.nu.nl/voetbal/6420768/jongen-12-houdt-neurologische-klachten-over-aan-onrust-tijdens-friese-derby.html",
+   "date": "2026-12-23T09:20:29+00:00",
+   "image": "https://images.nu.nl/m/jhrxkcqalqsm_sqr256/1112/0/4000/4000/jongen-12-houdt-neurologische-klachten-over-aan-onrust-tijdens-friese-derby.jpg"
+  },
+  {
+   "source": "The Hindu",
+   "topic": "india",
+   "title": "UDF govt has failed in handling pilgrim rush in Sabarimala: CPI(M) leader P. Rajeeve",
+   "url": "https://www.thehindu.com/news/national/kerala/udf-govt-has-failed-in-handling-pilgrim-rush-in-sabarimala-cpim-leader-p-rajeeve/article71848183.ece",
+   "date": "2026-12-23T09:19:11+00:00",
+   "image": "https://th-i.thgim.com/public/news/national/kerala/k0pvy6/article71848317.ece/alternates/LANDSCAPE_1200/Rajeev03.jpg"
+  },
+  {
+   "source": "The Hindu",
+   "topic": "india",
+   "title": "Lok Sabha gives joint panel examining bill to remove jailed PM, CMs more time to submit report",
+   "url": "https://www.thehindu.com/news/national/lok-sabha-gives-joint-panel-examining-bill-to-remove-jailed-pm-cms-more-time-to-submit-report/article71848272.ece",
+   "date": "2026-12-23T09:18:16+00:00",
+   "image": "https://th-i.thgim.com/public/incoming/l4n0i4/article71848313.ece/alternates/LANDSCAPE_1200/20261223107L.jpg"
+  },
+  {
+   "source": "Al Jazeera",
+   "topic": "geo",
+   "title": "Jake Paul pledges to test ‘titanium jaw’ as barbs fly before Doumbe clash",
+   "url": "https://www.aljazeera.com/sports/2026/12/23/jake-paul-pledges-to-test-titanium-jaw-as-barbs-fly-before-doumbe-clash?traffic_source=rss",
+   "date": "2026-12-23T09:11:30+00:00"
+  },
+  {
+   "source": "de Volkskrant",
+   "topic": "nl",
+   "title": "Live: Webcams Rotterdamse haven op zwart op advies van inlichtingendiensten",
+   "url": "https://www.volkskrant.nl/buitenland/liveblog-hybride-oorlog-rusland-eu-navo~b08413ca/",
+   "date": "2026-12-23T09:02:00+00:00",
+   "image": "https://image.volkskrant.nl/274720872/feature-crop/320/320/een-containerschip-in-de-rotterdamse-haven"
+  },
+  {
+   "source": "CNBC",
+   "topic": "fin",
+   "title": "Nvidia’s $70 billion investment spree in 2026 deepens AI companies’ reliance on chipmaker",
+   "url": "https://www.cnbc.com/2026/12/23/nvidia-investment-spree-2026.html",
+   "date": "2026-12-23T08:46:15+00:00"
+  },
+  {
+   "source": "DW",
+   "topic": "geo",
+   "title": "Germany: AfD hires ex-criminal in state Justice Ministry — reports",
+   "url": "https://www.dw.com/en/germany-afd-hires-ex-criminal-in-state-justice-ministry-reports/live-80283642?maca=en-rss-en-all-1573-rdf",
+   "date": "2026-12-23T08:45:00+00:00"
+  },
+  {
+   "source": "Al Jazeera",
+   "topic": "geo",
+   "title": "‘Outrageous’: Florida blacklists EU nations over Israeli settlement curbs",
+   "url": "https://www.aljazeera.com/news/2026/12/23/outrageous-florida-blacklists-eu-nations-over-israeli-settlement-curbs?traffic_source=rss",
+   "date": "2026-12-23T08:42:43+00:00"
+  },
+  {
+   "source": "NOS",
+   "topic": "nl",
    "title": "Friesland wil historische boerenpaden weer in gebruik gaan nemen",
    "url": "https://nos.nl/l/2645096",
    "date": "2026-12-23T08:37:31+00:00",
@@ -203,20 +372,12 @@
    "date": "2026-12-23T08:37:00+00:00"
   },
   {
-   "source": "The Hindu",
-   "topic": "india",
-   "title": "Revanth Government’s year of reform and reckoning",
-   "url": "https://www.thehindu.com/news/national/telangana/revanth-governments-year-of-reform-and-reckoning/article71826451.ece",
-   "date": "2026-12-23T08:35:49+00:00",
-   "image": "https://th-i.thgim.com/public/incoming/e4ef4b/article71826438.ece/alternates/LANDSCAPE_1200/_DSC5015.JPG"
-  },
-  {
-   "source": "The Hindu",
-   "topic": "india",
-   "title": "‘Hutatma Stambh’ will inspire generations to sacrifice for religion, country, culture: Amit Shah",
-   "url": "https://www.thehindu.com/news/national/uttar-pradesh/union-home-minister-amit-shah-ayodhya-visit-on-december-23-2026/article71848231.ece",
-   "date": "2026-12-23T08:34:38+00:00",
-   "image": "https://th-i.thgim.com/public/incoming/qqzzc9/article71848239.ece/alternates/LANDSCAPE_1200/PTI12_23_2026_000174B.jpg"
+   "source": "NRC",
+   "topic": "nl",
+   "title": "Kinderen vinden het ontdekken van iets nieuws belangrijker dan volwassenen",
+   "url": "https://www.nrc.nl/nieuws/2026/12/23/kinderen-vinden-het-ontdekken-van-iets-nieuws-belangrijker-dan-volwassenen-a4944421",
+   "date": "2026-12-23T08:36:50+00:00",
+   "image": "https://images.nrc.nl/eTfUUCnCTbgVgWZ18ZRcM-nITOI=/1280x/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2026/12/22101514/221226WET_2040150462_.jpg"
   },
   {
    "source": "NU.nl",
@@ -227,51 +388,19 @@
    "image": "https://images.nu.nl/m/hwxxstba5v7b_sqr256/474/0/2400/2400/clint-eastwood-was-alleskunner-in-de-absolute-top-van-hollywood.jpg"
   },
   {
-   "source": "The Hindu",
-   "topic": "india",
-   "title": "Kannada activists stage protest against singing, dancing to non-Kannada songs inside metro coaches",
-   "url": "https://www.thehindu.com/news/national/karnataka/kannada-activists-stage-protest-against-singing-dancing-to-non-kannada-songs-inside-metro-coaches/article71845597.ece",
-   "date": "2026-12-23T08:33:24+00:00",
-   "image": "https://th-i.thgim.com/public/incoming/xwrdqs/article71846121.ece/alternates/LANDSCAPE_1200/On-board-BengalG99GQ41CL.3.jpg.jpg"
+   "source": "Al Jazeera",
+   "topic": "geo",
+   "title": "Lights amid the rubble: Displaced Christians prepare for Christmas in Gaza",
+   "url": "https://www.aljazeera.com/news/2026/12/23/lights-amid-the-rubble-displaced-christians-prepare-for-christmas-in-gaza?traffic_source=rss",
+   "date": "2026-12-23T08:33:21+00:00"
   },
   {
-   "source": "The Hindu",
-   "topic": "india",
-   "title": "Parliament Winter Session Day 3 LIVE updates: Lok Sabha witnesses first disruption-free Question Hour of this session",
-   "url": "https://www.thehindu.com/news/national/parliament-winter-session-lok-sabha-rajya-sabha-live-updates-december-23-2026/article71847610.ece",
-   "date": "2026-12-23T08:32:59+00:00"
-  },
-  {
-   "source": "The Hindu",
-   "topic": "india",
-   "title": "Andhra Pradesh Forest Department rescues 257 animals in 10 months under HANUMAN project",
-   "url": "https://www.thehindu.com/news/national/andhra-pradesh/andhra-pradesh-forest-department-rescues-257-animals-in-10-months-under-hanuman-project/article71848131.ece",
-   "date": "2026-12-23T08:32:24+00:00",
-   "image": "https://th-i.thgim.com/public/news/national/andhra-pradesh/dlfqkd/article71848234.ece/alternates/LANDSCAPE_1200/Leopard.jpeg"
-  },
-  {
-   "source": "The Hindu",
-   "topic": "india",
-   "title": "Karnataka 2026, a year in review",
-   "url": "https://www.thehindu.com/news/national/karnataka/karnataka-2026-a-year-in-review/article71835770.ece",
-   "date": "2026-12-23T08:31:22+00:00",
-   "image": "https://th-i.thgim.com/public/incoming/frhbh0/article71835839.ece/alternates/LANDSCAPE_1200/EF5A48C0-8FD3-4E48-82B1-08A6134A8744.jpeg"
-  },
-  {
-   "source": "The Hindu",
-   "topic": "india",
-   "title": "VDS in spotlight amid UDF’s decisive win, Congress’ internal strife",
-   "url": "https://www.thehindu.com/news/national/kerala/vds-in-spotlight-amid-udfs-decisive-win-congress-internal-strife/article71826336.ece",
-   "date": "2026-12-23T08:29:17+00:00",
-   "image": "https://th-i.thgim.com/public/incoming/j0h313/article71826332.ece/alternates/LANDSCAPE_1200/VDsatheesan01.JPG"
-  },
-  {
-   "source": "The Hindu",
-   "topic": "india",
-   "title": "Union Minister Manjhi calls for end to prohibition in Bihar; cites poor enforcement, deaths from spurious liquor",
-   "url": "https://www.thehindu.com/news/national/bihar/in-april-2016-bihar-chief-minister-nitish-kumar-imposed-a-total-ban-on-alcohol-in-bihar-the-opposition-has-questioned-implementation-of-the-policy-alleging-that-illegal-trade-in-liquor-has-flourished/article71845079.ece",
-   "date": "2026-12-23T08:29:01+00:00",
-   "image": "https://th-i.thgim.com/public/incoming/agz84u/article71848041.ece/alternates/LANDSCAPE_1200/IMG_Alcohol_prohibition__2_1_F4C3HP4B.jpg"
+   "source": "NU.nl",
+   "topic": "nl",
+   "title": "Video | Stuntelend vliegtuig moet landing afbreken in Las Vegas",
+   "url": "https://www.nu.nl/333492/video/stuntelend-vliegtuig-moet-landing-afbreken-in-las-vegas.html",
+   "date": "2026-12-23T08:30:41+00:00",
+   "image": "https://images.nu.nl/m/4kdxuydatgrl_sqr256/262/1/913/913/stuntelend-vliegtuig-moet-landing-afbreken-in-las-vegas.jpg"
   },
   {
    "source": "DW",
@@ -279,13 +408,6 @@
    "title": "India-Bangladesh ties turn icy as  ​Sheikh Hasina plans return",
    "url": "https://www.dw.com/en/india-bangladesh-ties-turn-icy-as-​sheikh-hasina-plans-return/live-80283622?maca=en-rss-en-all-1573-rdf",
    "date": "2026-12-23T08:25:00+00:00"
-  },
-  {
-   "source": "CNBC",
-   "topic": "fin",
-   "title": "Stock futures fall as release of Fed’s preferred inflation gauge looms: Live updates",
-   "url": "https://www.cnbc.com/2026/12/22/stock-market-today-live-updates.html",
-   "date": "2026-12-23T08:12:43+00:00"
   },
   {
    "source": "BBC",
@@ -298,7 +420,7 @@
   {
    "source": "BBC",
    "topic": "geo",
-   "title": "Serbia's student movement finally agrees PM choice two months after Vučić ousted",
+   "title": "Serbia's student movement finally agrees choice for PM two months after ousting Vučić",
    "url": "https://www.bbc.co.uk/news/articles/cm4ggdqgv0e1o?at_medium=RSS&at_campaign=rss",
    "date": "2026-12-23T08:03:46+00:00",
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/31b9/live/90489140-fe36-11f1-b462-6bbda1ac84cb.jpg"
@@ -350,18 +472,10 @@
   {
    "source": "NOS",
    "topic": "nl",
-   "title": "Eastwood vertolkte keiharde karakters, maar keerde zich tegen oorlog en wapenbezit",
+   "title": "Eastwood vertolkte keiharde personages, maar keerde zich tegen oorlog en wapenbezit",
    "url": "https://nos.nl/l/2645090",
    "date": "2026-12-23T07:40:47+00:00",
    "image": "https://images.cdn.nos.nl/4/A/P/A/c/c/jbCTbvmHVnfmrLwp9X3bU1PUKE2LQuMguLYgy3n/8x316x3984x2241-1024x576.webp"
-  },
-  {
-   "source": "de Volkskrant",
-   "topic": "nl",
-   "title": "Live: Oekraïense publieke omroep zendt nieuwjaarsconcert Weens orkest niet uit vanwege Russische dirigent",
-   "url": "https://www.volkskrant.nl/buitenland/live-oekraiense-publieke-omroep-zendt-nieuwjaarsconcert-weens-orkest-niet-uit-vanwege-russische-dirigent~bbecbf32/",
-   "date": "2026-12-23T07:39:00+00:00",
-   "image": "https://image.volkskrant.nl/281237941/feature-crop/320/320/het-bolsjojtheater-in-moskou-waar-toegan-sochiev-acht-jaar-lang"
   },
   {
    "source": "Mint",
@@ -385,14 +499,6 @@
    "title": "Qatar’s hedge against Hormuz, and the opportunity beyond it",
    "url": "https://www.aljazeera.com/opinions/2026/12/23/qatars-hedge-against-hormuz-and-the-opportunity-beyond-it?traffic_source=rss",
    "date": "2026-12-23T07:23:19+00:00"
-  },
-  {
-   "source": "BBC",
-   "topic": "geo",
-   "title": "Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire",
-   "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-23T07:21:26+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1220/live/1dc0c180-fe70-11f1-b712-a9927e494361.jpg"
   },
   {
    "source": "de Volkskrant",
@@ -433,26 +539,12 @@
    "image": "https://images.cdn.nos.nl/3/4/R/x/E/x/4bGi9vRRLBVLbS7Cz34Aaf5fkp7EmBR4bZmLbr2/8x211x3984x2241-1024x576.webp"
   },
   {
-   "source": "Al Jazeera",
-   "topic": "geo",
-   "title": "US military kills two people in strike on alleged drug boat in Caribbean",
-   "url": "https://www.aljazeera.com/news/2026/12/23/us-military-kills-two-people-in-strike-on-alleged-drug-boat-in-caribbean?traffic_source=rss",
-   "date": "2026-12-23T06:49:52+00:00"
-  },
-  {
    "source": "NU.nl",
    "topic": "nl",
    "title": "Horeca komend jaar opnieuw duurder: Nederlander houdt hand op de knip",
    "url": "https://www.nu.nl/economie/6420767/horeca-komend-jaar-opnieuw-duurder-nederlander-houdt-hand-op-de-knip.html",
    "date": "2026-12-23T06:47:17+00:00",
    "image": "https://images.nu.nl/m/6iixahradvq3_sqr256/1961/0/4480/4480/horeca-komend-jaar-opnieuw-duurder-nederlander-houdt-hand-op-de-knip.jpg"
-  },
-  {
-   "source": "Al Jazeera",
-   "topic": "geo",
-   "title": "Mexican fisherman says SpaceX is hurting his catch",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/mexican-fisherman-says-spacex-is-hurting-his-catch?traffic_source=rss",
-   "date": "2026-12-23T06:43:04+00:00"
   },
   {
    "source": "NU.nl",
@@ -478,22 +570,6 @@
    "image": "https://images.nu.nl/m/2spxvxra7xg5_sqr256/1043/0/3667/3667/stemactrice-achter-lucia-in-gta-vi-uitgeput-en-dankbaar-na-intens-jaar.jpg"
   },
   {
-   "source": "NU.nl",
-   "topic": "nl",
-   "title": "Burgemeester Auckland drinkt niet meer in openbaar na bedreigen journalist",
-   "url": "https://www.nu.nl/buitenland/6420760/burgemeester-auckland-drinkt-niet-meer-in-openbaar-na-bedreigen-journalist.html",
-   "date": "2026-12-23T06:29:08+00:00",
-   "image": "https://images.nu.nl/m/gkixglwae3fu_sqr256/262/0/2767/2767/burgemeester-auckland-drinkt-niet-meer-in-openbaar-na-bedreigen-journalist.jpg"
-  },
-  {
-   "source": "NU.nl",
-   "topic": "nl",
-   "title": "Het jaar van golfer Joost Luiten: 'Dat met die caddie had anders gemoeten'",
-   "url": "https://www.nu.nl/sport-overig/6420032/het-jaar-van-golfer-joost-luiten-dat-met-die-caddie-had-anders-gemoeten.html",
-   "date": "2026-12-23T06:24:35+00:00",
-   "image": "https://images.nu.nl/m/ylzxhgnaqmdh_sqr256/350/0/1080/1080/het-jaar-van-golfer-joost-luiten-dat-met-die-caddie-had-anders-gemoeten.jpg"
-  },
-  {
    "source": "NOS",
    "topic": "nl",
    "title": "Baarle-Nassau wil dat vuurwerkwinkels sluiten of verkoop aan Nederlanders stoppen",
@@ -507,13 +583,6 @@
    "title": "Ukraine: Russia strikes Kyiv ahead of Christmas ceasefire",
    "url": "https://www.dw.com/en/ukraine-russia-strikes-kyiv-ahead-of-christmas-ceasefire/a-80282545?maca=en-rss-en-all-1573-rdf",
    "date": "2026-12-23T06:21:00+00:00"
-  },
-  {
-   "source": "Al Jazeera",
-   "topic": "geo",
-   "title": "Syria wants Assad regime to face justice, but returns from Russia unlikely",
-   "url": "https://www.aljazeera.com/news/2026/12/23/syria-wants-assad-regime-to-face-justice-but-returns-from-russia-unlikely?traffic_source=rss",
-   "date": "2026-12-23T06:18:09+00:00"
   },
   {
    "source": "CNBC",
@@ -531,13 +600,6 @@
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8bb3/live/841edd70-fe9a-11f1-b462-6bbda1ac84cb.jpg"
   },
   {
-   "source": "Al Jazeera",
-   "topic": "geo",
-   "title": "Why ancient Greece and Rome still matter to the European far right",
-   "url": "https://www.aljazeera.com/features/2026/12/23/why-ancient-greece-and-rome-still-matter-to-the-european-far-right?traffic_source=rss",
-   "date": "2026-12-23T06:14:47+00:00"
-  },
-  {
    "source": "DW",
    "topic": "geo",
    "title": "Could Russia-Ukraine Christmas truce lead to a longer ceasefire?",
@@ -552,13 +614,6 @@
    "date": "2026-12-23T06:00:25+00:00"
   },
   {
-   "source": "CNBC",
-   "topic": "fin",
-   "title": "Nvidia’s $70 billion investment spree in 2026 deepens AI companies’ reliance on chipmaker",
-   "url": "https://www.cnbc.com/2026/12/23/nvidia-investment-spree-2026.html",
-   "date": "2026-12-23T06:00:01+00:00"
-  },
-  {
    "source": "NRC",
    "topic": "nl",
    "title": "Goed nieuws voor surveillanceliefhebbers: een surveillancebot stelde een dossier over mij samen",
@@ -567,20 +622,20 @@
    "image": "https://images.nrc.nl/25hX_nRzEbnPBR3lS38Uoxp6Zok=/1280x/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2026/12/22155331/web-221226ECO_2040154303_Surveillance.jpg"
   },
   {
+   "source": "de Volkskrant",
+   "topic": "nl",
+   "title": "Voormalig hoofd nationale bank, die met regering in de clinch lag over corruptie, voorgedragen als nieuwe premier Servië",
+   "url": "https://www.volkskrant.nl/buitenland/voormalig-hoofd-nationale-bank-die-met-regering-in-de-clinch-lag-over-corruptie-voorgedragen-als-nieuwe-premier-servie~b61e22c9/",
+   "date": "2026-12-23T05:50:00+00:00",
+   "image": "https://image.volkskrant.nl/281573057/feature-crop/320/320/afbeelding"
+  },
+  {
    "source": "NOS",
    "topic": "nl",
    "title": "Wekdienst 23/12: kerstbestand Oekraïne en Rusland verwacht • Uitspraak in zaak-Promes",
    "url": "https://nos.nl/l/2645084",
    "date": "2026-12-23T05:47:41+00:00",
    "image": "https://images.cdn.nos.nl/1/G/8/B/A/1/NDuNoD7f5XW7eyeQ3akpbXhSvTzz3tGpDUhMTsE/0x0x1920x1080-1024x576.webp"
-  },
-  {
-   "source": "NU.nl",
-   "topic": "nl",
-   "title": "Premier Eisenkot noemt Trump bij eerste ontmoeting 'de beste vriend van Israël'",
-   "url": "https://www.nu.nl/midden-oostenconflict/6420758/premier-eisenkot-noemt-trump-bij-eerste-ontmoeting-de-beste-vriend-van-israel.html",
-   "date": "2026-12-23T05:20:17+00:00",
-   "image": "https://images.nu.nl/m/08txmsjatqms_sqr256/2088/547/4657/4657/premier-eisenkot-noemt-trump-bij-eerste-ontmoeting-de-beste-vriend-van-israel.jpg"
   },
   {
    "source": "CNBC",
@@ -637,40 +692,11 @@
    "image": "https://www.livemint.com/lm-img/img/2026/12/23/1600x900/logo/T1-Airport-Fog-5_1767143430467_1767143437624_1798000463114_komZ_42a761b5-cfd4-4999-88cb-7513550037ac_lOlv.jpg"
   },
   {
-   "source": "Politico Europe",
-   "topic": "geo",
-   "title": "Wie kommt die deutsche Wirtschaft aus der Krise?",
-   "url": "https://www.politico.eu/podcast/berlin-playbook-podcast/wie-kommt-die-deutsche-wirtschaft-aus-der-krise/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-   "date": "2026-12-23T04:30:00+00:00"
-  },
-  {
-   "source": "Politico Europe",
-   "topic": "geo",
-   "title": "Wie macht man eine Brennpunktschule zum Vorzeigeprojekt? Mit dem Schulleiter des Jahres Dr. Björn Nießen",
-   "url": "https://www.politico.eu/podcast/berlin-playbook-podcast/wie-macht-man-eine-brennpunktschule-zum-vorzeigeprojekt-mit-dem-schulleiter-des-jahres-dr-bjorn-niesen/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-   "date": "2026-12-23T04:30:00+00:00"
-  },
-  {
    "source": "DW",
    "topic": "geo",
    "title": "Ukraine: IMF releases $1.6 billion, warns debt remains 'unsustainable'",
    "url": "https://www.dw.com/en/ukraine-imf-releases-1-6-billion-warns-debt-remains-unsustainable/a-80283025?maca=en-rss-en-all-1573-rdf",
    "date": "2026-12-23T04:04:00+00:00"
-  },
-  {
-   "source": "DW",
-   "topic": "geo",
-   "title": "Clint Eastwood, Oscar-winning director and actor, dies at 96",
-   "url": "https://www.dw.com/en/clint-eastwood-oscar-winning-director-and-actor-dies-at-96/a-80283027?maca=en-rss-en-all-1573-rdf",
-   "date": "2026-12-23T04:01:00+00:00"
-  },
-  {
-   "source": "de Volkskrant",
-   "topic": "nl",
-   "title": "Peace 2000 voor 150 duizend euro opgelicht: hoe komen kerstcadeaus nu bij Oekraïense kinderen?",
-   "url": "https://www.volkskrant.nl/economie/peace-2000-voor-150-duizend-euro-opgelicht-hoe-komen-kerstcadeaus-nu-bij-oekraiense-kinderen~b4dc460f/",
-   "date": "2026-12-23T04:00:39+00:00",
-   "image": "https://image.volkskrant.nl/281542087/feature-crop/320/320/afbeelding"
   },
   {
    "source": "NRC",
@@ -712,21 +738,6 @@
    "date": "2026-12-23T03:11:07+00:00"
   },
   {
-   "source": "Politico Europe",
-   "topic": "geo",
-   "title": "Italy reopens a murky Cold War cold case: The murder of filmmaker Pasolini",
-   "url": "https://www.politico.eu/article/italy-cold-war-cold-case-pier-paolo-pasolini-murder/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-   "date": "2026-12-23T03:00:00+00:00",
-   "image": "https://www.politico.eu/wp-content/uploads/2026/12/23/GettyImages-505808666-1024x777.jpg"
-  },
-  {
-   "source": "Politico Europe",
-   "topic": "geo",
-   "title": "Laura Kuenssberg spills Westminster’s secrets",
-   "url": "https://www.politico.eu/podcast/westminster-insider/laura-kuenssberg-spills-westminsters-secrets/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-   "date": "2026-12-23T03:00:00+00:00"
-  },
-  {
    "source": "Mint",
    "topic": "india",
    "title": "Trump’s presidential library foundation signs deal to purchase Red Cross HQ for $25 mn, Democrats vow to block sale",
@@ -757,14 +768,6 @@
    "url": "https://www.nrc.nl/nieuws/2026/12/23/clint-eastwood-stoicijnse-acteur-meesterlijke-regisseur-a4913771",
    "date": "2026-12-23T01:55:17+00:00",
    "image": "https://images.nrc.nl/NIABANB7eKG6cPTKNUV0FUsnemc=/1280x/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2025/11/26165437/data113327852-ece4ad.jpg"
-  },
-  {
-   "source": "NOS",
-   "topic": "nl",
-   "title": "Doden bij Russische aanvallen op Oekraïne, dag voor aangekondigd staakt-het-vuren",
-   "url": "https://nos.nl/l/2645076",
-   "date": "2026-12-23T01:46:18+00:00",
-   "image": "https://images.cdn.nos.nl/2/A/n/x/h/W/iNjKspavssYNqwmErecWkVbZBGRUFC21v18R9GU/0x0x1280x720-1024x576.webp"
   },
   {
    "source": "Mint",
@@ -867,14 +870,6 @@
    "url": "https://www.nrc.nl/puzzels/koprol/2026/12/23/",
    "date": "2026-12-23T00:00:04+00:00",
    "image": "https://images.nrc.nl/3vFoaQmbIh0E67D2OlQ5XlxvRVk=/1280x/filters:no_upscale():format(jpeg):fill(f8f8f8,true)/s3/static.nrc.nl/taxonomy/81f2d02-Koprol_itemafbeelding.png"
-  },
-  {
-   "source": "NRC",
-   "topic": "nl",
-   "title": "Cijferblok",
-   "url": "https://www.nrc.nl/puzzels/cijferblok/2026/12/23/",
-   "date": "2026-12-23T00:00:04+00:00",
-   "image": "https://images.nrc.nl/FnadJj6I0FazaNlj2iYCOQ5ei_k=/1280x/filters:no_upscale():format(jpeg):fill(f8f8f8,true)/s3/static.nrc.nl/taxonomy/6cf24d7-Cijferblok_itemafbeelding.png"
   },
   {
    "source": "CNBC",
@@ -995,13 +990,6 @@
    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/STKS537_AI_MATH_8.jpg?quality=90&strip=all&crop=0,0,100,100"
   },
   {
-   "source": "Politico Europe",
-   "topic": "geo",
-   "title": "CDC outlines its plan to fix America’s measles problem",
-   "url": "https://www.politico.com/news/2026/12/22/cdc-outlines-its-plan-to-fix-americas-measles-problem-01224274?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-   "date": "2026-12-22T19:36:15+00:00"
-  },
-  {
    "source": "The Verge",
    "topic": "tech",
    "title": "Xbox service is ‘back to normal’ after this morning’s outage",
@@ -1018,26 +1006,12 @@
    "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/zeldaTOP-1152x648-1797955688.jpg"
   },
   {
-   "source": "Politico Europe",
-   "topic": "geo",
-   "title": "Resignation calls hound Mitsotakis as Greek spyware case heats up",
-   "url": "https://www.politico.eu/article/greek-prime-minister-mitsotakis-faces-new-calls-to-resign-as-spyware-case-heats-up/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-   "date": "2026-12-22T19:28:06+00:00"
-  },
-  {
    "source": "de Volkskrant",
    "topic": "nl",
    "title": "Trump-stichting koopt voor een prikkie monumentaal pand in Washington, terwijl het Rode Kruis er nog kantoor houdt",
    "url": "https://www.volkskrant.nl/buitenland/trump-stichting-koopt-voor-een-prikkie-monumentaal-pand-in-washington-terwijl-het-rode-kruis-er-nog-kantoor-houdt~bcf465e2/",
    "date": "2026-12-22T19:19:30+00:00",
    "image": "https://image.volkskrant.nl/281571341/feature-crop/320/320/afbeelding"
-  },
-  {
-   "source": "Politico Europe",
-   "topic": "geo",
-   "title": "EU runs short of options to fend off US chip export curbs",
-   "url": "https://www.politico.eu/article/eu-seeks-talks-with-us-over-chip-curbs-holds-fire-on-retaliation/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-   "date": "2026-12-22T19:09:23+00:00"
   },
   {
    "source": "Financial Times",
@@ -1048,44 +1022,12 @@
    "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F2dc74d56-dbef-4f0c-9b92-dccb3efc3452.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down"
   },
   {
-   "source": "de Volkskrant",
-   "topic": "nl",
-   "title": "‘Shape shift’ prestigieuze Einstein Telescoop nadelig voor Nederland",
-   "url": "https://www.volkskrant.nl/politiek/shape-shift-prestigieuze-einstein-telescoop-nadelig-voor-nederland~bc071498/",
-   "date": "2026-12-22T18:53:00+00:00",
-   "image": "https://image.volkskrant.nl/255677929/feature-crop/320/320/afbeelding"
-  },
-  {
    "source": "Mint",
    "topic": "india",
    "title": "Maradona’s Doctor Found Guilty on Homicide Charge, Judge Rules",
    "url": "https://www.livemint.com/news/maradonas-doctor-found-guilty-on-homicide-charge-judge-rules-11797965311719.html",
    "date": "2026-12-22T18:48:31+00:00",
    "image": "https://www.livemint.com/lm-img/img/2024/12/06/1600x900/logo/news_3_1733464427658_1733464446564.jpg"
-  },
-  {
-   "source": "de Volkskrant",
-   "topic": "nl",
-   "title": "ABN Amro stopt dienstverlening aan Internationaal Strafhof uit vrees voor Amerikaanse strafmaatregelen",
-   "url": "https://www.volkskrant.nl/buitenland/abn-amro-stopt-dienstverlening-aan-internationaal-strafhof-uit-vrees-voor-amerikaanse-strafmaatregelen~b04d375d/",
-   "date": "2026-12-22T18:32:00+00:00",
-   "image": "https://image.volkskrant.nl/279563502/feature-crop/320/320/afbeelding"
-  },
-  {
-   "source": "Mint",
-   "topic": "india",
-   "title": "Who is Khushi? UPSC aspirant from Punjab wins  ₹1 crore in ‘Punjab Da Crorepati’ after answering nine questions",
-   "url": "https://www.livemint.com/news/trends/who-is-khushi-upsc-aspirant-from-punjab-wins-1-crore-in-punjab-da-crorepati-after-answering-nine-questions-11797962831063.html",
-   "date": "2026-12-22T18:31:50+00:00",
-   "image": "https://www.livemint.com/lm-img/img/2026/12/22/1600x900/logo/Punjab-handing-over-the-cheque-for-Rs-1-crore_1797963658649_EBvG_1797963658781_X827_ab93c588-27da-494e-808a-0b02892d4e92_ksAm.jpg"
-  },
-  {
-   "source": "Politico Europe",
-   "topic": "geo",
-   "title": "‘It’s a mess’: US ambassador slams Brussels Airport, new EU border checks",
-   "url": "https://www.politico.eu/article/its-a-mess-us-ambassador-slams-brussels-airport-new-eu-border-checks/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-   "date": "2026-12-22T18:14:06+00:00",
-   "image": "https://www.politico.eu/wp-content/uploads/2026/12/22/GettyImages-2278731338-1024x683.jpg"
   },
   {
    "source": "NU.nl",
@@ -1301,10 +1243,10 @@
   {
    "source": "Wired",
    "topic": "tech",
-   "title": "Audiences Don’t Want AI. Hollywood Should Listen to Them",
-   "url": "https://www.wired.com/story/expired-tired-wired-hollywood-ai/",
+   "title": "MAGA Is Dead. The Battle for ‘America First’ Has Begun",
+   "url": "https://www.wired.com/story/expired-tired-wired-far-right-2027/",
    "date": "2026-12-22T11:00:00+00:00",
-   "image": "https://media.wired.com/photos/6b230a3c937e836bbabb52b7/master/pass/Practical%20effects%20final.jpg"
+   "image": "https://media.wired.com/photos/6b1c8f1b2209bfc9366f5ba9/master/pass/politics_far_right_hard_year_2027.jpg"
   },
   {
    "source": "New Scientist",
