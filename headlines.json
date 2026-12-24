@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-24T07:20:40+00:00",
+ "generated_utc": "2026-12-24T08:40:38+00:00",
  "status": [
   {
    "name": "BBC",
@@ -117,9 +117,8 @@
    "name": "Indian Express",
    "topic": "india",
    "url": "https://indianexpress.com/section/india/feed/",
-   "ok": false,
-   "items": 0,
-   "error": "HTTPError: HTTP Error 403: Forbidden"
+   "ok": true,
+   "items": 8
   },
   {
    "name": "Mint",
@@ -189,43 +188,202 @@
  ],
  "items": [
   {
-   "source": "The Hindu",
-   "topic": "india",
-   "title": "Drought casts a long shadow on Karnataka’s energy sector in 2026",
-   "url": "https://www.thehindu.com/news/national/karnataka/drought-casts-a-long-shadow-on-karnatakas-energy-sector-in-2026/article71845134.ece",
-   "date": "2026-12-24T07:18:47+00:00",
-   "image": "https://th-i.thgim.com/public/incoming/y39292/article71846440.ece/alternates/LANDSCAPE_1200/2501_18_3_2026_12_32_34_3_IMG_3958.JPEG"
+   "source": "DW",
+   "topic": "geo",
+   "title": "India news: Dense fog descends over New Delhi",
+   "url": "https://www.dw.com/en/india-news-dense-fog-descends-over-new-delhi/live-80290669?maca=en-rss-en-all-1573-rdf",
+   "date": "2026-12-24T08:36:00+00:00"
   },
   {
    "source": "The Hindu",
    "topic": "india",
-   "title": "Decapitated body of woman found by the roadside in Coimbatore",
-   "url": "https://www.thehindu.com/news/national/tamil-nadu/decapitated-body-of-woman-found-by-the-roadside-in-coimbatore/article71851698.ece",
-   "date": "2026-12-24T07:18:22+00:00",
-   "image": "https://th-i.thgim.com/public/incoming/hj21p6/article71851972.ece/alternates/LANDSCAPE_1200/iStock-1481903146.jpg"
+   "title": "Will call those who bow down ‘traitors’; don’t care if anyone takes offence: Rahul",
+   "url": "https://www.thehindu.com/news/national/will-call-those-who-bow-down-traitors-dont-care-if-anyone-takes-offence-rahul/article71852106.ece",
+   "date": "2026-12-24T08:25:33+00:00",
+   "image": "https://th-i.thgim.com/public/incoming/cbxdd7/article71852121.ece/alternates/LANDSCAPE_1200/20261218287L.jpg"
   },
   {
    "source": "The Hindu",
    "topic": "india",
-   "title": "Got a new life, looking forward to resuming teaching: Khan Sir",
-   "url": "https://www.thehindu.com/news/national/bihar/got-a-new-life-looking-forward-to-resuming-teaching-khan-sir/article71851953.ece",
-   "date": "2026-12-24T07:17:08+00:00",
-   "image": "https://th-i.thgim.com/public/incoming/gyqn9x/article71851956.ece/alternates/LANDSCAPE_1200/PTI12_24_2026_000149B.jpg"
+   "title": "'Yogi-Modi jodi, vikas ki kamar todi': Congress slams UP government on unspent budget",
+   "url": "https://www.thehindu.com/news/national/uttar-pradesh/yogi-modi-jodi-vikas-ki-kamar-todi-congress-slams-up-government-on-unspent-budget/article71851823.ece",
+   "date": "2026-12-24T08:24:56+00:00",
+   "image": "https://th-i.thgim.com/public/incoming/41o2ep/article71851908.ece/alternates/LANDSCAPE_1200/13_BM_Uttar-PraGONFJ69V1.3.jpg.jpg"
+  },
+  {
+   "source": "CNBC",
+   "topic": "fin",
+   "title": "Stock futures higher as chips stocks, trade deal extension bolster year-end rally: Live updates",
+   "url": "https://www.cnbc.com/2026/12/23/stock-market-today-live-updates.html",
+   "date": "2026-12-24T08:24:16+00:00"
   },
   {
    "source": "The Hindu",
    "topic": "india",
-   "title": "Pressure mounts to complete Jhanjavati irrigation project in Andhra Pradesh after 50 years",
-   "url": "https://www.thehindu.com/news/national/andhra-pradesh/pressure-mounts-to-complete-jhanjavati-irrigation-project-in-andhra-pradesh-after-50-years/article71851260.ece",
-   "date": "2026-12-24T07:13:57+00:00",
-   "image": "https://th-i.thgim.com/public/news/national/andhra-pradesh/rl0ac6/article71851954.ece/alternates/LANDSCAPE_1200/Project.jpeg"
+   "title": "Air India to shift back its major operational hub to Mumbai from New Delhi: Maharashtra CM Fadnavis",
+   "url": "https://www.thehindu.com/news/national/maharashtra/air-india-to-shift-back-its-major-operational-hub-to-mumbai-from-new-delhi-maharashtra-cm-fadnavis/article71852104.ece",
+   "date": "2026-12-24T08:23:45+00:00",
+   "image": "https://th-i.thgim.com/public/incoming/xretx7/article71852112.ece/alternates/LANDSCAPE_1200/20250210160L.jpg"
   },
   {
    "source": "The Hindu",
    "topic": "india",
-   "title": "Winter Session of Parliament Day 4 LIVE updates: Banking Reforms Bill referred to Standing Committee of Finance",
-   "url": "https://www.thehindu.com/news/national/winter-session-of-parliament-day-4-live-updates-december-24-2026/article71851324.ece",
-   "date": "2026-12-24T07:13:39+00:00"
+   "title": "Revocation of Keralam ADGP Ajith Kumar’s suspension sparks dissent within ruling Congress",
+   "url": "https://www.thehindu.com/news/national/kerala/revocation-of-keralam-adgp-ajith-kumars-suspension-sparks-dissent-in-congress/article71852070.ece",
+   "date": "2026-12-24T08:21:52+00:00",
+   "image": "https://th-i.thgim.com/public/news/national/kerala/p6cs67/article71852095.ece/alternates/LANDSCAPE_1200/M.R._Ajith_Kumar2.jpg"
+  },
+  {
+   "source": "DW",
+   "topic": "geo",
+   "title": "Germany news: Women shoulder more work over Christmas holiday",
+   "url": "https://www.dw.com/en/germany-news-women-shoulder-more-work-over-christmas-holiday/live-80290454?maca=en-rss-en-all-1573-rdf",
+   "date": "2026-12-24T08:19:00+00:00"
+  },
+  {
+   "source": "The Hindu",
+   "topic": "india",
+   "title": "Demolition of encroachments in Kolathur: Supreme Court stays Madras High Court order",
+   "url": "https://www.thehindu.com/news/national/demolition-of-encroachments-in-kolathur-supreme-court-stays-madras-high-court-order/article71852083.ece",
+   "date": "2026-12-24T08:09:42+00:00",
+   "image": "https://th-i.thgim.com/public/incoming/o7281/article71629814.ece/alternates/LANDSCAPE_1200/NKV-SupremeCourt"
+  },
+  {
+   "source": "The Hindu",
+   "topic": "india",
+   "title": "MNS workers vandalise BJP MLA office over comments on Raj Thackeray",
+   "url": "https://www.thehindu.com/news/national/maharashtra/mns-workers-vandalise-mumbai-bjp-chiefs-office-after-his-comments-against-raj-thackeray/article71851844.ece",
+   "date": "2026-12-24T08:08:00+00:00",
+   "image": "https://th-i.thgim.com/public/incoming/nimho8/article71851861.ece/alternates/LANDSCAPE_1200/MNS%20RALLY"
+  },
+  {
+   "source": "Al Jazeera",
+   "topic": "geo",
+   "title": "South Korean students protest against chief justice’s impeachment",
+   "url": "https://www.aljazeera.com/news/2026/12/24/south-korean-students-protest-against-chief-justices-impeachment?traffic_source=rss",
+   "date": "2026-12-24T08:07:24+00:00"
+  },
+  {
+   "source": "Al Jazeera",
+   "topic": "geo",
+   "title": "The Arab world must tame the panther of identity",
+   "url": "https://www.aljazeera.com/opinions/2026/12/24/the-arab-world-must-tame-the-panther-of-identity?traffic_source=rss",
+   "date": "2026-12-24T08:04:35+00:00"
+  },
+  {
+   "source": "The Guardian",
+   "topic": "clim",
+   "title": "Curb chemicals linked to infertility, cancer and brain damage, UN urges",
+   "url": "https://www.theguardian.com/business/2026/dec/24/endocrine-disrupting-chemicals-infertility-cancer-brain-damage-children-un-report",
+   "date": "2026-12-24T08:00:55+00:00"
+  },
+  {
+   "source": "New Scientist",
+   "topic": "sci",
+   "title": "We’ll soon find out if banning social media boosts children’s mental health",
+   "url": "https://www.newscientist.com/article/2602885-well-soon-find-out-if-banning-social-media-boosts-childrens-mental-health/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+   "date": "2026-12-24T08:00:00+00:00",
+   "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_322771242_a14229.jpg"
+  },
+  {
+   "source": "The Hindu",
+   "topic": "india",
+   "title": "FM introduces banking reforms bill to hike FDI in PSU banks in Lok Sabha; referred to Standing Committee",
+   "url": "https://www.thehindu.com/news/national/fm-introduces-banking-reforms-bill-to-hike-fdi-in-psu-banks-in-lok-sabha-referred-to-standing-committee/article71852061.ece",
+   "date": "2026-12-24T07:59:02+00:00",
+   "image": "https://th-i.thgim.com/public/incoming/guzifu/article71852063.ece/alternates/LANDSCAPE_1200/PTI12_24_2026_000191B.jpg"
+  },
+  {
+   "source": "NOS",
+   "topic": "nl",
+   "title": "Aantal gelovigen in Nederland neemt af, maar kerk- en moskeebezoek stijgt juist",
+   "url": "https://nos.nl/l/2645206",
+   "date": "2026-12-24T07:56:06+00:00",
+   "image": "https://images.cdn.nos.nl/4/F/E/k/f/L/bzy7ML2cTAPkh2WzpoVLR6FtjTyXZQyTkUZe5rU/8x552x3984x2241-1024x576.webp"
+  },
+  {
+   "source": "The Hindu",
+   "topic": "india",
+   "title": "Suspected ganja seized from flat visited by actor Sreenath Bhasi before car crash",
+   "url": "https://www.thehindu.com/news/national/kerala/suspected-ganja-seized-from-flat-visited-by-actor-sreenath-bhasi-before-car-crash/article71851969.ece",
+   "date": "2026-12-24T07:55:57+00:00",
+   "image": "https://th-i.thgim.com/public/incoming/j7pw8m/article71852060.ece/alternates/LANDSCAPE_1200/IMG_Sreenath_Bhasi_2_1_MKGVM1CF.jpg"
+  },
+  {
+   "source": "BBC",
+   "topic": "geo",
+   "title": "Two-day Christmas ceasefire between Ukraine and Russia in force after heavy bombardment",
+   "url": "https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-24T07:48:00+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/df9c/live/76a57e50-fee1-11f1-9964-5fae67907ab3.jpg"
+  },
+  {
+   "source": "de Volkskrant",
+   "topic": "nl",
+   "title": "Live: VK beperkt hobbydrones in de buurt van defensielocaties uit vrees voor aanslagen",
+   "url": "https://www.volkskrant.nl/buitenland/liveblog-hybride-oorlog-rusland-eu-navo~b08413ca/",
+   "date": "2026-12-24T07:47:00+00:00",
+   "image": "https://image.volkskrant.nl/278316694/feature-crop/320/320/een-dji-mini-2-drone-met-4-k-camera-24-september-2026"
+  },
+  {
+   "source": "Al Jazeera",
+   "topic": "geo",
+   "title": "Can India challenge China’s manufacturing dominance?",
+   "url": "https://www.aljazeera.com/video/counting-the-cost/2026/12/24/can-india-challenge-chinas-manufacturing-dominance?traffic_source=rss",
+   "date": "2026-12-24T07:46:27+00:00"
+  },
+  {
+   "source": "Indian Express",
+   "topic": "india",
+   "title": "Gaganyaan delay: India’s first uncrewed space mission pushed to 2027",
+   "url": "https://indianexpress.com/article/india/isro-gaganyaan-first-uncrewed-g1-mission-delayed-2027-jitendra-singh-11019342/",
+   "date": "2026-12-24T07:45:19+00:00",
+   "image": "https://images.indianexpress.com/2026/12/ISRO-Gaganyaan-file.webp"
+  },
+  {
+   "source": "Mint",
+   "topic": "india",
+   "title": "Wellness, nutraceutical space gears up for a deal-making spree in 2027",
+   "url": "https://www.livemint.com/news/india/wellness-nutraceuticals-deals-acquisitions-india-11798054499543.html",
+   "date": "2026-12-24T07:42:35+00:00",
+   "image": "https://www.livemint.com/lm-img/img/2026/12/24/1600x900/logo/headache-pain-pills-medication-159211_1729932236026_1798097964844_d1S4_a9445028-ece6-4171-8811-2040213fb636_Uzbw.jpeg"
+  },
+  {
+   "source": "NU.nl",
+   "topic": "nl",
+   "title": "Ook Jasmine Sendar moet GTST verlaten: 'Ga het absoluut missen'",
+   "url": "https://www.nu.nl/media/6420878/ook-jasmine-sendar-moet-gtst-verlaten-ga-het-absoluut-missen.html",
+   "date": "2026-12-24T07:42:16+00:00",
+   "image": "https://images.nu.nl/m/wytxe8vaxua0_sqr256/1519/0/5245/5245/ook-jasmine-sendar-moet-gtst-verlaten-ga-het-absoluut-missen.jpg"
+  },
+  {
+   "source": "Al Jazeera",
+   "topic": "geo",
+   "title": "Bomb kills at least 12 people at funeral ceremony in northwestern Pakistan",
+   "url": "https://www.aljazeera.com/news/2026/12/24/bomb-kills-at-least-10-people-at-funeral-ceremony-in-northwestern-pakistan?traffic_source=rss",
+   "date": "2026-12-24T07:41:07+00:00"
+  },
+  {
+   "source": "Indian Express",
+   "topic": "india",
+   "title": "Jinnah row reaches Uttarakhand: Dhami targets Congress, Harish Rawat invokes Savarkar",
+   "url": "https://indianexpress.com/article/india/muhammad-ali-jinnah-uttarakhand-pushkar-singh-dhami-congress-harish-rawat-savarkar-11019336/",
+   "date": "2026-12-24T07:35:17+00:00",
+   "image": "https://images.indianexpress.com/2026/12/savarkar-jinnah.jpg"
+  },
+  {
+   "source": "Al Jazeera",
+   "topic": "geo",
+   "title": "‘It wasn’t easy’: The Rohingya who went to ICJ to win rare genocide ruling",
+   "url": "https://www.aljazeera.com/news/2026/12/24/it-wasnt-easy-the-rohingya-who-went-to-icj-to-win-rare-genocide-ruling?traffic_source=rss",
+   "date": "2026-12-24T07:33:27+00:00"
+  },
+  {
+   "source": "Al Jazeera",
+   "topic": "geo",
+   "title": "Malaysia king orders ministers who resigned to stay on amid political row",
+   "url": "https://www.aljazeera.com/news/2026/12/24/malaysia-king-orders-ministers-who-resigned-to-stay-on-amid-political-row?traffic_source=rss",
+   "date": "2026-12-24T07:13:41+00:00"
   },
   {
    "source": "NOS",
@@ -236,43 +394,27 @@
    "image": "https://images.cdn.nos.nl/5/7/E/u/H/K/BrbtKrDgxfFUTETo2jPFtBvtPkK8or7oqKdG213/8x212x3984x2241-1024x576.webp"
   },
   {
-   "source": "The Hindu",
-   "topic": "india",
-   "title": "Four dead, two injured in road accident in Bagalkot",
-   "url": "https://www.thehindu.com/news/national/karnataka/four-dead-two-injured-in-road-accident-in-bagalkot/article71851896.ece",
-   "date": "2026-12-24T07:10:41+00:00"
-  },
-  {
-   "source": "The Hindu",
-   "topic": "india",
-   "title": "UN urges India, Bangladesh to resolve Hasina return issue in 'spirit of good neighbourly relations'",
-   "url": "https://www.thehindu.com/news/international/un-urges-india-bangladesh-to-resolve-hasina-return-issue-in-spirit-of-good-neighbourly-relations/article71851915.ece",
-   "date": "2026-12-24T07:09:58+00:00",
-   "image": "https://th-i.thgim.com/public/incoming/cd4e6t/article71851940.ece/alternates/LANDSCAPE_1200/Nearby1_G39GVIU2C.1G39GVJAVL.3.jpg"
-  },
-  {
-   "source": "BBC",
-   "topic": "geo",
-   "title": "Two-day Christmas ceasefire between Ukraine and Russia in force after heavy bombardment",
-   "url": "https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-24T07:09:37+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/df9c/live/76a57e50-fee1-11f1-9964-5fae67907ab3.jpg"
-  },
-  {
-   "source": "The Hindu",
-   "topic": "india",
-   "title": "Stalin writes to Centre to revoke wildlife clearance for Mekedatu project",
-   "url": "https://www.thehindu.com/news/national/tamil-nadu/stalin-writes-to-centre-to-revoke-wildlife-clearance-for-mekedatu-project/article71851901.ece",
-   "date": "2026-12-24T07:07:20+00:00",
-   "image": "https://th-i.thgim.com/public/news/national/tamil-nadu/p3wrko/article71851918.ece/alternates/LANDSCAPE_1200/HaSN_ybb0AAXmjM.jpeg"
-  },
-  {
    "source": "NOS",
    "topic": "nl",
    "title": "Ravage na ramkraak bij juwelier in Sint-Oedenrode",
    "url": "https://nos.nl/l/2645204",
    "date": "2026-12-24T06:57:14+00:00",
    "image": "https://images.cdn.nos.nl/6/M/n/z/S/c/pwxzR8WaEfD1k1nEye9jKtstnqDLDZWDcPPY6W/0x166x1920x1080-1024x576.webp"
+  },
+  {
+   "source": "Al Jazeera",
+   "topic": "geo",
+   "title": "Chilean police clash with protestors over copper mine spill",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/chilean-police-clash-with-protestors-over-copper-mine-spill?traffic_source=rss",
+   "date": "2026-12-24T06:55:16+00:00"
+  },
+  {
+   "source": "Indian Express",
+   "topic": "india",
+   "title": "Quota law, trade pacts: NDA rallies behind PM Modi; Kiren Rijiju hits out at Opposition",
+   "url": "https://indianexpress.com/article/india/nda-parliamentary-party-felicitates-pm-modi-quota-law-trade-deals-11019305/",
+   "date": "2026-12-24T06:52:59+00:00",
+   "image": "https://images.indianexpress.com/2026/12/narendra-modi.webp"
   },
   {
    "source": "Al Jazeera",
@@ -295,13 +437,6 @@
    "url": "https://www.livemint.com/news/india/fiitjee-in-fresh-trouble-parents-win-92-lakh-refund-case-against-coaching-institute-here-s-what-happened-11798093738591.html",
    "date": "2026-12-24T06:36:06+00:00",
    "image": "https://www.livemint.com/lm-img/img/2026/12/24/1600x900/logo/FIITJEE_AI_1798094135392_UXzs_1798094143075_iv9l_6ad14563-e867-4ca1-a239-e4018d425ce7_qqBj.jpg"
-  },
-  {
-   "source": "Al Jazeera",
-   "topic": "geo",
-   "title": "‘He wants to tell stories again’: How reading sessions help Gaza children",
-   "url": "https://www.aljazeera.com/news/2026/12/24/he-wants-to-tell-stories-again-how-reading-sessions-help-gaza-children?traffic_source=rss",
-   "date": "2026-12-24T06:29:52+00:00"
   },
   {
    "source": "NU.nl",
@@ -335,13 +470,6 @@
    "date": "2026-12-24T06:07:43+00:00"
   },
   {
-   "source": "The Guardian",
-   "topic": "clim",
-   "title": "How curious Y-shaped dolosse protect coastlines around the world",
-   "url": "https://www.theguardian.com/news/2026/dec/24/how-curious-y-shaped-dolosse-protect-coastlines-around-the-world",
-   "date": "2026-12-24T06:00:56+00:00"
-  },
-  {
    "source": "CNBC",
    "topic": "fin",
    "title": "AI is accelerating cyberattacks — experts warn of even more damage in 2027",
@@ -373,26 +501,12 @@
    "image": "https://images.cdn.nos.nl/1/6/x/B/K/2/aDjj72toCcaDkomiZWESbeLGPgu2uT8NMW1M58A/0x0x1920x1080-1024x576.webp"
   },
   {
-   "source": "Al Jazeera",
-   "topic": "geo",
-   "title": "Russia, Ukraine begin Christmas ceasefire after a day of deadly strikes",
-   "url": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-begin-christmas-ceasefire-after-a-day-of-deadly-strikes?traffic_source=rss",
-   "date": "2026-12-24T05:45:04+00:00"
-  },
-  {
    "source": "Mint",
    "topic": "india",
    "title": "Sheikh Hasina’s Bangladesh return plan: ‘Gather at Tungipara by Dec 26’; Dhaka warns against illegal entry",
    "url": "https://www.livemint.com/news/world/sheikh-hasina-s-bangldesh-return-plan-gather-at-tungipara-by-dec-26-dhaka-warns-against-illegal-entry-11798089526127.html",
    "date": "2026-12-24T05:44:23+00:00",
    "image": "https://www.livemint.com/lm-img/img/2026/12/24/1600x900/logo/FILES-BANGLADESH-POLITICS-HASINA-4_1798089569624_RHzb_1798089591030_yJRp_ddae109e-2075-4b12-810d-0144250d5ef0_V8sb.jpg"
-  },
-  {
-   "source": "CNBC",
-   "topic": "fin",
-   "title": "Stock futures higher as chips stocks, trade deal extension bolster year-end rally: Live updates",
-   "url": "https://www.cnbc.com/2026/12/23/stock-market-today-live-updates.html",
-   "date": "2026-12-24T05:39:35+00:00"
   },
   {
    "source": "NU.nl",
@@ -411,13 +525,6 @@
    "image": "https://images.nu.nl/m/0ozxdbrao4ao_sqr256/1511/0/3333/3333/spacex-geeft-beperken-van-starlink-in-oekraine-toe-vanwege-gebruik-drones.jpg"
   },
   {
-   "source": "Al Jazeera",
-   "topic": "geo",
-   "title": "Serbia’s ex-central bank chief Dejan Soskic asked to form next government",
-   "url": "https://www.aljazeera.com/news/2026/12/24/serbias-ex-central-bank-chief-dejan-soskic-asked-to-form-next-government?traffic_source=rss",
-   "date": "2026-12-24T05:21:14+00:00"
-  },
-  {
    "source": "Mint",
    "topic": "india",
    "title": "Delhi fog: 70 flights cancelled, 16 delayed at IGI Airport as dense fog disrupts operations",
@@ -431,7 +538,7 @@
    "title": "Zorg en energie duurder, meevallers voor ouders: je portemonnee in 2027",
    "url": "https://www.nu.nl/economie/6420070/zorg-en-energie-duurder-meevallers-voor-ouders-je-portemonnee-in-2027.html",
    "date": "2026-12-24T05:03:04+00:00",
-   "image": "https://images.nu.nl/m/5h8xt73atwxa_sqr256/1640/0/4316/4316/zorg-en-energie-duurder-meevallers-voor-ouders-je-portemonnee-in-2027.jpg"
+   "image": "https://images.nu.nl/m/4eqxjpqakvrt_sqr256/115/0/5504/5504/zorg-en-energie-duurder-meevallers-voor-ouders-je-portemonnee-in-2027.jpg"
   },
   {
    "source": "Financial Times",
@@ -468,10 +575,10 @@
   {
    "source": "Financial Times",
    "topic": "fin",
-   "title": "Global trade: a nativity story",
-   "url": "https://www.ft.com/content/fd7ce2be-d82f-4cf4-8257-104afb831021?syn-25a6b1a6=1",
-   "date": "2026-12-24T05:00:17+00:00",
-   "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F38d29d1d-df82-4c92-b49a-6264e8f6255b.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down"
+   "title": "Democrats acquire the ‘Jesus-speak secret sauce’",
+   "url": "https://www.ft.com/content/23cfee43-bc69-4a78-bbef-f0524f6ad4a6?syn-25a6b1a6=1",
+   "date": "2026-12-24T05:00:09+00:00",
+   "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F8b4d4e1c-5288-4605-b8db-15a19a8c1e61.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down"
   },
   {
    "source": "BBC",
@@ -480,13 +587,6 @@
    "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
    "date": "2026-12-24T04:50:47+00:00",
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/85d9/live/ed059a40-ff2b-11f1-98a3-c1a7b2fcc972.jpg"
-  },
-  {
-   "source": "Al Jazeera",
-   "topic": "geo",
-   "title": "Saudi forces down missile, drones as Houthis claim hits on energy sites",
-   "url": "https://www.aljazeera.com/news/2026/12/24/saudi-forces-down-missile-drones-as-houthis-claim-hits-on-energy-sites?traffic_source=rss",
-   "date": "2026-12-24T04:36:40+00:00"
   },
   {
    "source": "NOS",
@@ -537,28 +637,6 @@
    "image": "https://images.nrc.nl/iiJAi7cl04A4-tLnlDmB7uak3aw=/1280x/filters:no_upscale()/s3/static.nrc.nl/taxonomy/93d656f-NRC%2520Vandaag_Item.jpg"
   },
   {
-   "source": "Al Jazeera",
-   "topic": "geo",
-   "title": "Finland shoots down flying object, probes suspected airspace violation",
-   "url": "https://www.aljazeera.com/news/2026/12/24/finland-shoots-down-flying-object-probes-suspected-airspace-violation?traffic_source=rss",
-   "date": "2026-12-24T03:46:57+00:00"
-  },
-  {
-   "source": "NOS",
-   "topic": "nl",
-   "title": "Delen van de VS getroffen door noodweer vlak voor feestdagen",
-   "url": "https://nos.nl/l/2645192",
-   "date": "2026-12-24T03:45:50+00:00",
-   "image": "https://images.cdn.nos.nl/8/2/2/x/q/S/g3PpoJSoyC7fex4sBbRqz2VRQmRoZSGjG85r6KM/8x419x3984x2241-1024x576.webp"
-  },
-  {
-   "source": "Al Jazeera",
-   "topic": "geo",
-   "title": "Trump signs $1.4 trillion farm bill into law",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/trump-signs-1-4-trillion-farm-bill-into-law?traffic_source=rss",
-   "date": "2026-12-24T03:43:41+00:00"
-  },
-  {
    "source": "BBC",
    "topic": "geo",
    "title": "Peru landslide death toll jumps as rescue efforts continue",
@@ -574,11 +652,20 @@
    "date": "2026-12-24T03:37:00+00:00"
   },
   {
-   "source": "Al Jazeera",
-   "topic": "geo",
-   "title": "Bolivia floods destroy homes as El Nino brings heavy rains",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/24-12-msv-bolivia-floods-el-nino-la-joya?traffic_source=rss",
-   "date": "2026-12-24T03:25:47+00:00"
+   "source": "Indian Express",
+   "topic": "india",
+   "title": "Parliament Winter Session Live Updates: Banking Bills referred to Standing Committee of Finance",
+   "url": "https://indianexpress.com/article/india/parliament-winter-session-live-updates-nirmala-sitharaman-banking-reforms-bill-gst-bills-lok-sabha-rajya-sabha-11018925/",
+   "date": "2026-12-24T03:26:44+00:00",
+   "image": "https://images.indianexpress.com/2026/12/sitharaman_af21bd.jpg"
+  },
+  {
+   "source": "Indian Express",
+   "topic": "india",
+   "title": "India News Live Updates, 24 December 2026: MNS workers vandalise Mumbai BJP chief’s office over Thackeray’s ‘three children’ remark",
+   "url": "https://indianexpress.com/article/india/today-india-breaking-news-live-updates-24-december-2026-balaji-telefilms-firing-encounter-akhilesh-yadav-congress-gaddar-delhi-fog-flights-asansol-mine-blast-11018937/",
+   "date": "2026-12-24T03:24:29+00:00",
+   "image": "https://images.indianexpress.com/2026/12/ameet.jpg"
   },
   {
    "source": "BBC",
@@ -621,12 +708,12 @@
    "image": "https://www.livemint.com/lm-img/img/2026/12/24/1600x900/logo/Questioned_Paper_Bag_Charge_1798078791406_Z0ui_1798078795396_JcPl_e762d457-c836-491f-9b3c-822b46caabd0_rOyx.png"
   },
   {
-   "source": "Mint",
+   "source": "Indian Express",
    "topic": "india",
-   "title": "US-China trade truce: What it means for AI chip exports, rare earth supplies and tariffs, and why fresh tensions persist",
-   "url": "https://www.livemint.com/news/us-news/uschina-trade-truce-what-it-means-for-ai-chip-exports-rare-earth-supplies-and-tariffs-and-why-fresh-tensions-persist-11798077343543.html",
-   "date": "2026-12-24T02:21:56+00:00",
-   "image": "https://www.livemint.com/lm-img/img/2026/12/24/1600x900/logo/Trump_Xi_Summit_1798077923047_Zcth_1798077928582_kY7Y_e0910ad1-e9e3-4463-bace-8abbfd83a173_TF3Z.png"
+   "title": "Thick fog reduces Delhi airport visibility to 300 m; 70 flights cancelled, 16 delayed",
+   "url": "https://indianexpress.com/article/india/delhi-airport-dense-fog-flight-cancelled-delayed-indigo-air-india-advisory-11018880/",
+   "date": "2026-12-24T01:48:26+00:00",
+   "image": "https://images.indianexpress.com/2026/12/Photo-2026-12-24T094843.461.jpg"
   },
   {
    "source": "BBC",
@@ -643,6 +730,22 @@
    "url": "https://spaceflightnow.com/2026/12/24/nasa-orders-emergency-spacewalks-to-replace-space-station-cooling-system-pump/",
    "date": "2026-12-24T01:34:58+00:00",
    "image": "https://spaceflightnow.com/wp-content/uploads/2026/12/iss075e0011109large.jpg"
+  },
+  {
+   "source": "Indian Express",
+   "topic": "india",
+   "title": "Two countries, 7,000 km and one long year: The extraordinary voyage of an Olive Ridley turtle",
+   "url": "https://indianexpress.com/article/india/two-countries-7000-km-and-one-long-year-the-extraordinary-voyage-of-an-olive-ridley-turtle-11018745/",
+   "date": "2026-12-24T01:30:04+00:00",
+   "image": "https://images.indianexpress.com/2026/12/Olive-Ridly.jpeg"
+  },
+  {
+   "source": "Indian Express",
+   "topic": "india",
+   "title": "Have Muslim students vanished from J&K’s higher education? Parliament data sparks fears",
+   "url": "https://indianexpress.com/article/india/this-is-a-structural-collapse-alarm-over-33-5-fall-in-muslim-students-enrolment-in-jk-11018746/",
+   "date": "2026-12-24T01:20:05+00:00",
+   "image": "https://images.indianexpress.com/2026/12/hijab_20261223191421.jpg"
   },
   {
    "source": "NRC",
@@ -720,7 +823,7 @@
    "title": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
    "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
    "date": "2026-12-23T23:54:02+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e206/live/38cbdfb0-ff14-11f1-83aa-1be806eb3ef7.jpg"
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1a33/live/2a8196d0-ff6d-11f1-857b-116d6e26972c.jpg"
   },
   {
    "source": "Financial Times",
@@ -759,14 +862,6 @@
    "url": "https://www.nu.nl/media/6420863/tim-de-wit-sluit-laatste-aflevering-van-het-jaar-af-met-woorden-voor-jeroen-pauw.html",
    "date": "2026-12-23T22:45:29+00:00",
    "image": "https://images.nu.nl/m/ijvxubhagt4o_sqr256/949/0/4312/4312/tim-de-wit-sluit-laatste-aflevering-van-het-jaar-af-met-woorden-voor-jeroen-pauw.jpg"
-  },
-  {
-   "source": "NU.nl",
-   "topic": "nl",
-   "title": "Advocaten Quincy Promes gaan in cassatie na uitspraak hof",
-   "url": "https://www.nu.nl/misdaad/6420861/advocaten-quincy-promes-gaan-in-cassatie-na-uitspraak-hof.html",
-   "date": "2026-12-23T22:20:58+00:00",
-   "image": "https://images.nu.nl/m/j2sxst5a0v97_sqr256/1731/10/3819/3819/advocaten-quincy-promes-gaan-in-cassatie-na-uitspraak-hof.jpg"
   },
   {
    "source": "CNBC",
@@ -913,13 +1008,6 @@
    "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2243365827-1152x648.jpg"
   },
   {
-   "source": "DW",
-   "topic": "geo",
-   "title": "Spain to boycott Eurovision for second year in a row",
-   "url": "https://www.dw.com/en/spain-to-boycott-eurovision-for-second-year-in-a-row/a-80288942?maca=en-rss-en-all-1573-rdf",
-   "date": "2026-12-23T17:27:00+00:00"
-  },
-  {
    "source": "Ars Technica",
    "topic": "tech",
    "title": "Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war”",
@@ -990,21 +1078,6 @@
    "url": "https://www.theverge.com/verge-product-updates/1060629/2026-shipped",
    "date": "2026-12-23T16:00:00+00:00",
    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268925_What_we_built_what_we_learned_and_what_were_taking_into_2027_CVirginia2.jpg?quality=90&strip=all&crop=0,0,100,100"
-  },
-  {
-   "source": "de Volkskrant",
-   "topic": "nl",
-   "title": "Dreigend faillissement zeehondenopvang WEC afgewend, deel schulden kwijtgescholden",
-   "url": "https://www.volkskrant.nl/binnenland/dreigend-faillissement-zeehondenopvang-wec-afgewend-deel-schulden-kwijtgescholden~bed0ac6d/",
-   "date": "2026-12-23T15:46:59+00:00",
-   "image": "https://image.volkskrant.nl/277443346/feature-crop/320/320/afbeelding"
-  },
-  {
-   "source": "DW",
-   "topic": "geo",
-   "title": "Myanmar military announces Christmas ceasefire",
-   "url": "https://www.dw.com/en/myanmar-military-announces-christmas-ceasefire/a-80288164?maca=en-rss-en-all-1573-rdf",
-   "date": "2026-12-23T15:46:00+00:00"
   },
   {
    "source": "The Guardian",
@@ -1102,18 +1175,18 @@
   {
    "source": "Wired",
    "topic": "tech",
-   "title": "The Waymo Wars Are Just Beginning",
-   "url": "https://www.wired.com/story/expired-tired-wired-uber-robotaxi/",
-   "date": "2026-12-23T11:00:00+00:00",
-   "image": "https://media.wired.com/photos/6b230a3c10addacf3aedd322/master/pass/Waymo%20wars%20final.jpg"
-  },
-  {
-   "source": "Wired",
-   "topic": "tech",
    "title": "The Internet Is Barreling Toward Cyber-Conflict ‘Hell’",
    "url": "https://www.wired.com/story/expired-tired-wired-clockwork-orange-internet/",
    "date": "2026-12-23T11:00:00+00:00",
    "image": "https://media.wired.com/photos/6b1b044aee22e44273dd0848/master/pass/Security_Welcome%20to%20the%20%E2%80%98Clockwork%20Orange%E2%80%99%20Internet.jpg"
+  },
+  {
+   "source": "Wired",
+   "topic": "tech",
+   "title": "The Waymo Wars Are Just Beginning",
+   "url": "https://www.wired.com/story/expired-tired-wired-uber-robotaxi/",
+   "date": "2026-12-23T11:00:00+00:00",
+   "image": "https://media.wired.com/photos/6b230a3c10addacf3aedd322/master/pass/Waymo%20wars%20final.jpg"
   },
   {
    "source": "New Scientist",
@@ -1271,14 +1344,6 @@
    "url": "https://www.volkskrant.nl/tech/de-wegbereiders-van-ai-zeven-belangrijke-gezichten-achter-de-huidige-revolutie-te-beginnen-in-1843~b9845b38/",
    "date": "2026-12-22T17:00:00+00:00",
    "image": "https://image.volkskrant.nl/223164219/feature-crop/320/320/portrait-de-ada-lovelace"
-  },
-  {
-   "source": "New Scientist",
-   "topic": "sci",
-   "title": "Biological clocks can give very different results at different times of the day",
-   "url": "https://www.newscientist.com/article/2605960-biological-clocks-can-give-very-different-reults-at-different-times-of-the-day/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-   "date": "2026-12-22T17:00:00+00:00",
-   "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_324591151.jpg"
   },
   {
    "source": "NOS",
