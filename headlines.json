@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-25T07:37:02+00:00",
+ "generated_utc": "2026-12-25T08:52:22+00:00",
  "status": [
   {
    "name": "BBC",
@@ -117,8 +117,9 @@
    "name": "Indian Express",
    "topic": "india",
    "url": "https://indianexpress.com/section/india/feed/",
-   "ok": true,
-   "items": 8
+   "ok": false,
+   "items": 0,
+   "error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
    "name": "Mint",
@@ -190,49 +191,117 @@
   {
    "source": "The Hindu",
    "topic": "india",
-   "title": "Raj Thackeray being targeted to deflect attention from corruption charges: MNS",
-   "url": "https://www.thehindu.com/news/national/maharashtra/raj-thackeray-being-targeted-to-deflect-attention-from-corruption-charges-mns/article71855834.ece",
-   "date": "2026-12-25T07:33:12+00:00",
-   "image": "https://th-i.thgim.com/public/incoming/ca96z4/article71855839.ece/alternates/LANDSCAPE_1200/BH-THACKERAY-CHGEBGQ3RES.3.jpg.jpg"
+   "title": "Former Uttar Pradesh RLD chief Ramashish Rai joins Congress",
+   "url": "https://www.thehindu.com/news/national/uttar-pradesh/former-uttar-pradesh-rld-chief-ramashish-rai-joins-congress/article71855916.ece",
+   "date": "2026-12-25T08:26:27+00:00",
+   "image": "https://th-i.thgim.com/public/news/national/b7j4l7/article71855917.ece/alternates/LANDSCAPE_1200/UPCongress.jpg"
   },
   {
    "source": "The Hindu",
    "topic": "india",
-   "title": "Sena MP introduces private bill to repeal Places of Worship Act",
-   "url": "https://www.thehindu.com/news/national/sena-mp-introduces-private-bill-to-repeal-places-of-worship-act/article71855819.ece",
-   "date": "2026-12-25T07:32:46+00:00",
-   "image": "https://th-i.thgim.com/public/incoming/667032/article71855843.ece/alternates/LANDSCAPE_1200/Screenshot%202026-12-25%20130013.png"
+   "title": "Fisherfolk in Mangaluru urge government to develop three islands near Malpe as an ‘outer port’",
+   "url": "https://www.thehindu.com/news/cities/Mangalore/fisherfolk-in-mangaluru-urge-government-to-develop-three-islands-near-malpe-as-an-outer-port/article71855837.ece",
+   "date": "2026-12-25T08:16:34+00:00",
+   "image": "https://th-i.thgim.com/public/incoming/5ae96c/article71855908.ece/alternates/LANDSCAPE_1200/UDGVP_22-11-2012_18-1-47_23UDUGP2.JPG"
   },
   {
    "source": "The Hindu",
    "topic": "india",
-   "title": "Irula families in Agaram Then to get own homes under Vetri Veedu Scheme",
-   "url": "https://www.thehindu.com/news/cities/chennai/irula-families-in-agaram-then-to-get-own-homes-under-vetri-veedu-scheme/article71854257.ece",
-   "date": "2026-12-25T07:28:45+00:00"
+   "title": "How the ‘taxi mafia’ in Goa is driving tourists away | Explained",
+   "url": "https://www.thehindu.com/news/national/goa/how-the-taxi-mafia-in-goa-is-driving-tourists-away-explained/article71852087.ece",
+   "date": "2026-12-25T08:15:53+00:00",
+   "image": "https://th-i.thgim.com/public/incoming/t4m7pk/article71852090.ece/alternates/LANDSCAPE_1200/2026-09-02T114002Z_1782714086_RC281GAOO6AQ_RTRMADP_3_UBER-LAYOFFS.JPG"
+  },
+  {
+   "source": "Al Jazeera",
+   "topic": "geo",
+   "title": "In Argentina and beyond, IMF surcharges are undermining democracy",
+   "url": "https://www.aljazeera.com/opinions/2026/12/25/in-argentina-and-beyond-imf-surcharges-are-undermining-democracy?traffic_source=rss",
+   "date": "2026-12-25T08:15:01+00:00"
   },
   {
    "source": "The Hindu",
    "topic": "india",
-   "title": "Maharashtra government must act on Jarange's demands amid rising tensions: NCP(SP) MP",
-   "url": "https://www.thehindu.com/news/national/maharashtra/maharashtra-government-must-act-on-jaranges-demands-amid-rising-tensions-ncpsp-mp/article71855816.ece",
-   "date": "2026-12-25T07:16:58+00:00",
-   "image": "https://th-i.thgim.com/public/incoming/nwwdio/article71855828.ece/alternates/LANDSCAPE_1200/Nearby_Shape-wiG1NGNE97S.3.jpg.jpg"
+   "title": "Tamil Nadu govt. announces sports jerseys for Classes IX to XII, blue uniforms for Classes VI-VIII",
+   "url": "https://www.thehindu.com/news/national/tamil-nadu/tamil-nadu-govt-announces-sports-jerseys-for-classes-ix-to-xii-blue-uniforms-for-classes-vi-viii/article71855764.ece",
+   "date": "2026-12-25T08:13:43+00:00",
+   "image": "https://th-i.thgim.com/public/incoming/d0zafi/article71855900.ece/alternates/LANDSCAPE_1200/BVR_5165.JPG"
   },
   {
    "source": "The Hindu",
    "topic": "india",
-   "title": "Why did a Madras High Court judge warn of President’s rule in Tamil Nadu? | Explained",
-   "url": "https://www.thehindu.com/news/national/tamil-nadu/why-did-a-madras-high-court-judge-warn-of-presidents-rule-in-tamil-nadu-explained/article71855615.ece",
-   "date": "2026-12-25T07:16:18+00:00",
-   "image": "https://th-i.thgim.com/public/incoming/ohvhk5/article71855817.ece/alternates/LANDSCAPE_1200/DSC_1252.JPG"
+   "title": "12 children injured as school bus overturns in Madhya Pradesh",
+   "url": "https://www.thehindu.com/news/national/madhya-pradesh/school-children-injured-as-bus-overturns-in-madhya-pradesh/article71855882.ece",
+   "date": "2026-12-25T08:09:37+00:00"
+  },
+  {
+   "source": "The Hindu",
+   "topic": "india",
+   "title": "Supreme Court invokes Article 142 powers to appoint Scheduled Caste woman as Delhi district judge",
+   "url": "https://www.thehindu.com/news/national/supreme-court-invokes-article-142-powers-to-appoint-scheduled-caste-woman-as-delhi-district-judge/article71855887.ece",
+   "date": "2026-12-25T08:08:11+00:00",
+   "image": "https://th-i.thgim.com/public/incoming/o7281/article71629814.ece/alternates/LANDSCAPE_1200/NKV-SupremeCourt"
+  },
+  {
+   "source": "Al Jazeera",
+   "topic": "geo",
+   "title": "Christmas is becoming a luxury for too many Africans",
+   "url": "https://www.aljazeera.com/opinions/2026/12/25/christmas-is-becoming-a-luxury-for-too-many-africans?traffic_source=rss",
+   "date": "2026-12-25T08:06:18+00:00"
   },
   {
    "source": "NU.nl",
    "topic": "nl",
-   "title": "Europa boos dat boeren uit VS 'Amerikaanse' brie en Camembert mogen verkopen",
-   "url": "https://www.nu.nl/economie/6420965/europa-boos-dat-boeren-uit-vs-amerikaanse-brie-en-camembert-mogen-verkopen.html",
+   "title": "Beschonken Wham!-leden en naaktzwemmen bij opnames videoclip Last Christmas",
+   "url": "https://www.nu.nl/muziek/6420908/beschonken-wham-leden-en-naaktzwemmen-bij-opnames-videoclip-last-christmas.html",
+   "date": "2026-12-25T08:06:08+00:00",
+   "image": "https://images.nu.nl/m/m1nx4txampqq_sqr256/0/0/1176/1176/beschonken-wham-leden-en-naaktzwemmen-bij-opnames-videoclip-last-christmas.jpg"
+  },
+  {
+   "source": "The Hindu",
+   "topic": "india",
+   "title": "Canada warns citizens, OCI cardholders against participating in anti-government protests in India",
+   "url": "https://www.thehindu.com/news/international/canada-warns-citizens-oci-cardholders-against-participating-in-anti-government-protests-in-india/article71855868.ece",
+   "date": "2026-12-25T08:06:01+00:00",
+   "image": "https://th-i.thgim.com/public/incoming/3z0yew/article71855893.ece/alternates/LANDSCAPE_1200/iStock-1089930284.jpg"
+  },
+  {
+   "source": "NRC",
+   "topic": "nl",
+   "title": "In de nieuwe Harry Potter is er meer ruimte voor het sociale verkeer en de merkwaardigheden van het kostschoolleven",
+   "url": "https://www.nrc.nl/nieuws/2026/12/25/in-de-nieuwe-harry-potter-is-er-meer-ruimte-voor-het-sociale-verkeer-en-de-merkwaardigheden-van-het-kostschoolleven-a4943610",
+   "date": "2026-12-25T08:00:00+00:00",
+   "image": "https://images.nrc.nl/jxVX_rA-BKPqyntJLYr6s0K4Ub4=/1280x/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2026/11/27174246/261226CUL_2039066530_HarryPotter01.jpg"
+  },
+  {
+   "source": "The Hindu",
+   "topic": "india",
+   "title": "National interest, protection of local industries cannot be subservient to foreign policy: Mehbooba",
+   "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/national-interest-protection-of-local-industries-cannot-be-subservient-to-foreign-policy-mehbooba/article71855867.ece",
+   "date": "2026-12-25T07:59:57+00:00",
+   "image": "https://th-i.thgim.com/public/incoming/1nxt16/article71855876.ece/alternates/LANDSCAPE_1200/20261219231L.jpg"
+  },
+  {
+   "source": "Al Jazeera",
+   "topic": "geo",
+   "title": "Japan boosts five-year spending on US troops to record $10.25bn",
+   "url": "https://www.aljazeera.com/news/2026/12/25/japan-boosts-five-year-spending-on-us-troops-to-record-10-25bn?traffic_source=rss",
+   "date": "2026-12-25T07:47:58+00:00"
+  },
+  {
+   "source": "Al Jazeera",
+   "topic": "geo",
+   "title": "Russia launches blitz on Ukraine before ceasefire, insists it is winning",
+   "url": "https://www.aljazeera.com/news/2026/12/25/russia-launches-blitz-on-ukraine-before-ceasefire-insists-it-is-winning?traffic_source=rss",
+   "date": "2026-12-25T07:26:31+00:00"
+  },
+  {
+   "source": "NU.nl",
+   "topic": "nl",
+   "title": "Europa is boos omdat boeren VS 'Amerikaanse' brie en pecorino mogen verkopen",
+   "url": "https://www.nu.nl/economie/6420965/europa-is-boos-omdat-boeren-vs-amerikaanse-brie-en-pecorino-mogen-verkopen.html",
    "date": "2026-12-25T07:11:43+00:00",
-   "image": "https://images.nu.nl/m/m0zx3ulaxjkr_sqr256/101/0/3684/3684/europa-boos-dat-boeren-uit-vs-amerikaanse-brie-en-camembert-mogen-verkopen.jpg"
+   "image": "https://images.nu.nl/m/m0zx3ulaxjkr_sqr256/101/0/3684/3684/europa-is-boos-omdat-boeren-vs-amerikaanse-brie-en-pecorino-mogen-verkopen.jpg"
   },
   {
    "source": "Al Jazeera",
@@ -240,22 +309,6 @@
    "title": "Richarlison leaves Tottenham to join Trabzonspor, links up with Salah",
    "url": "https://www.aljazeera.com/sports/2026/12/25/richarlison-trabzonspor-turkiye-mo-salah-tottenham-hotspur-transfer?traffic_source=rss",
    "date": "2026-12-25T07:11:28+00:00"
-  },
-  {
-   "source": "The Hindu",
-   "topic": "india",
-   "title": "Christmas has religious, secular significance, should not be boycotted: Bengal FM",
-   "url": "https://www.thehindu.com/news/national/west-bengal/christmas-has-religious-secular-significance-should-not-be-boycotted-bengal-fm/article71855798.ece",
-   "date": "2026-12-25T07:07:07+00:00",
-   "image": "https://th-i.thgim.com/public/incoming/6awwz6/article71855812.ece/alternates/LANDSCAPE_1200/BJP-Minister-SwG4HGTVL8C.3.jpg.jpg"
-  },
-  {
-   "source": "The Hindu",
-   "topic": "india",
-   "title": "20,300 police personnel, 2,201 CCTV cameras for Bengaluru New Year; Metro services extended till 3 a.m.",
-   "url": "https://www.thehindu.com/news/national/karnataka/20300-police-personnel-2201-cctv-cameras-for-bengaluru-new-year-metro-services-extended-till-3-am/article71855727.ece",
-   "date": "2026-12-25T07:02:18+00:00",
-   "image": "https://th-i.thgim.com/public/incoming/mjorti/article71855799.ece/alternates/LANDSCAPE_1200/PTI12_10_2026_000374B.jpg"
   },
   {
    "source": "NU.nl",
@@ -279,14 +332,6 @@
    "title": "Peru landslide death toll climbs to 64 as rescue operations continue",
    "url": "https://www.aljazeera.com/news/2026/12/25/peru-landslide-death-toll-climbs-to-64-as-rescue-operations-continue?traffic_source=rss",
    "date": "2026-12-25T06:55:02+00:00"
-  },
-  {
-   "source": "The Hindu",
-   "topic": "india",
-   "title": "Muted Christmas celebrations in West Bengal",
-   "url": "https://www.thehindu.com/news/national/west-bengal/muted-christmas-celebrations-in-west-bengal/article71852961.ece",
-   "date": "2026-12-25T06:52:39+00:00",
-   "image": "https://th-i.thgim.com/public/incoming/o11zi/article71854441.ece/alternates/LANDSCAPE_1200/PTI12_24_2026_000356B.jpg"
   },
   {
    "source": "NOS",
@@ -319,13 +364,6 @@
    "image": "https://images.nu.nl/m/m7gx6llajl1i_sqr256/1434/0/5504/5504/politie-zet-zich-schrap-voor-tegenreactie-op-vuurwerkverbod-tijdens-jaarwisseling.jpg"
   },
   {
-   "source": "Al Jazeera",
-   "topic": "geo",
-   "title": "Cummins, Hazelwood return for Australia’s Boxing Day Test vs New Zealand",
-   "url": "https://www.aljazeera.com/sports/2026/12/25/australia-cummins-hazelwood-boxing-day-test-new-zealand-melbourne-cricket?traffic_source=rss",
-   "date": "2026-12-25T06:37:03+00:00"
-  },
-  {
    "source": "de Volkskrant",
    "topic": "nl",
    "title": "Myanmar bombardeert kerken aan vooravond van kort ‘kerstbestand’",
@@ -342,35 +380,12 @@
    "image": "https://www.livemint.com/lm-img/img/2026/12/25/1600x900/logo/PHOTO-2026-11-18-23-14-27_1798174295482_NFot_1798174306343_TjTD_38937c6e-fe8c-41a5-9a78-f8ee15d82fac_5Qyu.jpg"
   },
   {
-   "source": "Indian Express",
-   "topic": "india",
-   "title": "Flights to and from Srinagar airport cancelled as snow blankets Kashmir",
-   "url": "https://indianexpress.com/article/india/flights-srinagar-airport-cancelled-snow-blankets-kashmir-11020610/",
-   "date": "2026-12-25T06:17:20+00:00",
-   "image": "https://images.indianexpress.com/2026/12/kashmir.jpg"
-  },
-  {
-   "source": "Al Jazeera",
-   "topic": "geo",
-   "title": "Moment building collapses in Egypt’s Assiut governorate",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/moment-building-collapses-in-egypts-assiut-governorate?traffic_source=rss",
-   "date": "2026-12-25T06:17:18+00:00"
-  },
-  {
    "source": "NOS",
    "topic": "nl",
    "title": "Op de bezette Westoever vieren Palestijnen kerst, ondanks geweld kolonisten",
    "url": "https://nos.nl/l/2645297",
    "date": "2026-12-25T06:08:19+00:00",
    "image": "https://images.cdn.nos.nl/6/5/g/T/F/M/TGGw8RYhfaPh7NMvh5V5LaQiHeKZYBDjiPAnW8w/867x641x2960x1665-1024x576.webp"
-  },
-  {
-   "source": "Indian Express",
-   "topic": "india",
-   "title": "Delhi sees dense fog on Christmas, AQI in ‘very poor’ category; 44 trains delayed",
-   "url": "https://indianexpress.com/article/india/delhi-christmas-yellow-fog-alert-44-trains-delayed-amritsar-flights-cancelled-aqi-357-11020495/",
-   "date": "2026-12-25T06:06:30+00:00",
-   "image": "https://images.indianexpress.com/2026/12/fog-6.jpg"
   },
   {
    "source": "BBC",
@@ -381,25 +396,11 @@
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d983/live/18d37b20-0016-11f2-857b-116d6e26972c.jpg"
   },
   {
-   "source": "Al Jazeera",
-   "topic": "geo",
-   "title": "Jake Paul suffers knockout loss to Cedric Doumbe on Christmas Eve in Dubai",
-   "url": "https://www.aljazeera.com/sports/2026/12/25/jake-paul-knockout-loss-cedric-doumbe-christmas-eve-boxing-ksi?traffic_source=rss",
-   "date": "2026-12-25T05:55:39+00:00"
-  },
-  {
    "source": "CNBC",
    "topic": "fin",
    "title": "Israeli PM Eisenkot speaks with top Democrats Jeffries, Schumer to reset ties",
    "url": "https://www.cnbc.com/2026/12/25/israeli-pm-eisenkot-speaks-with-top-democrats-jeffries-schumer-to-reset-ties.html",
    "date": "2026-12-25T05:49:54+00:00"
-  },
-  {
-   "source": "Al Jazeera",
-   "topic": "geo",
-   "title": "A Ukrainian soldier prays for peace on Christmas",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/25-12-clip-ukrainian-soldier-truce?traffic_source=rss",
-   "date": "2026-12-25T05:47:58+00:00"
   },
   {
    "source": "NOS",
@@ -418,27 +419,11 @@
    "image": "https://images.nu.nl/m/rwqxq8yase0d_sqr256/441/0/3072/3072/syrische-topmilitair-krijgt-doodstraf-vanwege-martelingen-in-beruchte-gevangenis.jpg"
   },
   {
-   "source": "Indian Express",
-   "topic": "india",
-   "title": "Bulldozers at centre of BJP campaign in UP: ‘Mafia par loha yeh garam hai’",
-   "url": "https://indianexpress.com/article/india/bulldozers-at-centre-of-bjp-campaign-in-up-mafia-par-loha-yeh-garam-hai-11020541/",
-   "date": "2026-12-25T05:32:09+00:00",
-   "image": "https://images.indianexpress.com/2026/12/Yogi-1.jpg"
-  },
-  {
    "source": "CNBC",
    "topic": "fin",
    "title": "China stocks head for worst week in two months as tighter US chip curbs hit sentiment",
    "url": "https://www.cnbc.com/2026/12/25/china-stocks-head-for-worst-week-in-two-months-as-tighter-us-chip-curbs-hit-sentiment-.html",
    "date": "2026-12-25T05:23:17+00:00"
-  },
-  {
-   "source": "Indian Express",
-   "topic": "india",
-   "title": "CBI brings back Mahadev betting syndicate’s tech chief from Dubai",
-   "url": "https://indianexpress.com/article/india/cbi-mahadev-app-betting-accused-anil-agrawal-dubai-11020566/",
-   "date": "2026-12-25T05:21:47+00:00",
-   "image": "https://images.indianexpress.com/2026/12/25-CBI-Mahadev-app-Anil-Agrawal.jpg"
   },
   {
    "source": "The Guardian",
@@ -462,6 +447,14 @@
    "url": "https://www.ft.com/content/b2e4dc72-af16-46d4-8bde-b4e7d7ee10c5",
    "date": "2026-12-25T05:00:18+00:00",
    "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F375e4680-362a-492d-a9eb-7ccf30d4b5d6.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down"
+  },
+  {
+   "source": "Financial Times",
+   "topic": "fin",
+   "title": "Spectacular Northern Lights draw tourists during dark Nordic winter",
+   "url": "https://www.ft.com/content/338a835d-8787-47e4-a572-646c9b0bd20d?syn-25a6b1a6=1",
+   "date": "2026-12-25T05:00:18+00:00",
+   "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F67caf593-aaca-48fe-b84a-8b93c3e6e937.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down"
   },
   {
    "source": "Financial Times",
@@ -498,10 +491,10 @@
   {
    "source": "NU.nl",
    "topic": "nl",
-   "title": "Met bewolking en 13 graden is Eerste Kerstdag 2026 een van de warmste ooit",
-   "url": "https://www.nu.nl/weerbericht/6420961/met-bewolking-en-13-graden-is-eerste-kerstdag-2026-een-van-de-warmste-ooit.html",
+   "title": "Eerste Kerstdag wordt met 13 graden een van de warmste ooit",
+   "url": "https://www.nu.nl/weerbericht/6420961/eerste-kerstdag-wordt-met-13-graden-een-van-de-warmste-ooit.html",
    "date": "2026-12-25T04:42:15+00:00",
-   "image": "https://images.nu.nl/m/ztvxrsbaq4h1_sqr256/398/0/3802/3802/met-bewolking-en-13-graden-is-eerste-kerstdag-2026-een-van-de-warmste-ooit.jpg"
+   "image": "https://images.nu.nl/m/ztvxrsbaq4h1_sqr256/398/0/3802/3802/eerste-kerstdag-wordt-met-13-graden-een-van-de-warmste-ooit.jpg"
   },
   {
    "source": "DW",
@@ -535,14 +528,6 @@
    "image": "https://images.nrc.nl/iiJAi7cl04A4-tLnlDmB7uak3aw=/1280x/filters:no_upscale()/s3/static.nrc.nl/taxonomy/93d656f-NRC%2520Vandaag_Item.jpg"
   },
   {
-   "source": "Indian Express",
-   "topic": "india",
-   "title": "India news Live Updates, 25 December 2026: MNS accuses BJP of targeting Raj Thackeray to divert attention from corruption charges",
-   "url": "https://indianexpress.com/article/india/today-india-breaking-news-live-updates-25-december-2026-christmas-goa-st-population-census-delhi-hc-collegium-iran-hormuz-tankers-siang-dam-11020434/",
-   "date": "2026-12-25T03:22:44+00:00",
-   "image": "https://images.indianexpress.com/2026/12/raj.jpg"
-  },
-  {
    "source": "Mint",
    "topic": "india",
    "title": "US-China tech war escalates as Trump prepares to sign bill tightening AI chip exports to Beijing",
@@ -565,22 +550,6 @@
    "url": "https://nos.nl/l/2645290",
    "date": "2026-12-25T03:07:48+00:00",
    "image": "https://images.cdn.nos.nl/3/G/G/k/Q/9/PpLbm9ubcQ4PA85X8bG9ZiBG1UZ7rZHUrJFxW1X/0x177x3408x1917-1024x576.webp"
-  },
-  {
-   "source": "Indian Express",
-   "topic": "india",
-   "title": "Christmas 2026: Are banks open or closed today, December 25? Check details",
-   "url": "https://indianexpress.com/article/india/bank-holiday-today-are-banks-nse-bse-open-or-closed-december-25-christmas-2026-11020417/",
-   "date": "2026-12-25T02:48:37+00:00",
-   "image": "https://images.indianexpress.com/2025/10/Maha-SaptamiDurga-Puja-Day-Bank-Holiday-Today-in-India-2025_20251006015052.jpg"
-  },
-  {
-   "source": "Indian Express",
-   "topic": "india",
-   "title": "Gold Rate Today, December 25: Check 18, 22 and 24 carat gold prices in Chennai, Mumbai, Delhi, Kolkata and other cities",
-   "url": "https://indianexpress.com/article/india/gold-rate-today-december-25-check-18-22-and-24-carat-gold-prices-in-chennai-mumbai-delhi-kolkata-and-other-cities-11020410/",
-   "date": "2026-12-25T02:44:33+00:00",
-   "image": "https://images.indianexpress.com/2026/12/gold-prices-1-7.png"
   },
   {
    "source": "NOS",
@@ -621,14 +590,6 @@
    "url": "https://www.volkskrant.nl/buitenland/trump-zegt-komende-weken-besluit-te-nemen-over-militaire-interventie-op-cuba~ba7bd5d5/",
    "date": "2026-12-25T01:30:00+00:00",
    "image": "https://image.volkskrant.nl/281627904/feature-crop/320/320/afbeelding"
-  },
-  {
-   "source": "Indian Express",
-   "topic": "india",
-   "title": "Mahadev app accused was promised Interpol help, probe indicates",
-   "url": "https://indianexpress.com/article/india/latest-arrests-in-mahadev-case-saurabh-chandrakar-kingpin-interpol-gagandeep-handa-11020230/",
-   "date": "2026-12-25T01:25:10+00:00",
-   "image": "https://images.indianexpress.com/2026/12/Saurabh-Chandrakar-at-the-Rouse-Avenue-courts-in-New-Delhi-on-Monday.-ANI_20261104192043_20261104225106_20261224194914.jpg"
   },
   {
    "source": "BBC",
@@ -757,14 +718,6 @@
    "image": "https://images.nrc.nl/lJaC16xLVEo6zU09wJZwHnG76aw=/1280x/filters:no_upscale():format(jpeg):fill(f8f8f8,true)/s3/static.nrc.nl/taxonomy/e3dbc3a-Cinco_itemafbeelding.png"
   },
   {
-   "source": "NRC",
-   "topic": "nl",
-   "title": "Precies vier",
-   "url": "https://www.nrc.nl/puzzels/precies-vier/2026/12/25/",
-   "date": "2026-12-25T00:00:03+00:00",
-   "image": "https://images.nrc.nl/sHukUY2KI6dRGZDKqinfmFwCUwo=/1280x/filters:no_upscale():format(jpeg):fill(f8f8f8,true)/s3/static.nrc.nl/taxonomy/cc7ceaa-PreciesVier_itemafbeelding.png"
-  },
-  {
    "source": "NU.nl",
    "topic": "nl",
    "title": "Verhoogde kans op hooikoorts door recordaantal elzenpollen in week voor Kerst",
@@ -775,18 +728,10 @@
   {
    "source": "NU.nl",
    "topic": "nl",
-   "title": "Café in Brabantse Valkenswaard op Kerstavond ontruimd door explosie in keuken",
-   "url": "https://www.nu.nl/binnenland/6420956/cafe-in-brabantse-valkenswaard-op-kerstavond-ontruimd-door-explosie-in-keuken.html",
+   "title": "Café in Valkenswaard op Kerstavond ontruimd na explosie in keuken",
+   "url": "https://www.nu.nl/binnenland/6420956/cafe-in-valkenswaard-op-kerstavond-ontruimd-na-explosie-in-keuken.html",
    "date": "2026-12-24T23:12:34+00:00",
-   "image": "https://images.nu.nl/m/mo9xjksambtg_sqr256/695/0/3666/3666/cafe-in-brabantse-valkenswaard-op-kerstavond-ontruimd-door-explosie-in-keuken.jpg"
-  },
-  {
-   "source": "NU.nl",
-   "topic": "nl",
-   "title": "Video | Doumbé slaat Jake Paul knock-out met snoeiharde linkerhoek",
-   "url": "https://www.nu.nl/333552/video/doumbe-slaat-jake-paul-knock-out-met-snoeiharde-linkerhoek.html",
-   "date": "2026-12-24T23:08:03+00:00",
-   "image": "https://images.nu.nl/m/091x7keak7ww_sqr256/324/0/1196/1196/doumbe-slaat-jake-paul-knock-out-met-snoeiharde-linkerhoek.jpg"
+   "image": "https://images.nu.nl/m/mo9xjksambtg_sqr256/695/0/3666/3666/cafe-in-valkenswaard-op-kerstavond-ontruimd-na-explosie-in-keuken.jpg"
   },
   {
    "source": "CNBC",
@@ -887,14 +832,6 @@
    "title": "Stocks close higher in shortened session, fueling hopes for Santa Claus rally into year-end",
    "url": "https://www.cnbc.com/2026/12/23/stock-market-today-live-updates.html",
    "date": "2026-12-24T18:39:51+00:00"
-  },
-  {
-   "source": "Financial Times",
-   "topic": "fin",
-   "title": "KPMG global bosses approve bailout of scandal-hit Australia business",
-   "url": "https://www.ft.com/content/005b7a16-976c-4f55-8b95-74246e56f652?syn-25a6b1a6=1",
-   "date": "2026-12-24T18:13:50+00:00",
-   "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Fe08fc00c-efd9-4a46-9031-e0029680f6e3.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down"
   },
   {
    "source": "The Verge",
