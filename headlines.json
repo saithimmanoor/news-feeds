@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-26T08:30:17+00:00",
+ "generated_utc": "2026-12-26T09:44:57+00:00",
  "status": [
   {
    "name": "BBC",
@@ -117,8 +117,9 @@
    "name": "Indian Express",
    "topic": "india",
    "url": "https://indianexpress.com/section/india/feed/",
-   "ok": true,
-   "items": 8
+   "ok": false,
+   "items": 0,
+   "error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
    "name": "Mint",
@@ -188,19 +189,177 @@
  ],
  "items": [
   {
+   "source": "The Hindu",
+   "topic": "india",
+   "title": "Naveen Patnaik accuses BJP of compromising Odisha’s interests, says BJD will return to power in 2029",
+   "url": "https://www.thehindu.com/news/national/odisha/naveen-patnaik-accuses-bjp-of-compromising-odishas-interests-says-bjd-will-return-to-power-in-2029/article71858737.ece",
+   "date": "2026-12-26T09:39:06+00:00",
+   "image": "https://th-i.thgim.com/public/incoming/mkfpbx/article71858762.ece/alternates/LANDSCAPE_1200/BJD-welcomes-paGGAGSPJ9F.3.jpg.jpg"
+  },
+  {
+   "source": "de Volkskrant",
+   "topic": "nl",
+   "title": "Live: Een dode door Russische raketaanvallen op Kyiv, kort na aflopen kerstbestand",
+   "url": "https://www.volkskrant.nl/buitenland/live-een-dode-door-russische-raketaanvallen-op-kyiv-kort-na-aflopen-kerstbestand~bbecbf32/",
+   "date": "2026-12-26T09:39:00+00:00",
+   "image": "https://image.volkskrant.nl/281639827/feature-crop/320/320/local-residents-stand-in-the-courtyard-of-a-damaged-residential"
+  },
+  {
+   "source": "Al Jazeera",
+   "topic": "geo",
+   "title": "US warship seen near Cuba after Trump’s latest threat: What we know so far",
+   "url": "https://www.aljazeera.com/news/2026/12/26/us-warship-seen-near-cuba-after-trumps-latest-threat-what-we-know-so-far?traffic_source=rss",
+   "date": "2026-12-26T09:35:41+00:00"
+  },
+  {
+   "source": "BBC",
+   "topic": "geo",
+   "title": "Russia resumes strikes across Ukraine after ceasefire ends",
+   "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-26T09:35:19+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/059e/live/aa107fb0-010c-11f2-854d-b36a61839c45.jpg"
+  },
+  {
+   "source": "The Hindu",
+   "topic": "india",
+   "title": "Andaman and Nicobar Police seize nearly 214 kg of methamphetamine in a week",
+   "url": "https://www.thehindu.com/news/national/andaman-and-nicobar-islands/andaman-and-nicobar-police-seize-nearly-214-kg-of-methamphetamine-in-a-week/article71858666.ece",
+   "date": "2026-12-26T09:32:52+00:00",
+   "image": "https://th-i.thgim.com/public/news/national/8vyfic/article71858673.ece/alternates/LANDSCAPE_1200/Image%202026-12-26%20at%201.47.43%20PM.jpeg"
+  },
+  {
+   "source": "The Hindu",
+   "topic": "india",
+   "title": "Two dead, 19 rescued following avalanche in Ladakh",
+   "url": "https://www.thehindu.com/news/national/ladakh/several-people-dead-and-many-rescued-following-avalanche-in-ladakh/article71858625.ece",
+   "date": "2026-12-26T09:31:12+00:00",
+   "image": "https://th-i.thgim.com/public/incoming/iap000/article71858635.ece/alternates/LANDSCAPE_1200/iStock-926715786.jpg"
+  },
+  {
+   "source": "de Volkskrant",
+   "topic": "nl",
+   "title": "Na neerhalen kruisraket vermoedt Finland nieuwe schending van luchtruim, president wijst naar Rusland",
+   "url": "https://www.volkskrant.nl/buitenland/na-neerhalen-kruisraket-vermoedt-finland-nieuwe-schending-van-luchtruim-president-wijst-naar-rusland~b2d9e91a/",
+   "date": "2026-12-26T09:26:38+00:00",
+   "image": "https://image.volkskrant.nl/281631754/feature-crop/320/320/afbeelding"
+  },
+  {
+   "source": "The Hindu",
+   "topic": "india",
+   "title": "West Bengal government issues closure notices to 221 more unrecognised madrasas, total rises to 464",
+   "url": "https://www.thehindu.com/news/national/west-bengal/west-bengal-government-issues-closure-notices-to-221-more-unrecognised-madrasas-total-rises-to-464/article71858721.ece",
+   "date": "2026-12-26T09:26:00+00:00",
+   "image": "https://th-i.thgim.com/public/incoming/gpg4ki/article71858738.ece/alternates/LANDSCAPE_1200/20260513090L.jpg"
+  },
+  {
+   "source": "NOS",
+   "topic": "nl",
+   "title": "Huis in Deventer ernstig beschadigd na explosie",
+   "url": "https://nos.nl/l/2645390",
+   "date": "2026-12-26T09:25:05+00:00",
+   "image": "https://images.cdn.nos.nl/4/2/q/3/P/H/nzjRFB4NVfQbRN3bcv45h55x8ZwhoxGWwtqye8A/4x109x2992x1683-1024x576.webp"
+  },
+  {
+   "source": "The Hindu",
+   "topic": "india",
+   "title": "Annual report 2026: Yadadri Bhuvanagiri records 14% drop in crime",
+   "url": "https://www.thehindu.com/news/national/telangana/annual-report-2026-yadadri-bhuvanagiri-records-14-drop-in-crime/article71852934.ece",
+   "date": "2026-12-26T09:21:17+00:00",
+   "image": "https://th-i.thgim.com/public/news/national/telangana/tek6y7/article71852929.ece/alternates/LANDSCAPE_1200/WhatsApp%20Image%202026-12-24%20at%2018.07.44.jpeg"
+  },
+  {
+   "source": "The Hindu",
+   "topic": "india",
+   "title": "TMC demands Coal Minister answer questions in Parliament on Asansol, Meghalaya mine blasts",
+   "url": "https://www.thehindu.com/news/national/tmc-demands-coal-minister-answer-questions-in-parliament-on-asansol-meghalaya-mine-blasts/article71858722.ece",
+   "date": "2026-12-26T09:18:15+00:00",
+   "image": "https://th-i.thgim.com/public/incoming/iewwzn/article71858732.ece/alternates/LANDSCAPE_1200/PTI12_23_2026_000083B.jpg"
+  },
+  {
+   "source": "The Hindu",
+   "topic": "india",
+   "title": "Racing horses, galloping migration | From Jodhpur to Japan",
+   "url": "https://www.thehindu.com/news/national/racing-horses-galloping-migration-from-jodhpur-to-japan/article71857220.ece",
+   "date": "2026-12-26T09:17:42+00:00",
+   "image": "https://th-i.thgim.com/public/incoming/f9or4i/article71857250.ece/alternates/LANDSCAPE_1200/Hyderabad%20Race%20Course%2007.jpg"
+  },
+  {
+   "source": "Mint",
+   "topic": "india",
+   "title": "Who is Anil Agrawal? Meet key suspect in Mahadev betting case brought back from Dubai | Here’s what he is accused of",
+   "url": "https://www.livemint.com/news/india/who-is-anil-agrawal-meet-key-suspect-in-mahadev-betting-case-brought-back-from-dubai-here-s-what-he-is-accused-of-11798275955565.html",
+   "date": "2026-12-26T09:15:53+00:00",
+   "image": "https://www.livemint.com/lm-img/img/2026/12/26/1600x900/logo/PTI12-25-2026-000270B-0_1798276035044_9AF1_1798276050222_hpmB_1deec29c-7a27-4ccf-a421-7a38a21d74c2_Cxxi.jpg"
+  },
+  {
+   "source": "Al Jazeera",
+   "topic": "geo",
+   "title": "Chad says 56 soldiers killed in Boko Haram attack",
+   "url": "https://www.aljazeera.com/news/2026/12/26/chad-says-56-soldiers-killed-in-boko-haram-attack?traffic_source=rss",
+   "date": "2026-12-26T09:08:28+00:00"
+  },
+  {
+   "source": "The Hindu",
+   "topic": "india",
+   "title": "CJP to initiate four-days outreach programme in Maharashtra for farmers from December 27",
+   "url": "https://www.thehindu.com/news/national/maharashtra/cjp-to-initiate-four-days-outreach-programme-in-maharashtra-for-farmers-from-december-27/article71858698.ece",
+   "date": "2026-12-26T09:04:50+00:00",
+   "image": "https://th-i.thgim.com/public/incoming/e5fhz0/article71858706.ece/alternates/LANDSCAPE_1200/TH17-Yohaan-AbhG5JGUNDBC.3.jpg.jpg"
+  },
+  {
+   "source": "NRC",
+   "topic": "nl",
+   "title": "Verbinding tijdens het kerstdiner &#8211; eerst een praatje maken, dan een foto",
+   "url": "https://www.nrc.nl/nieuws/2026/12/26/verbinding-tijdens-het-kerstdiner-eerst-een-praatje-maken-dan-een-foto-a4944442",
+   "date": "2026-12-26T09:00:00+00:00",
+   "image": "https://images.nrc.nl/wD_aRDPrebXi3lASeYLJPwUCM_4=/1280x/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2026/12/22130118/301226CUL_2039709097_10.jpg"
+  },
+  {
+   "source": "NRC",
+   "topic": "nl",
+   "title": "Samen zitten, dat kan overal",
+   "url": "https://www.nrc.nl/nieuws/2026/12/26/samen-zitten-dat-kan-overal-a4944428",
+   "date": "2026-12-26T09:00:00+00:00",
+   "image": "https://images.nrc.nl/w-VnD_BhpAN5EEk4FijZCXyKENE=/1280x/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2026/12/22104416/CUL_2039709243_2.jpg"
+  },
+  {
+   "source": "NU.nl",
+   "topic": "nl",
+   "title": "Haar man kwam met Kerst niet terug van front, 40 dagen later ging de telefoon",
+   "url": "https://www.nu.nl/spanningen-oekraine/6418552/haar-man-kwam-met-kerst-niet-terug-van-front-40-dagen-later-ging-de-telefoon.html",
+   "date": "2026-12-26T08:49:53+00:00",
+   "image": "https://images.nu.nl/m/pi3xr3las4kt_sqr256/1109/0/811/811/haar-man-kwam-met-kerst-niet-terug-van-front-40-dagen-later-ging-de-telefoon.jpg"
+  },
+  {
+   "source": "Al Jazeera",
+   "topic": "geo",
+   "title": "Dutch court bans sales of Meta smart glasses amid growing privacy concerns",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/dutch-court-bans-sales-of-meta-smart-glasses-amid-growing-privacy-concerns?traffic_source=rss",
+   "date": "2026-12-26T08:46:41+00:00"
+  },
+  {
+   "source": "NU.nl",
+   "topic": "nl",
+   "title": "Schermtijd | Nep of niet, de twijfel is al genoeg om deze kaketoe af te schrijven",
+   "url": "https://www.nu.nl/tech/6420710/nep-of-niet-de-twijfel-is-al-genoeg-om-deze-kaketoe-af-te-schrijven.html",
+   "date": "2026-12-26T08:35:46+00:00",
+   "image": "https://images.nu.nl/m/sf3xj6yakqu8_sqr256/401/0/1062/1062/nep-of-niet-de-twijfel-is-al-genoeg-om-deze-kaketoe-af-te-schrijven.jpg"
+  },
+  {
+   "source": "BBC",
+   "topic": "geo",
+   "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
+   "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-26T08:34:20+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7fa6/live/9b1275a0-0101-11f2-9db5-ed6319a9baa4.jpg"
+  },
+  {
    "source": "Mint",
    "topic": "india",
    "title": "PM Surya Ghar Muft Bijli Yojana 2.0: Govt may include energy storage in scheme if rolled out in second phase",
    "url": "https://www.livemint.com/news/india/pm-surya-ghar-muft-bijli-yojana-2-0-govt-may-include-energy-storage-in-scheme-if-rolled-out-in-second-phase-11798273031971.html",
    "date": "2026-12-26T08:28:02+00:00",
    "image": "https://www.livemint.com/lm-img/img/2026/12/26/1600x900/logo/PM_Surya_ghar_muft-bijli-yojana-AI-image_1798273509852_ClUp_1798273509978_E3zK_914a974a-84c8-4eb1-a8cf-8e4ea318159d_Xo6L.jpg"
-  },
-  {
-   "source": "The Hindu",
-   "topic": "india",
-   "title": "Vishishta Sahiti Puraskarams presented under the auspices of Vasantha Mohan Foundation",
-   "url": "https://www.thehindu.com/news/cities/Visakhapatnam/vishishta-sahiti-puraskarams-presented-under-the-auspices-of-vasantha-mohan-foundation/article71858621.ece",
-   "date": "2026-12-26T08:24:11+00:00"
   },
   {
    "source": "NOS",
@@ -211,52 +370,12 @@
    "image": "https://images.cdn.nos.nl/8/G/a/k/d/h/VpVX8AeCtxrgwn1Mro8Th1yHHkaHqrTXo1xLsdS/393x308x1200x675-1024x576.webp"
   },
   {
-   "source": "The Hindu",
-   "topic": "india",
-   "title": "Uncertainty over Nimisha Priya’s fate resurfaces as Yemeni family rejects reports of blood money deal",
-   "url": "https://www.thehindu.com/news/national/kerala/uncertainty-over-nimisha-priyas-fate-resurfaces-with-yemeni-family-rejects-reports-of-blood-money-deal/article71858456.ece",
-   "date": "2026-12-26T08:15:15+00:00",
-   "image": "https://th-i.thgim.com/public/incoming/j3txqk/article71858540.ece/alternates/LANDSCAPE_1200/IMG_IMG_Nimisha_Priya_4__2_1_VOEQJSHB.jpg"
-  },
-  {
-   "source": "The Hindu",
-   "topic": "india",
-   "title": "50 acres to be donated for setting up Knowledge City in Jewargi: Ajay Dharam Singh",
-   "url": "https://www.thehindu.com/news/national/karnataka/50-acres-to-be-donated-for-setting-up-knowledge-city-in-jewargi-ajay-dharam-singh/article71856480.ece",
-   "date": "2026-12-26T08:10:02+00:00",
-   "image": "https://th-i.thgim.com/public/incoming/q3uh73/article71858645.ece/alternates/LANDSCAPE_1200/10258_25_12_2026_18_30_14_2_AJAY_DHARAM_SINGH_2.JPEG"
-  },
-  {
-   "source": "The Hindu",
-   "topic": "india",
-   "title": "How is the Govt. curbing toll evasion challenge in its multi-lane free flow system? | Explained",
-   "url": "https://www.thehindu.com/news/national/how-is-the-govt-tackling-toll-evasion-in-its-multi-lane-free-flow-system-explained/article71858377.ece",
-   "date": "2026-12-26T08:09:08+00:00",
-   "image": "https://th-i.thgim.com/public/incoming/56hdxv/article71858432.ece/alternates/LANDSCAPE_1200/TOLL%20PLAZA%20STORY%20DELHI%202025_18_09_10.jpg"
-  },
-  {
-   "source": "The Hindu",
-   "topic": "india",
-   "title": "MLAs, MPs, former Ministers, legislators invited for Sunday’s general council meeting of the AIADMK: “Agri” Krishnamurthy",
-   "url": "https://www.thehindu.com/news/national/tamil-nadu/mlas-mps-former-ministers-legislators-invited-for-sundays-general-council-meeting-of-the-aiadmk-agri-krishnamurthy/article71858627.ece",
-   "date": "2026-12-26T08:08:17+00:00",
-   "image": "https://th-i.thgim.com/public/incoming/w0t1mw/article71858646.ece/alternates/LANDSCAPE_1200/IMG_EDAPPADI_K_PALANISWA_2_1_BEDN8GL0.jpg"
-  },
-  {
-   "source": "The Hindu",
-   "topic": "india",
-   "title": "Political, social Leaders pay tribute to Dr. Mukhtar Ahmad Ansari on 146th birth anniversary",
-   "url": "https://www.thehindu.com/news/national/uttar-pradesh/political-social-leaders-pay-tribute-to-dr-mukhtar-ahmad-ansari-on-146th-birth-anniversary/article71856959.ece",
-   "date": "2026-12-26T08:03:14+00:00",
-   "image": "https://th-i.thgim.com/public/incoming/e048s9/article71858642.ece/alternates/LANDSCAPE_1200/ansari.jpg"
-  },
-  {
-   "source": "The Hindu",
-   "topic": "india",
-   "title": "UP man booked for allegedly making objectionable remarks about Christianity in videos",
-   "url": "https://www.thehindu.com/news/national/uttar-pradesh/up-man-booked-for-allegedly-making-objectionable-remarks-about-christianity-in-videos/article71858585.ece",
-   "date": "2026-12-26T08:02:36+00:00",
-   "image": "https://th-i.thgim.com/public/incoming/vua0av/article71858616.ece/alternates/LANDSCAPE_1200/iStock-1323017775%201.jpg"
+   "source": "NU.nl",
+   "topic": "nl",
+   "title": "Video | Sneeuwschuivers maken dorp in Tirol begaanbaar na sneeuwval",
+   "url": "https://www.nu.nl/333572/video/sneeuwschuivers-maken-dorp-in-tirol-begaanbaar-na-sneeuwval.html",
+   "date": "2026-12-26T08:01:12+00:00",
+   "image": "https://images.nu.nl/m/pwnx3btau69d_sqr256/418/0/1080/1080/sneeuwschuivers-maken-dorp-in-tirol-begaanbaar-na-sneeuwval.jpg"
   },
   {
    "source": "The Guardian",
@@ -271,14 +390,6 @@
    "title": "Fire at retirement home in Brazil leaves several dead",
    "url": "https://www.dw.com/en/fire-at-retirement-home-in-brazil-leaves-several-dead/a-80296808?maca=en-rss-en-all-1573-rdf",
    "date": "2026-12-26T08:00:00+00:00"
-  },
-  {
-   "source": "The Hindu",
-   "topic": "india",
-   "title": "Why is DRDO developing High Endurance Autonomous Underwater Vehicle? | Explained",
-   "url": "https://www.thehindu.com/news/national/why-is-drdo-developing-high-endurance-autonomous-underwater-vehicle-explained/article71858640.ece",
-   "date": "2026-12-26T07:59:44+00:00",
-   "image": "https://th-i.thgim.com/public/incoming/9bq8i6/article71858614.ece/alternates/LANDSCAPE_1200/PTI12_25_2026_000223B.jpg"
   },
   {
    "source": "Al Jazeera",
@@ -324,14 +435,6 @@
    "title": "Ukraine: Russian missiles hit Kyiv as Christmas truce ends",
    "url": "https://www.dw.com/en/ukraine-russian-missiles-hit-kyiv-as-christmas-truce-ends/live-80297150?maca=en-rss-en-all-1573-rdf",
    "date": "2026-12-26T07:40:00+00:00"
-  },
-  {
-   "source": "BBC",
-   "topic": "geo",
-   "title": "Russia strikes leave much of Kyiv without water after Christmas truce ends, says mayor",
-   "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-26T07:32:20+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3dc4/live/f3b90420-00c6-11f2-a7c2-7d9db0231cd7.jpg"
   },
   {
    "source": "Al Jazeera",
@@ -407,41 +510,12 @@
    "date": "2026-12-26T07:04:22+00:00"
   },
   {
-   "source": "Al Jazeera",
-   "topic": "geo",
-   "title": "Humiliation is a pillar of Zionism",
-   "url": "https://www.aljazeera.com/opinions/2026/12/26/humiliation-is-a-pillar-of-zionism?traffic_source=rss",
-   "date": "2026-12-26T07:00:34+00:00"
-  },
-  {
-   "source": "Al Jazeera",
-   "topic": "geo",
-   "title": "Manchester United vs Nottingham Forest: Premier League – teams, prediction",
-   "url": "https://www.aljazeera.com/sports/2026/12/26/manchester-united-vs-nottingham-forest-premier-league-teams-prediction?traffic_source=rss",
-   "date": "2026-12-26T06:44:55+00:00"
-  },
-  {
    "source": "NOS",
    "topic": "nl",
    "title": "Wekdienst 26/12: Protesten in Israël • Tweede kerstdag",
    "url": "https://nos.nl/l/2645373",
    "date": "2026-12-26T06:35:34+00:00",
    "image": "https://images.cdn.nos.nl/5/B/W/s/v/6/oEbifqUgiuJ23RpKRRFnUaBWxv6unBHMKTxFL7C/0x0x1920x1080-1024x576.webp"
-  },
-  {
-   "source": "Indian Express",
-   "topic": "india",
-   "title": "23 juveniles escape Korba observation home, Shawshank Redemption style",
-   "url": "https://indianexpress.com/article/india/korba-observation-home-23-juveniles-escape-washroom-hole-probe-11021633/",
-   "date": "2026-12-26T06:27:15+00:00",
-   "image": "https://images.indianexpress.com/2026/12/redemption.jpg"
-  },
-  {
-   "source": "Al Jazeera",
-   "topic": "geo",
-   "title": "War and inflation define uncertain future prospects for Iranians",
-   "url": "https://www.aljazeera.com/news-analysis/2026/12/26/war-and-inflation-define-uncertain-future-prospects-for-iranians?traffic_source=rss",
-   "date": "2026-12-26T06:26:45+00:00"
   },
   {
    "source": "CNBC",
@@ -457,14 +531,6 @@
    "url": "https://nos.nl/l/2645371",
    "date": "2026-12-26T06:15:46+00:00",
    "image": "https://images.cdn.nos.nl/1/8/a/8/N/t/859LpNbqSkw3NPeRF9sN1igadhRbfkwyebcPYFU/5x2x1824x1026-1024x576.webp"
-  },
-  {
-   "source": "Indian Express",
-   "topic": "india",
-   "title": "4 from Odisha crushed under boulder while heading to Jammu from Kashmir",
-   "url": "https://indianexpress.com/article/india/jammu-kashmir-snowfall-banihal-boulder-odisha-tourists-bandipora-avalanche-11021615/",
-   "date": "2026-12-26T06:15:03+00:00",
-   "image": "https://images.indianexpress.com/2026/12/snow.jpg"
   },
   {
    "source": "NU.nl",
@@ -490,22 +556,6 @@
    "image": "https://www.livemint.com/lm-img/img/2026/12/26/1600x900/logo/PTI12-24-2026-000446B-0_1798263567192_L5hK_1798263574028_XpwT_7fa4297c-63aa-4bd0-80fa-1e10b523634a_bGUH.jpg"
   },
   {
-   "source": "Indian Express",
-   "topic": "india",
-   "title": "At least 3 killed, one missing after avalanche in Jammu and Kashmir’s Bandipora",
-   "url": "https://indianexpress.com/article/india/at-least-3-killed-one-missing-after-avalanche-in-jammu-and-kashmirs-bandipora-11021583/",
-   "date": "2026-12-26T05:49:52+00:00",
-   "image": "https://images.indianexpress.com/2026/12/Kashmir-snow.jpg"
-  },
-  {
-   "source": "Indian Express",
-   "topic": "india",
-   "title": "Coimbatore woman’s beheading: What did the accused tell police during questioning?",
-   "url": "https://indianexpress.com/article/india/coimbatore-murder-accused-detained-goa-colva-swati-probe-11021546/",
-   "date": "2026-12-26T05:43:54+00:00",
-   "image": "https://images.indianexpress.com/2026/12/it.jpg"
-  },
-  {
    "source": "Mint",
    "topic": "india",
    "title": "Meghalaya rat-hole coal mine blast: At least 8 people from Assam feared dead, several trapped | What we know so far",
@@ -519,14 +569,6 @@
    "title": "At least 14 die in retirement home fire in Brazil",
    "url": "https://www.theguardian.com/world/2026/dec/26/deadly-retirement-home-fire-brazil",
    "date": "2026-12-26T05:27:33+00:00"
-  },
-  {
-   "source": "Indian Express",
-   "topic": "india",
-   "title": "Gold Rate Today, December 26: Check 18, 22 and 24 carat gold prices in Chennai, Mumbai, Delhi, Kolkata and other cities",
-   "url": "https://indianexpress.com/article/india/gold-rate-today-december-26-check-18-22-and-24-carat-gold-prices-in-chennai-mumbai-delhi-kolkata-and-other-cities-11021548/",
-   "date": "2026-12-26T05:10:18+00:00",
-   "image": "https://images.indianexpress.com/2026/12/gold-prices-1-8.png"
   },
   {
    "source": "NU.nl",
@@ -615,14 +657,6 @@
    "image": "https://images.cdn.nos.nl/4/2/p/f/a/Z/xbTZX3aKqMnpWpF3Dmkqf8z1ZS79PPRA3oU1UGG/0x0x1376x774-1024x576.webp"
   },
   {
-   "source": "Indian Express",
-   "topic": "india",
-   "title": "All flights from Srinagar airport cancelled on Saturday due to adverse weather",
-   "url": "https://indianexpress.com/article/india/all-flights-from-srinagar-airport-jammu-and-kashmir-cancelled-on-saturday-due-to-adverse-weather-11021504/",
-   "date": "2026-12-26T04:08:29+00:00",
-   "image": "https://images.indianexpress.com/2026/08/Srinagar-Airport.jpg"
-  },
-  {
    "source": "de Volkskrant",
    "topic": "nl",
    "title": "Tienduizenden Amerikanen zonder stroom na zware storm, nog meer slecht weer op komst",
@@ -670,14 +704,6 @@
    "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F9c500fe0-0235-47ba-9793-ebe78b1144fe.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down"
   },
   {
-   "source": "de Volkskrant",
-   "topic": "nl",
-   "title": "Live: Kyiv weer onder vuur van Russische raketten, kort na aflopen kerstbestand",
-   "url": "https://www.volkskrant.nl/buitenland/live-kyiv-weer-onder-vuur-van-russische-raketten-kort-na-aflopen-kerstbestand~bbecbf32/",
-   "date": "2026-12-26T01:56:00+00:00",
-   "image": "https://image.volkskrant.nl/281634915/feature-crop/320/320/met-het-zingen-van-traditionele-oekraiense-kerstliederen-in-een"
-  },
-  {
    "source": "Mint",
    "topic": "india",
    "title": "Amazon leads H-1B approval for new employment with 6,000 petitions among 25 companies: Check full list",
@@ -700,22 +726,6 @@
    "url": "https://www.nrc.nl/nieuws/2026/12/26/twee-verdachten-gearresteerd-na-gijzeling-bij-tbs-kliniek-in-nijmegen-vier-gegijzelden-veilig-a4944640",
    "date": "2026-12-26T01:24:03+00:00",
    "image": "https://images.nrc.nl/b5oOIkyHQZfFLyzW_3DSDF1g1eg=/1280x/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2026/12/26020551/ANP-579550932.jpg"
-  },
-  {
-   "source": "Indian Express",
-   "topic": "india",
-   "title": "‘We only wanted to be heard’: Faces behind storming of Chhattisgarh Assembly",
-   "url": "https://indianexpress.com/article/india/faces-behind-storming-of-chhattisgarh-assembly-11021243/",
-   "date": "2026-12-26T01:09:26+00:00",
-   "image": "https://images.indianexpress.com/2026/12/Untitled-Design-8-2.jpg"
-  },
-  {
-   "source": "Indian Express",
-   "topic": "india",
-   "title": "RNG Awards 2025: Celebrating Excellence in Journalism",
-   "url": "https://indianexpress.com/article/india/rng-awards-2025-celebrating-excellence-in-journalism-11021323/",
-   "date": "2026-12-26T00:51:04+00:00",
-   "image": "https://images.indianexpress.com/2026/12/RNG-2025-winners-1_20261226005005.jpg"
   },
   {
    "source": "de Volkskrant",
@@ -766,22 +776,6 @@
    "image": "https://images.nrc.nl/FnadJj6I0FazaNlj2iYCOQ5ei_k=/1280x/filters:no_upscale():format(jpeg):fill(f8f8f8,true)/s3/static.nrc.nl/taxonomy/6cf24d7-Cijferblok_itemafbeelding.png"
   },
   {
-   "source": "NRC",
-   "topic": "nl",
-   "title": "Woordzoeker",
-   "url": "https://www.nrc.nl/puzzels/woordzoeker/2026/12/26/",
-   "date": "2026-12-26T00:00:04+00:00",
-   "image": "https://images.nrc.nl/yQo9YReivjuUvDJdful_ScpRVdM=/1280x/filters:no_upscale():format(jpeg):fill(f8f8f8,true)/s3/static.nrc.nl/taxonomy/472f2b9-Woordzoeker_itemafbeelding.png"
-  },
-  {
-   "source": "NRC",
-   "topic": "nl",
-   "title": "Cinco",
-   "url": "https://www.nrc.nl/puzzels/cinco/2026/12/26/",
-   "date": "2026-12-26T00:00:03+00:00",
-   "image": "https://images.nrc.nl/lJaC16xLVEo6zU09wJZwHnG76aw=/1280x/filters:no_upscale():format(jpeg):fill(f8f8f8,true)/s3/static.nrc.nl/taxonomy/e3dbc3a-Cinco_itemafbeelding.png"
-  },
-  {
    "source": "Financial Times",
    "topic": "fin",
    "title": "Finland says downed object was probably a Russian cruise missile",
@@ -790,28 +784,12 @@
    "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Ffa93b913-b5db-46a6-bd31-58477dfa63bc.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down"
   },
   {
-   "source": "Mint",
-   "topic": "india",
-   "title": "Carnival in Brazil Faces Mpox Threat Amid Gaps in Vaccine Access",
-   "url": "https://www.livemint.com/news/carnival-in-brazil-faces-mpox-threat-amid-gaps-in-vaccine-access-11798240751054.html",
-   "date": "2026-12-25T23:19:10+00:00",
-   "image": "https://www.livemint.com/lm-img/img/2024/12/06/1600x900/logo/news4_1733464472752_1733464484649.jpg"
-  },
-  {
    "source": "NU.nl",
    "topic": "nl",
    "title": "Gijzeling beëindigd in tbs-kliniek Nijmegen, twee mensen aangehouden",
    "url": "https://www.nu.nl/binnenland/6421013/gijzeling-beeindigd-in-tbs-kliniek-nijmegen-twee-mensen-aangehouden.html",
    "date": "2026-12-25T22:34:58+00:00",
    "image": "https://images.nu.nl/m/z7fx3rkaza4y_sqr256/455/0/1077/1077/gijzeling-beeindigd-in-tbs-kliniek-nijmegen-twee-mensen-aangehouden.jpg"
-  },
-  {
-   "source": "NOS",
-   "topic": "nl",
-   "title": "Twee arrestaties na gijzeling in Nijmeegse tbs-kliniek, verdachte belde De Telegraaf",
-   "url": "https://nos.nl/l/2645364",
-   "date": "2026-12-25T22:29:45+00:00",
-   "image": "https://images.cdn.nos.nl/8/8/W/o/X/s/p1UxKT3UcesSxBg8MTETGnbu7qZMQZFXkvxvBWm/0x0x1920x1080-1024x576.webp"
   },
   {
    "source": "BBC",
@@ -829,36 +807,12 @@
    "date": "2026-12-25T20:54:00+00:00"
   },
   {
-   "source": "NU.nl",
-   "topic": "nl",
-   "title": "Noodweer VS houdt aan tot Kerst met overstromingen en stroomuitval",
-   "url": "https://www.nu.nl/buitenland/6421011/noodweer-vs-houdt-aan-tot-kerst-met-overstromingen-en-stroomuitval.html",
-   "date": "2026-12-25T20:41:23+00:00",
-   "image": "https://images.nu.nl/m/komxkixa8zf4_sqr256/242/0/5145/5145/noodweer-vs-houdt-aan-tot-kerst-met-overstromingen-en-stroomuitval.jpg"
-  },
-  {
    "source": "de Volkskrant",
    "topic": "nl",
    "title": "Herstel onderstation ProRail in Den Haag gaat dagen duren, tot zondag alleen sprinters naar Centraal",
    "url": "https://www.volkskrant.nl/binnenland/herstel-onderstation-prorail-in-den-haag-gaat-dagen-duren-tot-zondag-alleen-sprinters-naar-centraal~bbad018c/",
    "date": "2026-12-25T20:20:00+00:00",
    "image": "https://image.volkskrant.nl/281631076/feature-crop/320/320/afbeelding"
-  },
-  {
-   "source": "NU.nl",
-   "topic": "nl",
-   "title": "Hilary Swank op 52-jarige leeftijd opnieuw moeder: 'Beste kerstgeschenk ooit'",
-   "url": "https://www.nu.nl/film/6421010/hilary-swank-op-52-jarige-leeftijd-opnieuw-moeder-beste-kerstgeschenk-ooit.html",
-   "date": "2026-12-25T20:07:48+00:00",
-   "image": "https://images.nu.nl/m/81kxw6bac7fj_sqr256/112/0/729/729/hilary-swank-op-52-jarige-leeftijd-opnieuw-moeder-beste-kerstgeschenk-ooit.jpg"
-  },
-  {
-   "source": "NU.nl",
-   "topic": "nl",
-   "title": "Dorpen in Tirol van buitenwereld afgesloten na forse sneeuwval",
-   "url": "https://www.nu.nl/buitenland/6421007/dorpen-in-tirol-van-buitenwereld-afgesloten-na-forse-sneeuwval.html",
-   "date": "2026-12-25T20:01:46+00:00",
-   "image": "https://images.nu.nl/m/zlcxtt1a7usw_sqr256/20/1/1413/1413/dorpen-in-tirol-van-buitenwereld-afgesloten-na-forse-sneeuwval.jpg"
   },
   {
    "source": "NOS",
@@ -900,27 +854,11 @@
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cebf/live/81b30830-00f8-11f2-83aa-1be806eb3ef7.jpg"
   },
   {
-   "source": "de Volkskrant",
-   "topic": "nl",
-   "title": "Feyenoord stelt Pascal Jansen aan als opvolger van Van Bronckhorst",
-   "url": "https://www.volkskrant.nl/sport/feyenoord-stelt-pascal-jansen-aan-als-opvolger-van-van-bronckhorst~b4d1b191/",
-   "date": "2026-12-25T16:40:00+00:00",
-   "image": "https://image.volkskrant.nl/273534137/feature-crop/320/320/afbeelding"
-  },
-  {
    "source": "CNBC",
    "topic": "fin",
    "title": "Finland says object it shot down earlier this week was likely a Russian cruise missile",
    "url": "https://www.cnbc.com/2026/12/25/finland-says-object-it-shot-down-earlier-this-week-was-likely-a-russian-cruise-missile.html",
    "date": "2026-12-25T16:38:12+00:00"
-  },
-  {
-   "source": "BBC",
-   "topic": "geo",
-   "title": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
-   "url": "https://www.bbc.co.uk/news/articles/crp331wp7gnlo?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-25T16:09:00+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d563/live/787cf3c0-005d-11f2-b462-6bbda1ac84cb.jpg"
   },
   {
    "source": "BBC",
