@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-26T07:11:52+00:00",
+ "generated_utc": "2026-12-26T08:30:17+00:00",
  "status": [
   {
    "name": "BBC",
@@ -104,7 +104,7 @@
    "topic": "sci",
    "url": "https://www.newscientist.com/feed/home/",
    "ok": true,
-   "items": 6
+   "items": 5
   },
   {
    "name": "The Hindu",
@@ -117,9 +117,8 @@
    "name": "Indian Express",
    "topic": "india",
    "url": "https://indianexpress.com/section/india/feed/",
-   "ok": false,
-   "items": 0,
-   "error": "HTTPError: HTTP Error 403: Forbidden"
+   "ok": true,
+   "items": 8
   },
   {
    "name": "Mint",
@@ -189,10 +188,192 @@
  ],
  "items": [
   {
+   "source": "Mint",
+   "topic": "india",
+   "title": "PM Surya Ghar Muft Bijli Yojana 2.0: Govt may include energy storage in scheme if rolled out in second phase",
+   "url": "https://www.livemint.com/news/india/pm-surya-ghar-muft-bijli-yojana-2-0-govt-may-include-energy-storage-in-scheme-if-rolled-out-in-second-phase-11798273031971.html",
+   "date": "2026-12-26T08:28:02+00:00",
+   "image": "https://www.livemint.com/lm-img/img/2026/12/26/1600x900/logo/PM_Surya_ghar_muft-bijli-yojana-AI-image_1798273509852_ClUp_1798273509978_E3zK_914a974a-84c8-4eb1-a8cf-8e4ea318159d_Xo6L.jpg"
+  },
+  {
+   "source": "The Hindu",
+   "topic": "india",
+   "title": "Vishishta Sahiti Puraskarams presented under the auspices of Vasantha Mohan Foundation",
+   "url": "https://www.thehindu.com/news/cities/Visakhapatnam/vishishta-sahiti-puraskarams-presented-under-the-auspices-of-vasantha-mohan-foundation/article71858621.ece",
+   "date": "2026-12-26T08:24:11+00:00"
+  },
+  {
+   "source": "NOS",
+   "topic": "nl",
+   "title": "17 doden in Ecuador door aardverschuivingen na hevige regenval",
+   "url": "https://nos.nl/l/2645383",
+   "date": "2026-12-26T08:21:54+00:00",
+   "image": "https://images.cdn.nos.nl/8/G/a/k/d/h/VpVX8AeCtxrgwn1Mro8Th1yHHkaHqrTXo1xLsdS/393x308x1200x675-1024x576.webp"
+  },
+  {
+   "source": "The Hindu",
+   "topic": "india",
+   "title": "Uncertainty over Nimisha Priya’s fate resurfaces as Yemeni family rejects reports of blood money deal",
+   "url": "https://www.thehindu.com/news/national/kerala/uncertainty-over-nimisha-priyas-fate-resurfaces-with-yemeni-family-rejects-reports-of-blood-money-deal/article71858456.ece",
+   "date": "2026-12-26T08:15:15+00:00",
+   "image": "https://th-i.thgim.com/public/incoming/j3txqk/article71858540.ece/alternates/LANDSCAPE_1200/IMG_IMG_Nimisha_Priya_4__2_1_VOEQJSHB.jpg"
+  },
+  {
+   "source": "The Hindu",
+   "topic": "india",
+   "title": "50 acres to be donated for setting up Knowledge City in Jewargi: Ajay Dharam Singh",
+   "url": "https://www.thehindu.com/news/national/karnataka/50-acres-to-be-donated-for-setting-up-knowledge-city-in-jewargi-ajay-dharam-singh/article71856480.ece",
+   "date": "2026-12-26T08:10:02+00:00",
+   "image": "https://th-i.thgim.com/public/incoming/q3uh73/article71858645.ece/alternates/LANDSCAPE_1200/10258_25_12_2026_18_30_14_2_AJAY_DHARAM_SINGH_2.JPEG"
+  },
+  {
+   "source": "The Hindu",
+   "topic": "india",
+   "title": "How is the Govt. curbing toll evasion challenge in its multi-lane free flow system? | Explained",
+   "url": "https://www.thehindu.com/news/national/how-is-the-govt-tackling-toll-evasion-in-its-multi-lane-free-flow-system-explained/article71858377.ece",
+   "date": "2026-12-26T08:09:08+00:00",
+   "image": "https://th-i.thgim.com/public/incoming/56hdxv/article71858432.ece/alternates/LANDSCAPE_1200/TOLL%20PLAZA%20STORY%20DELHI%202025_18_09_10.jpg"
+  },
+  {
+   "source": "The Hindu",
+   "topic": "india",
+   "title": "MLAs, MPs, former Ministers, legislators invited for Sunday’s general council meeting of the AIADMK: “Agri” Krishnamurthy",
+   "url": "https://www.thehindu.com/news/national/tamil-nadu/mlas-mps-former-ministers-legislators-invited-for-sundays-general-council-meeting-of-the-aiadmk-agri-krishnamurthy/article71858627.ece",
+   "date": "2026-12-26T08:08:17+00:00",
+   "image": "https://th-i.thgim.com/public/incoming/w0t1mw/article71858646.ece/alternates/LANDSCAPE_1200/IMG_EDAPPADI_K_PALANISWA_2_1_BEDN8GL0.jpg"
+  },
+  {
+   "source": "The Hindu",
+   "topic": "india",
+   "title": "Political, social Leaders pay tribute to Dr. Mukhtar Ahmad Ansari on 146th birth anniversary",
+   "url": "https://www.thehindu.com/news/national/uttar-pradesh/political-social-leaders-pay-tribute-to-dr-mukhtar-ahmad-ansari-on-146th-birth-anniversary/article71856959.ece",
+   "date": "2026-12-26T08:03:14+00:00",
+   "image": "https://th-i.thgim.com/public/incoming/e048s9/article71858642.ece/alternates/LANDSCAPE_1200/ansari.jpg"
+  },
+  {
+   "source": "The Hindu",
+   "topic": "india",
+   "title": "UP man booked for allegedly making objectionable remarks about Christianity in videos",
+   "url": "https://www.thehindu.com/news/national/uttar-pradesh/up-man-booked-for-allegedly-making-objectionable-remarks-about-christianity-in-videos/article71858585.ece",
+   "date": "2026-12-26T08:02:36+00:00",
+   "image": "https://th-i.thgim.com/public/incoming/vua0av/article71858616.ece/alternates/LANDSCAPE_1200/iStock-1323017775%201.jpg"
+  },
+  {
+   "source": "The Guardian",
+   "topic": "geo",
+   "title": "‘My house blew into the mangrove’: rebuilding the lives torn apart by Hurricane Melissa",
+   "url": "https://www.theguardian.com/society/2026/dec/26/hurricane-melissa-guardian-charity-appeal-caribbean",
+   "date": "2026-12-26T08:00:17+00:00"
+  },
+  {
    "source": "DW",
    "topic": "geo",
-   "title": "Sheikh Hasina postpones plan to return to Bangladesh",
-   "url": "https://www.dw.com/en/sheikh-hasina-postpones-plan-to-return-to-bangladesh/a-80297105?maca=en-rss-en-all-1573-rdf",
+   "title": "Fire at retirement home in Brazil leaves several dead",
+   "url": "https://www.dw.com/en/fire-at-retirement-home-in-brazil-leaves-several-dead/a-80296808?maca=en-rss-en-all-1573-rdf",
+   "date": "2026-12-26T08:00:00+00:00"
+  },
+  {
+   "source": "The Hindu",
+   "topic": "india",
+   "title": "Why is DRDO developing High Endurance Autonomous Underwater Vehicle? | Explained",
+   "url": "https://www.thehindu.com/news/national/why-is-drdo-developing-high-endurance-autonomous-underwater-vehicle-explained/article71858640.ece",
+   "date": "2026-12-26T07:59:44+00:00",
+   "image": "https://th-i.thgim.com/public/incoming/9bq8i6/article71858614.ece/alternates/LANDSCAPE_1200/PTI12_25_2026_000223B.jpg"
+  },
+  {
+   "source": "Al Jazeera",
+   "topic": "geo",
+   "title": "Sudan says Ethiopian ‘aggression’ through RSF is a ‘declaration of war’",
+   "url": "https://www.aljazeera.com/news/2026/12/26/sudan-says-ethiopian-aggression-through-rsf-is-a-declaration-of?traffic_source=rss",
+   "date": "2026-12-26T07:55:15+00:00"
+  },
+  {
+   "source": "Mint",
+   "topic": "india",
+   "title": "‘Sick after the first night’: Entrepreneur slams Goa's expensive taxis, poor hotel conditions and contaminated beaches",
+   "url": "https://www.livemint.com/news/trends/sick-after-the-first-night-entrepreneur-slams-goas-expensive-taxis-poor-hotel-conditions-and-contaminated-beaches-11798271350827.html",
+   "date": "2026-12-26T07:54:30+00:00",
+   "image": "https://www.livemint.com/lm-img/img/2026/12/26/1600x900/logo/Goa_1798271627894_I0zi_1798271642125_dwsF_ab146237-14af-48b4-956d-2a7378d6594c_7xM0.jpg"
+  },
+  {
+   "source": "NU.nl",
+   "topic": "nl",
+   "title": "Al zeker 73 doden in Peru door modderstromen na regenval gelinkt aan El Niño",
+   "url": "https://www.nu.nl/buitenland/6421021/al-zeker-73-doden-in-peru-door-modderstromen-na-regenval-gelinkt-aan-el-nino.html",
+   "date": "2026-12-26T07:52:51+00:00",
+   "image": "https://images.nu.nl/m/j1qxqefa070d_sqr256/371/0/2957/2957/al-zeker-73-doden-in-peru-door-modderstromen-na-regenval-gelinkt-aan-el-nino.jpg"
+  },
+  {
+   "source": "NU.nl",
+   "topic": "nl",
+   "title": "Vier gewonden bij steekpartij in woning in Den Haag, verdachte aangehouden",
+   "url": "https://www.nu.nl/binnenland/6421019/vier-gewonden-bij-steekpartij-in-woning-in-den-haag-verdachte-aangehouden.html",
+   "date": "2026-12-26T07:40:45+00:00",
+   "image": "https://images.nu.nl/m/xqnxch9aa9fz_sqr256/876/0/5504/5504/vier-gewonden-bij-steekpartij-in-woning-in-den-haag-verdachte-aangehouden.jpg"
+  },
+  {
+   "source": "DW",
+   "topic": "geo",
+   "title": "Iran: Victims without justice one year after protests",
+   "url": "https://www.dw.com/en/iran-victims-without-justice-one-year-after-protests/a-80295560?maca=en-rss-en-all-1573-rdf",
+   "date": "2026-12-26T07:40:00+00:00"
+  },
+  {
+   "source": "DW",
+   "topic": "geo",
+   "title": "Ukraine: Russian missiles hit Kyiv as Christmas truce ends",
+   "url": "https://www.dw.com/en/ukraine-russian-missiles-hit-kyiv-as-christmas-truce-ends/live-80297150?maca=en-rss-en-all-1573-rdf",
+   "date": "2026-12-26T07:40:00+00:00"
+  },
+  {
+   "source": "BBC",
+   "topic": "geo",
+   "title": "Russia strikes leave much of Kyiv without water after Christmas truce ends, says mayor",
+   "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-26T07:32:20+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3dc4/live/f3b90420-00c6-11f2-a7c2-7d9db0231cd7.jpg"
+  },
+  {
+   "source": "Al Jazeera",
+   "topic": "geo",
+   "title": "At least 14 people killed in retirement home fire in southern Brazil",
+   "url": "https://www.aljazeera.com/news/2026/12/26/at-least-14-people-killed-in-retirement-home-fire-in-southern-brazil?traffic_source=rss",
+   "date": "2026-12-26T07:30:35+00:00"
+  },
+  {
+   "source": "The Guardian",
+   "topic": "geo",
+   "title": "Ecuador landslides kill at least 17 as mudslide death toll in Peru climbs over 70",
+   "url": "https://www.theguardian.com/environment/2026/dec/26/ecuador-landslides-deadly-mudslide-deaths-peru",
+   "date": "2026-12-26T07:27:33+00:00"
+  },
+  {
+   "source": "Al Jazeera",
+   "topic": "geo",
+   "title": "Hezbollah supporters clash with security forces in Beirut after Christmas",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/hezbollah-supporters-clash-with-security-forces-in-beirut-after-christmas?traffic_source=rss",
+   "date": "2026-12-26T07:22:36+00:00"
+  },
+  {
+   "source": "NOS",
+   "topic": "nl",
+   "title": "Kerstdrama in Brazilië: brand in verzorgingshuis kost 14 ouderen het leven",
+   "url": "https://nos.nl/l/2645380",
+   "date": "2026-12-26T07:20:05+00:00",
+   "image": "https://images.cdn.nos.nl/4/C/Y/T/Y/z/qk1pVcoKLL8ZwKGLUCQcngSymp72M7qysgusect/0x195x1200x675-1024x576.webp"
+  },
+  {
+   "source": "The Guardian",
+   "topic": "geo",
+   "title": "Boko Haram kills 56 Chadian soldiers amid surge in jihadist violence",
+   "url": "https://www.theguardian.com/world/2026/dec/26/boko-haram-attack-chad-military",
+   "date": "2026-12-26T07:15:27+00:00"
+  },
+  {
+   "source": "DW",
+   "topic": "geo",
+   "title": "Sheikh Hasina plans to return to Bangladesh on December 28",
+   "url": "https://www.dw.com/en/sheikh-hasina-plans-to-return-to-bangladesh-on-december-28/a-80297105?maca=en-rss-en-all-1573-rdf",
    "date": "2026-12-26T07:09:00+00:00"
   },
   {
@@ -200,23 +381,30 @@
    "topic": "nl",
    "title": "56 militairen gedood bij gevechten met Boko Haram in Tsjaad",
    "url": "https://www.volkskrant.nl/buitenland/56-militairen-gedood-bij-gevechten-met-boko-haram-in-tsjaad~bdb58606/",
-   "date": "2026-12-26T07:08:01+00:00",
+   "date": "2026-12-26T07:08:00+00:00",
    "image": "https://image.volkskrant.nl/165825132/feature-crop/320/320/afbeelding"
   },
   {
-   "source": "The Hindu",
-   "topic": "india",
-   "title": "Four Tamil Nadu youths drown in Bhavani River in Attappady",
-   "url": "https://www.thehindu.com/news/national/kerala/four-youths-from-tamil-nadu-drown-in-bhavani-river-in-attappady/article71858574.ece",
-   "date": "2026-12-26T07:07:37+00:00"
+   "source": "Al Jazeera",
+   "topic": "geo",
+   "title": "What the Middle East needs in 2027",
+   "url": "https://www.aljazeera.com/opinions/2026/12/26/what-the-middle-east-needs-in-2027?traffic_source=rss",
+   "date": "2026-12-26T07:06:49+00:00"
   },
   {
-   "source": "The Hindu",
-   "topic": "india",
-   "title": "Truck, bus drivers protest in Bengal over encounter death of accused lorry driver",
-   "url": "https://www.thehindu.com/news/national/west-bengal/truck-bus-drivers-protest-in-bengal-over-encounter-death-of-accused-lorry-driver/article71858526.ece",
-   "date": "2026-12-26T07:05:17+00:00",
-   "image": "https://th-i.thgim.com/public/incoming/fk9zu7/article71858572.ece/alternates/LANDSCAPE_1200/TH10-Shiv-SahayGH4G814SV.3.jpg.jpg"
+   "source": "BBC",
+   "topic": "geo",
+   "title": "Al Jazeera network banned from operating in Pakistan",
+   "url": "https://www.bbc.co.uk/news/articles/cqz00rxr929lo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-26T07:05:51+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6144/live/3b3918f0-00f2-11f2-90a9-3de1c2e05833.jpg"
+  },
+  {
+   "source": "Al Jazeera",
+   "topic": "geo",
+   "title": "Wembanyama inspires Spurs win as LeBron and son Bronny make NBA history",
+   "url": "https://www.aljazeera.com/sports/2026/12/26/lebron-james-bronny-father-son-lakers-76ers-wembanyama-spurs-nba?traffic_source=rss",
+   "date": "2026-12-26T07:04:22+00:00"
   },
   {
    "source": "Al Jazeera",
@@ -224,52 +412,6 @@
    "title": "Humiliation is a pillar of Zionism",
    "url": "https://www.aljazeera.com/opinions/2026/12/26/humiliation-is-a-pillar-of-zionism?traffic_source=rss",
    "date": "2026-12-26T07:00:34+00:00"
-  },
-  {
-   "source": "The Hindu",
-   "topic": "india",
-   "title": "Several Rajasthan govt. websites remain inaccessible amid suspected ransomware threat",
-   "url": "https://www.thehindu.com/news/national/rajasthan/several-rajasthan-govt-websites-remain-inaccessible-amid-suspected-ransomware-threat/article71858535.ece",
-   "date": "2026-12-26T07:00:00+00:00"
-  },
-  {
-   "source": "The Hindu",
-   "topic": "india",
-   "title": "U.S. national arrested in fake passport case escapes T.N. police custody, nabbed in Cuddalore district",
-   "url": "https://www.thehindu.com/news/national/tamil-nadu/us-national-arrested-in-fake-passport-case-escapes-tn-police-custody-nabbed-in-cuddalore-district/article71858450.ece",
-   "date": "2026-12-26T06:59:36+00:00",
-   "image": "https://th-i.thgim.com/public/incoming/g7oxzl/article71858525.ece/alternates/LANDSCAPE_1200/WhatsApp%20Image%202026-12-26%20at%2011.58.00.jpeg"
-  },
-  {
-   "source": "The Hindu",
-   "topic": "india",
-   "title": "MLA assures financial assistance to woman farmer after fire destroys cotton",
-   "url": "https://www.thehindu.com/news/national/karnataka/mla-assures-financial-assistance-to-woman-farmer-after-fire-destroys-cotton/article71856426.ece",
-   "date": "2026-12-26T06:55:21+00:00",
-   "image": "https://th-i.thgim.com/public/incoming/mf6kk9/article71858555.ece/alternates/LANDSCAPE_1200/YDRKN_25_12_2026_17_44_59_1_IMG_20261225_WA0129.JPG"
-  },
-  {
-   "source": "The Hindu",
-   "topic": "india",
-   "title": "Rohtak dhaba shootout incident accused killed in police encounter",
-   "url": "https://www.thehindu.com/news/national/haryana/rohtak-dhaba-shootout-incident-accused-killed-in-police-encounter/article71858553.ece",
-   "date": "2026-12-26T06:54:58+00:00"
-  },
-  {
-   "source": "The Hindu",
-   "topic": "india",
-   "title": "Cuddalore Collector reviews crop damage assessment",
-   "url": "https://www.thehindu.com/news/national/tamil-nadu/cuddalore-collector-reviews-crop-damage-assessment/article71858434.ece",
-   "date": "2026-12-26T06:51:44+00:00",
-   "image": "https://th-i.thgim.com/public/incoming/ol1c0a/article71858538.ece/alternates/LANDSCAPE_1200/2786_19_7_2024_17_21_38_1_IMG_20240719_WA0023.JPG"
-  },
-  {
-   "source": "The Hindu",
-   "topic": "india",
-   "title": "Sharnbasva University faculty felicitates Chancellor for NBA accreditation",
-   "url": "https://www.thehindu.com/news/national/karnataka/sharnbasva-university-faculty-felicitates-chancellor-for-nba-accreditation/article71856416.ece",
-   "date": "2026-12-26T06:47:22+00:00",
-   "image": "https://th-i.thgim.com/public/incoming/m9m3ek/article71858546.ece/alternates/LANDSCAPE_1200/10258_25_12_2026_16_18_21_1_KLB_DR_DAKSHAYINI_S_APPA_SBU_1.JPG"
   },
   {
    "source": "Al Jazeera",
@@ -285,6 +427,14 @@
    "url": "https://nos.nl/l/2645373",
    "date": "2026-12-26T06:35:34+00:00",
    "image": "https://images.cdn.nos.nl/5/B/W/s/v/6/oEbifqUgiuJ23RpKRRFnUaBWxv6unBHMKTxFL7C/0x0x1920x1080-1024x576.webp"
+  },
+  {
+   "source": "Indian Express",
+   "topic": "india",
+   "title": "23 juveniles escape Korba observation home, Shawshank Redemption style",
+   "url": "https://indianexpress.com/article/india/korba-observation-home-23-juveniles-escape-washroom-hole-probe-11021633/",
+   "date": "2026-12-26T06:27:15+00:00",
+   "image": "https://images.indianexpress.com/2026/12/redemption.jpg"
   },
   {
    "source": "Al Jazeera",
@@ -309,18 +459,12 @@
    "image": "https://images.cdn.nos.nl/1/8/a/8/N/t/859LpNbqSkw3NPeRF9sN1igadhRbfkwyebcPYFU/5x2x1824x1026-1024x576.webp"
   },
   {
-   "source": "Al Jazeera",
-   "topic": "geo",
-   "title": "17 people killed in landslides and floods in Ecuador",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/17-people-killed-in-landslides-and-floods-in-ecuador?traffic_source=rss",
-   "date": "2026-12-26T06:13:54+00:00"
-  },
-  {
-   "source": "Al Jazeera",
-   "topic": "geo",
-   "title": "Government versus Hezbollah: Can Lebanon’s political system change?",
-   "url": "https://www.aljazeera.com/news/2026/12/26/government-versus-hezbollah-can-lebanons-political-system-change?traffic_source=rss",
-   "date": "2026-12-26T06:09:11+00:00"
+   "source": "Indian Express",
+   "topic": "india",
+   "title": "4 from Odisha crushed under boulder while heading to Jammu from Kashmir",
+   "url": "https://indianexpress.com/article/india/jammu-kashmir-snowfall-banihal-boulder-odisha-tourists-bandipora-avalanche-11021615/",
+   "date": "2026-12-26T06:15:03+00:00",
+   "image": "https://images.indianexpress.com/2026/12/snow.jpg"
   },
   {
    "source": "NU.nl",
@@ -346,11 +490,20 @@
    "image": "https://www.livemint.com/lm-img/img/2026/12/26/1600x900/logo/PTI12-24-2026-000446B-0_1798263567192_L5hK_1798263574028_XpwT_7fa4297c-63aa-4bd0-80fa-1e10b523634a_bGUH.jpg"
   },
   {
-   "source": "Al Jazeera",
-   "topic": "geo",
-   "title": "Clarence Munyai, South Africa’s men’s 200m record holder, dies at 28",
-   "url": "https://www.aljazeera.com/sports/2026/12/26/clarence-munyai-south-africa-athletics-men-200m-record-holder-dead?traffic_source=rss",
-   "date": "2026-12-26T05:47:52+00:00"
+   "source": "Indian Express",
+   "topic": "india",
+   "title": "At least 3 killed, one missing after avalanche in Jammu and Kashmir’s Bandipora",
+   "url": "https://indianexpress.com/article/india/at-least-3-killed-one-missing-after-avalanche-in-jammu-and-kashmirs-bandipora-11021583/",
+   "date": "2026-12-26T05:49:52+00:00",
+   "image": "https://images.indianexpress.com/2026/12/Kashmir-snow.jpg"
+  },
+  {
+   "source": "Indian Express",
+   "topic": "india",
+   "title": "Coimbatore woman’s beheading: What did the accused tell police during questioning?",
+   "url": "https://indianexpress.com/article/india/coimbatore-murder-accused-detained-goa-colva-swati-probe-11021546/",
+   "date": "2026-12-26T05:43:54+00:00",
+   "image": "https://images.indianexpress.com/2026/12/it.jpg"
   },
   {
    "source": "Mint",
@@ -361,13 +514,6 @@
    "image": "https://www.livemint.com/lm-img/img/2026/12/26/1600x900/logo/2-0-376877637-coal-0_1680527205278_1798263001050_RMX4_6403d713-50a0-464c-b645-fac9b0b61be1_pVNK.jpg"
   },
   {
-   "source": "Al Jazeera",
-   "topic": "geo",
-   "title": "North Korea’s leader attends opening of ski resort with daughter in tow",
-   "url": "https://www.aljazeera.com/news/2026/12/26/north-koreas-leader-attends-opening-of-ski-resort-with-daughter-in-tow?traffic_source=rss",
-   "date": "2026-12-26T05:32:04+00:00"
-  },
-  {
    "source": "The Guardian",
    "topic": "geo",
    "title": "At least 14 die in retirement home fire in Brazil",
@@ -375,19 +521,12 @@
    "date": "2026-12-26T05:27:33+00:00"
   },
   {
-   "source": "BBC",
-   "topic": "geo",
-   "title": "At least 14 elderly killed in retirement home fire in southern Brazil",
-   "url": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-26T05:23:39+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e610/live/1228ab80-00e6-11f2-9620-f7e23a01e4fb.png"
-  },
-  {
-   "source": "Al Jazeera",
-   "topic": "geo",
-   "title": "US warship spotted near Cuba as military tensions escalate",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/26-12-clip-us-warship-cuba-military-tensions?traffic_source=rss",
-   "date": "2026-12-26T05:16:38+00:00"
+   "source": "Indian Express",
+   "topic": "india",
+   "title": "Gold Rate Today, December 26: Check 18, 22 and 24 carat gold prices in Chennai, Mumbai, Delhi, Kolkata and other cities",
+   "url": "https://indianexpress.com/article/india/gold-rate-today-december-26-check-18-22-and-24-carat-gold-prices-in-chennai-mumbai-delhi-kolkata-and-other-cities-11021548/",
+   "date": "2026-12-26T05:10:18+00:00",
+   "image": "https://images.indianexpress.com/2026/12/gold-prices-1-8.png"
   },
   {
    "source": "NU.nl",
@@ -453,14 +592,6 @@
    "image": "https://images.nrc.nl/9qXiUojUOMoNDWbYpyvMXfdfB_k=/1280x/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2026/12/16130313/211226VER_2039888768_-1.jpg"
   },
   {
-   "source": "BBC",
-   "topic": "geo",
-   "title": "Russia strikes leave much of Kyiv without water after Christmas truce ends, says mayor",
-   "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-26T04:59:12+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3dc4/live/f3b90420-00c6-11f2-a7c2-7d9db0231cd7.jpg"
-  },
-  {
    "source": "DW",
    "topic": "geo",
    "title": "India News: 8 killed in explosion at illegal Meghalaya coal mine",
@@ -482,6 +613,14 @@
    "url": "https://nos.nl/l/2645368",
    "date": "2026-12-26T04:14:51+00:00",
    "image": "https://images.cdn.nos.nl/4/2/p/f/a/Z/xbTZX3aKqMnpWpF3Dmkqf8z1ZS79PPRA3oU1UGG/0x0x1376x774-1024x576.webp"
+  },
+  {
+   "source": "Indian Express",
+   "topic": "india",
+   "title": "All flights from Srinagar airport cancelled on Saturday due to adverse weather",
+   "url": "https://indianexpress.com/article/india/all-flights-from-srinagar-airport-jammu-and-kashmir-cancelled-on-saturday-due-to-adverse-weather-11021504/",
+   "date": "2026-12-26T04:08:29+00:00",
+   "image": "https://images.indianexpress.com/2026/08/Srinagar-Airport.jpg"
   },
   {
    "source": "de Volkskrant",
@@ -561,6 +700,22 @@
    "url": "https://www.nrc.nl/nieuws/2026/12/26/twee-verdachten-gearresteerd-na-gijzeling-bij-tbs-kliniek-in-nijmegen-vier-gegijzelden-veilig-a4944640",
    "date": "2026-12-26T01:24:03+00:00",
    "image": "https://images.nrc.nl/b5oOIkyHQZfFLyzW_3DSDF1g1eg=/1280x/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2026/12/26020551/ANP-579550932.jpg"
+  },
+  {
+   "source": "Indian Express",
+   "topic": "india",
+   "title": "‘We only wanted to be heard’: Faces behind storming of Chhattisgarh Assembly",
+   "url": "https://indianexpress.com/article/india/faces-behind-storming-of-chhattisgarh-assembly-11021243/",
+   "date": "2026-12-26T01:09:26+00:00",
+   "image": "https://images.indianexpress.com/2026/12/Untitled-Design-8-2.jpg"
+  },
+  {
+   "source": "Indian Express",
+   "topic": "india",
+   "title": "RNG Awards 2025: Celebrating Excellence in Journalism",
+   "url": "https://indianexpress.com/article/india/rng-awards-2025-celebrating-excellence-in-journalism-11021323/",
+   "date": "2026-12-26T00:51:04+00:00",
+   "image": "https://images.indianexpress.com/2026/12/RNG-2025-winners-1_20261226005005.jpg"
   },
   {
    "source": "de Volkskrant",
@@ -648,7 +803,7 @@
    "title": "Gijzeling beëindigd in tbs-kliniek Nijmegen, twee mensen aangehouden",
    "url": "https://www.nu.nl/binnenland/6421013/gijzeling-beeindigd-in-tbs-kliniek-nijmegen-twee-mensen-aangehouden.html",
    "date": "2026-12-25T22:34:58+00:00",
-   "image": "https://images.nu.nl/m/dalxg7la3iug_sqr256/609/6/5636/5636/gijzeling-beeindigd-in-tbs-kliniek-nijmegen-twee-mensen-aangehouden.jpg"
+   "image": "https://images.nu.nl/m/z7fx3rkaza4y_sqr256/455/0/1077/1077/gijzeling-beeindigd-in-tbs-kliniek-nijmegen-twee-mensen-aangehouden.jpg"
   },
   {
    "source": "NOS",
@@ -656,23 +811,7 @@
    "title": "Twee arrestaties na gijzeling in Nijmeegse tbs-kliniek, verdachte belde De Telegraaf",
    "url": "https://nos.nl/l/2645364",
    "date": "2026-12-25T22:29:45+00:00",
-   "image": "https://images.cdn.nos.nl/5/8/q/y/L/8/RMS499UEYbk1qSq1eGRtKZENvYHSHkZDHpNALBH/0x0x1920x1080-1024x576.webp"
-  },
-  {
-   "source": "NOS",
-   "topic": "nl",
-   "title": "Te vroeg voor conclusies over Russische raket in Fins luchtruim, 'opzet niet uitsluiten'",
-   "url": "https://nos.nl/l/2645363",
-   "date": "2026-12-25T21:57:25+00:00",
-   "image": "https://images.cdn.nos.nl/4/H/M/e/u/z/S2jTEqUMCpEpPZnx1rNiLLdBrsjDge7kT8AMMSk/751x466x1296x729-1024x576.webp"
-  },
-  {
-   "source": "Mint",
-   "topic": "india",
-   "title": "Finland’s Airspace Violated After It Says Dec. 23 Missile Was Russian",
-   "url": "https://www.livemint.com/news/world/finlands-airspace-violated-after-it-says-dec-23-missile-was-russian-11798235685331.html",
-   "date": "2026-12-25T21:54:44+00:00",
-   "image": "https://www.livemint.com/lm-img/img/2024/12/06/1600x900/logo/NEWS_1733464049847_1733464070835.jpg"
+   "image": "https://images.cdn.nos.nl/8/8/W/o/X/s/p1UxKT3UcesSxBg8MTETGnbu7qZMQZFXkvxvBWm/0x0x1920x1080-1024x576.webp"
   },
   {
    "source": "BBC",
@@ -696,14 +835,6 @@
    "url": "https://www.nu.nl/buitenland/6421011/noodweer-vs-houdt-aan-tot-kerst-met-overstromingen-en-stroomuitval.html",
    "date": "2026-12-25T20:41:23+00:00",
    "image": "https://images.nu.nl/m/komxkixa8zf4_sqr256/242/0/5145/5145/noodweer-vs-houdt-aan-tot-kerst-met-overstromingen-en-stroomuitval.jpg"
-  },
-  {
-   "source": "NOS",
-   "topic": "nl",
-   "title": "Fragiel kerstbestand Oekraïne loopt af, doden en gewonden aan beide kanten",
-   "url": "https://nos.nl/l/2645362",
-   "date": "2026-12-25T20:38:19+00:00",
-   "image": "https://images.cdn.nos.nl/4/8/F/b/F/W/jnc88BrvbiFueSCVYxujSP3pCVs59SpGiZnuALB/8x115x3984x2241-1024x576.webp"
   },
   {
    "source": "de Volkskrant",
@@ -746,22 +877,6 @@
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ca2c/live/a98329b0-0091-11f2-ab96-45b32b02d0a2.jpg"
   },
   {
-   "source": "NU.nl",
-   "topic": "nl",
-   "title": "Eerste Kerstdag is op twee na warmste ooit gemeten",
-   "url": "https://www.nu.nl/weerbericht/6421008/eerste-kerstdag-is-op-twee-na-warmste-ooit-gemeten.html",
-   "date": "2026-12-25T19:23:01+00:00",
-   "image": "https://images.nu.nl/m/lfuxqwla5hvi_sqr256/2738/0/5504/5504/eerste-kerstdag-is-op-twee-na-warmste-ooit-gemeten.jpg"
-  },
-  {
-   "source": "NU.nl",
-   "topic": "nl",
-   "title": "Coureur Loek Hartog werd 'grootste superheld ooit': 'Ik deed iets doodnormaals'",
-   "url": "https://www.nu.nl/sport-overig/6419063/coureur-loek-hartog-werd-grootste-superheld-ooit-ik-deed-iets-doodnormaals.html",
-   "date": "2026-12-25T19:04:20+00:00",
-   "image": "https://images.nu.nl/m/do7xruwarcpj_sqr256/312/0/1079/1079/coureur-loek-hartog-werd-grootste-superheld-ooit-ik-deed-iets-doodnormaals.jpg"
-  },
-  {
    "source": "DW",
    "topic": "geo",
    "title": "Nigeria: Christmas Day stampede leaves many dead",
@@ -775,28 +890,6 @@
    "url": "https://www.volkskrant.nl/binnenland/patatoorlog-bij-mccain-erfgenaam-eist-bij-rechter-dat-familie-haar-voor-billijk-bedrag-uitkoopt~b44c6746/",
    "date": "2026-12-25T18:32:00+00:00",
    "image": "https://image.volkskrant.nl/238539735/feature-crop/320/320/afbeelding"
-  },
-  {
-   "source": "DW",
-   "topic": "geo",
-   "title": "Saudi pop music is thriving — but for the right reasons?",
-   "url": "https://www.dw.com/en/saudi-pop-music-is-thriving-but-for-the-right-reasons/a-80036013?maca=en-rss-en-all-1573-rdf",
-   "date": "2026-12-25T18:30:00+00:00"
-  },
-  {
-   "source": "Mint",
-   "topic": "india",
-   "title": "Why are Bengaluru airport posters calling Hampi ‘City of Ruins’ and Kodagu ‘Scotland of India’? Explained",
-   "url": "https://www.livemint.com/news/india/why-are-bengaluru-airport-posters-calling-hampi-city-of-ruins-and-kodagu-scotland-of-india-explained-11798221564585.html",
-   "date": "2026-12-25T18:29:01+00:00",
-   "image": "https://www.livemint.com/lm-img/img/2026/12/25/1600x900/logo/coorg_hampi__1798222850881_UffW_1798222851003_91NI_40a5d351-2cb4-4037-8524-ceafd06e4c20_t6Aa.jpg"
-  },
-  {
-   "source": "DW",
-   "topic": "geo",
-   "title": "Falling birth rates: Russia's controversial anti-abortion drive",
-   "url": "https://www.dw.com/en/falling-birth-rates-russia-s-controversial-anti-abortion-drive/a-80111404?maca=en-rss-en-all-1573-rdf",
-   "date": "2026-12-25T18:28:00+00:00"
   },
   {
    "source": "BBC",
@@ -843,13 +936,6 @@
    "title": "Italian town votes on granting rights to bees as sentient beings in European first",
    "url": "https://www.theguardian.com/environment/2026/dec/25/italy-town-votes-bees-rights-first-europe",
    "date": "2026-12-25T14:00:56+00:00"
-  },
-  {
-   "source": "DW",
-   "topic": "geo",
-   "title": "Finland downed suspected Russian cruise missile, Stubb says",
-   "url": "https://www.dw.com/en/finland-downed-suspected-russian-cruise-missile-stubb-says/a-80295962?maca=en-rss-en-all-1573-rdf",
-   "date": "2026-12-25T13:45:00+00:00"
   },
   {
    "source": "NU.nl",
@@ -1201,13 +1287,6 @@
    "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_322771242_a14229.jpg"
   },
   {
-   "source": "The Guardian",
-   "topic": "geo",
-   "title": "Singapore police fatally shoot bus driver after expressway rampage injures 21 people",
-   "url": "https://www.theguardian.com/world/2026/dec/24/singapore-police-fatally-shoot-bus-driver-after-expressway-rampage",
-   "date": "2026-12-24T04:17:18+00:00"
-  },
-  {
    "source": "Spaceflight Now",
    "topic": "space",
    "title": "NASA orders emergency spacewalks to replace space station cooling system pump",
@@ -1261,26 +1340,12 @@
    "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Sunshield_integration-1-1152x648-1798050765.jpg"
   },
   {
-   "source": "The Guardian",
-   "topic": "geo",
-   "title": "Six people arrested in Panama over deaths of two American women",
-   "url": "https://www.theguardian.com/world/2026/dec/23/six-arrests-american-deaths-panama",
-   "date": "2026-12-23T18:40:47+00:00"
-  },
-  {
    "source": "NOS",
    "topic": "fin",
    "title": "Internationaal Strafhof wil vanwege sancties VS uitwijken naar centrale bank",
    "url": "https://nos.nl/l/2645155",
    "date": "2026-12-23T17:20:00+00:00",
    "image": "https://images.cdn.nos.nl/2/E/3/j/4/e/ev3R8g8FC8FTEAmKezNNnckbdcxqLcDZF9LBesh/268x336x3680x2070-1024x576.webp"
-  },
-  {
-   "source": "The Guardian",
-   "topic": "geo",
-   "title": "Santiago governor says Anglo American should lose mining licence over toxic chemical spill",
-   "url": "https://www.theguardian.com/business/2026/dec/23/chile-charges-anglo-american-executives-over-copper-mine-spill",
-   "date": "2026-12-23T15:37:13+00:00"
   },
   {
    "source": "NU.nl",
@@ -1336,14 +1401,6 @@
    "url": "https://www.bbc.co.uk/news/articles/cm200p74pq3eo?at_medium=RSS&at_campaign=rss",
    "date": "2026-12-23T09:57:01+00:00",
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d9c8/live/5b5268f0-feb1-11f1-9254-ef00a0bb8b1e.jpg"
-  },
-  {
-   "source": "New Scientist",
-   "topic": "sci",
-   "title": "Batteries will soon be providing much of the power you use at home",
-   "url": "https://www.newscientist.com/article/2601148-2027-will-be-the-year-batteries-start-providing-much-of-your-power/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-   "date": "2026-12-23T08:00:00+00:00",
-   "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_322656838.jpg"
   }
  ]
 }
