@@ -26,6 +26,10 @@
     {"name": "CNBC", "topic": "fin", "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=100003114"},
     {"name": "Carbon Brief", "topic": "clim", "url": "https://www.carbonbrief.org/feed/"},
     {"name": "Fierce Pharma", "topic": "health", "url": "https://www.fiercepharma.com/rss/xml"},
-    {"name": "Spaceflight Now", "topic": "space", "url": "https://spaceflightnow.com/feed/"}
+    {"name": "Spaceflight Now", "topic": "space", "url": "https://spaceflightnow.com/feed/"},
+    {"name": "Good News Network", "topic": "good", "url": "https://www.goodnewsnetwork.org/feed/"},
+    {"name": "Positive News", "topic": "good", "url": "https://www.positive.news/feed/"},
+    {"name": "Good News (goodnews.eu)", "topic": "good", "url": "https://goodnews.eu/en/feed/"},
+    {"name": "Reasons to be Cheerful", "topic": "good", "url": "https://reasonstobecheerful.world/feed/"}
   ]
 }
