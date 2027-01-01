@@ -1,5 +1,5 @@
 {
- "generated_utc": "2027-01-01T09:37:41+00:00",
+ "generated_utc": "2027-01-01T10:54:48+00:00",
  "status": [
   {
    "name": "BBC",
@@ -189,12 +189,244 @@
  ],
  "items": [
   {
+   "source": "CNBC",
+   "topic": "fin",
+   "title": "China's BYD posts weakest sales growth in six years as competition intensifies",
+   "url": "https://www.cnbc.com/2027/01/01/chinas-byd-weak-sales-growth-as-competition-intensifies.html",
+   "date": "2027-01-01T10:53:21+00:00"
+  },
+  {
+   "source": "de Volkskrant",
+   "topic": "nl",
+   "title": "Live: Zeldzame rust in Oekraïense steden tijdens bestand, maar burgerdoden en gevechten aan het front",
+   "url": "https://www.volkskrant.nl/buitenland/live-zeldzame-rust-in-oekraiense-steden-tijdens-bestand-maar-burgerdoden-en-gevechten-aan-het-front~bbecbf32/",
+   "date": "2027-01-01T10:44:00+00:00",
+   "image": "https://image.volkskrant.nl/281747358/feature-crop/320/320/mensen-in-kyiv-luiden-het-nieuwe-jaar-in-tijdens-een-schaars"
+  },
+  {
    "source": "The Hindu",
    "topic": "india",
-   "title": "‘Odiyan’: First look of Rahul Sadasivan’s film with Prithviraj Sukumaran and Manju Warrier out",
-   "url": "https://www.thehindu.com/entertainment/movies/odiyan-the-age-of-illusion-rahul-sadasivan-prithviraj-sukumaran-manju-warrier-karan-johar/article71879640.ece",
-   "date": "2027-01-01T09:32:14+00:00",
-   "image": "https://th-i.thgim.com/public/entertainment/movies/fhvhzr/article71879678.ece/alternates/LANDSCAPE_1200/Odiyan.jpeg"
+   "title": "MAWS Minister Aadhav Arjuna directs officials to identify alternative water sources",
+   "url": "https://www.thehindu.com/news/national/tamil-nadu/maws-minister-aadhav-arjuna-directs-officials-to-identify-alternative-water-sources/article71877707.ece",
+   "date": "2027-01-01T10:43:06+00:00",
+   "image": "https://th-i.thgim.com/public/news/cities/chennai/s51sl6/article71877698.ece/alternates/LANDSCAPE_1200/457f25b1-baf1-46e6-b2df-791421999054.jpg"
+  },
+  {
+   "source": "The Hindu",
+   "topic": "india",
+   "title": "Former Karnataka minister Laxmi Hebbalkar alleges her site in Belagavi was sold by an official by fudging documents",
+   "url": "https://www.thehindu.com/news/national/karnataka/former-karnataka-minister-laxmi-hebbalkar-alleges-her-site-in-belagavi-was-sold-by-an-official-by-fudging-documents/article71879829.ece",
+   "date": "2027-01-01T10:41:49+00:00",
+   "image": "https://th-i.thgim.com/public/incoming/edqj0x/article71879889.ece/alternates/LANDSCAPE_1200/9727_4_5_2026_19_34_25_1_05BGMLHDP1.JPEG"
+  },
+  {
+   "source": "BBC",
+   "topic": "geo",
+   "title": "Raúl Castro says Cuba will 'overcome obstacles' as Trump says Castros could leave country",
+   "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
+   "date": "2027-01-01T10:41:37+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/82e9/live/707c5390-05cc-11f2-83aa-1be806eb3ef7.jpg"
+  },
+  {
+   "source": "The Hindu",
+   "topic": "india",
+   "title": "New Year celebrations LIVE: World welcomes 2027 with hopes and reflection",
+   "url": "https://www.thehindu.com/news/international/new-year-celebrations-across-world-2027/article71876204.ece",
+   "date": "2027-01-01T10:40:20+00:00"
+  },
+  {
+   "source": "de Volkskrant",
+   "topic": "nl",
+   "title": "Live: Israël doodt dertien Palestijnen bij aanvallen op Gaza",
+   "url": "https://www.volkskrant.nl/buitenland/live-israel-doodt-dertien-palestijnen-bij-aanvallen-op-gaza~bef8db53/",
+   "date": "2027-01-01T10:40:00+00:00",
+   "image": "https://image.volkskrant.nl/281747371/feature-crop/320/320/palestijnen-bekijken-een-auto-die-het-israelische-leger-vandaag"
+  },
+  {
+   "source": "The Hindu",
+   "topic": "india",
+   "title": "Bank of Maharashtra fraud: Cops find Chinese link; woman accused ‘converted’ crypto into cash",
+   "url": "https://www.thehindu.com/news/national/maharashtra/bank-of-maharashtra-fraud-cops-find-chinese-link-woman-accused-converted-crypto-into-cash/article71879852.ece",
+   "date": "2027-01-01T10:38:57+00:00",
+   "image": "https://th-i.thgim.com/public/incoming/g2mnfq/article71879886.ece/alternates/LANDSCAPE_1200/iStock-1322205512.jpg"
+  },
+  {
+   "source": "Al Jazeera",
+   "topic": "geo",
+   "title": "Cuba ready for ‘serious’ US talks after attack: What do Havana, Trump want?",
+   "url": "https://www.aljazeera.com/news/2027/1/1/cuba-ready-for-serious-us-talks-after-attack-what-do-havana-trump-want?traffic_source=rss",
+   "date": "2027-01-01T10:37:01+00:00"
+  },
+  {
+   "source": "The Hindu",
+   "topic": "india",
+   "title": "The many worlds of Chimbudeven: On ‘Navoria’ and reviving forgotten genres",
+   "url": "https://www.thehindu.com/entertainment/movies/chimbudeven-interview-navoria-vemal-clint-eastwood-irumbukkottai-murattu-singam-imsai-arasan-24am-pulikesi/article71866312.ece",
+   "date": "2027-01-01T10:34:57+00:00",
+   "image": "https://th-i.thgim.com/public/entertainment/movies/k7zdb2/article71866336.ece/alternates/LANDSCAPE_1200/Director%20Chimbudeven.jpg"
+  },
+  {
+   "source": "The Hindu",
+   "topic": "india",
+   "title": "Manhunt launched for murder convict who escaped from Nettukaltheri open prison in Thiruvananthapuram",
+   "url": "https://www.thehindu.com/news/national/kerala/manhunt-launched-for-murder-convict-who-escaped-from-nettukaltheri-open-prison-in-thiruvananthapuram/article71879751.ece",
+   "date": "2027-01-01T10:34:12+00:00"
+  },
+  {
+   "source": "The Hindu",
+   "topic": "india",
+   "title": "Ex-servicemen, retired police personnel to be appointed as lift operators in TNUHDB tenements",
+   "url": "https://www.thehindu.com/news/national/tamil-nadu/ex-servicemen-retired-police-personnel-to-be-appointed-as-lift-operators-in-tnuhdb-tenements/article71879633.ece",
+   "date": "2027-01-01T10:32:41+00:00",
+   "image": "https://th-i.thgim.com/public/incoming/7p5kcq/article71879878.ece/alternates/LANDSCAPE_1200/IMG_9127_30-5-2020_18-44_2_1_EU9T7RRC.jpg"
+  },
+  {
+   "source": "The Hindu",
+   "topic": "india",
+   "title": "Eight-year-old Mulugu boy missing since December 19; Telangana police probe kidnap, other angles",
+   "url": "https://www.thehindu.com/news/national/telangana/eight-year-old-mulugu-boy-missing-since-december-19-telangana-police-probe-kidnap-other-angles/article71879702.ece",
+   "date": "2027-01-01T10:32:13+00:00",
+   "image": "https://th-i.thgim.com/public/todays-paper/j2k3hv/article71858008.ece/alternates/LANDSCAPE_1200/Search-for-missGRNGVU5EK.4.jpg.jpg"
+  },
+  {
+   "source": "Al Jazeera",
+   "topic": "geo",
+   "title": "Why is Trump invoking a Cold War-era anti-communist law after Cuba attack?",
+   "url": "https://www.aljazeera.com/news/2027/1/1/why-is-trump-invoking-a-cold-war-era-anti-communist-law-after-cuba-attack?traffic_source=rss",
+   "date": "2027-01-01T10:31:00+00:00"
+  },
+  {
+   "source": "NOS",
+   "topic": "nl",
+   "title": "Geen nieuwjaarsduik, maar naar een clubfeest: 'Knallend het nieuwe jaar in'",
+   "url": "https://nos.nl/l/2646075",
+   "date": "2027-01-01T10:30:01+00:00",
+   "image": "https://images.cdn.nos.nl/4/3/x/k/C/o/1tbkNYiL7ds1w7foiK1g3RyKZWsHErZNDQGMpqv/0x208x4000x2250-1024x576.webp"
+  },
+  {
+   "source": "Wired",
+   "topic": "tech",
+   "title": "The 17 Best EVs Coming in 2027",
+   "url": "https://www.wired.com/story/best-evs-coming-in-2027/",
+   "date": "2027-01-01T10:30:00+00:00",
+   "image": "https://media.wired.com/photos/6b197dc07d6b2fd301d227d7/master/pass/120926-Best%20EV%2027.jpg"
+  },
+  {
+   "source": "Mint",
+   "topic": "india",
+   "title": "Aadhaar holders can update email addresses for free till this date: Check online and offline process",
+   "url": "https://www.livemint.com/news/india/aadhaar-holders-can-update-email-addresses-for-free-till-this-date-check-online-and-offline-process-11798798345599.html",
+   "date": "2027-01-01T10:29:49+00:00",
+   "image": "https://www.livemint.com/lm-img/img/2027/01/01/1600x900/logo/Untitled_design_-_2027-01-01T155011.627_1798798821939_FKz4_1798798829702_Q3j0_c5b1792e-c6d6-4018-9dd9-e318ea16e60e_MQ4R.png"
+  },
+  {
+   "source": "NRC",
+   "topic": "nl",
+   "title": "De zon moet je erbij denken op de lijn Groningen-Eemshaven",
+   "url": "https://www.nrc.nl/nieuws/2027/01/01/de-zon-moet-je-erbij-denken-op-de-lijn-groningen-eemshaven-a4944266",
+   "date": "2027-01-01T10:14:38+00:00",
+   "image": "https://images.nrc.nl/M4IRgIoTbEqJoj7Amu_LmJLWwTU=/1280x/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2026/12/24105736/010127WEE_2040010990_1.jpg"
+  },
+  {
+   "source": "NRC",
+   "topic": "nl",
+   "title": "In de strijd voor emancipatie ging radiomaker Lieneke van Schaardenburg (1942-2026) conflict niet uit de weg",
+   "url": "https://www.nrc.nl/nieuws/2027/01/01/in-de-strijd-voor-emancipatie-ging-radiomaker-lieneke-van-schaardenburg-1942-2026-conflict-niet-uit-de-weg-a4942833",
+   "date": "2027-01-01T10:14:00+00:00",
+   "image": "https://images.nrc.nl/JAl_r53X89hB7I44yUth3HMrNf8=/1280x/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2026/12/11103609/181226BIN_2038731597_lieneke.jpg"
+  },
+  {
+   "source": "BBC",
+   "topic": "geo",
+   "title": "More than 40 dead and dozens missing in Kashmir avalanche that buried village",
+   "url": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
+   "date": "2027-01-01T10:06:43+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6a4f/live/93db24b0-05c7-11f2-b462-6bbda1ac84cb.jpg"
+  },
+  {
+   "source": "de Volkskrant",
+   "topic": "nl",
+   "title": "Dit wordt het nieuws van 2027 volgens de verslaggevers van de Volkskrant – en zó kun je je erop voorbereiden",
+   "url": "https://www.volkskrant.nl/nieuws-achtergrond/dit-wordt-het-nieuws-van-2027-volgens-de-verslaggevers-van-de-volkskrant-en-zo-kun-je-je-erop-voorbereiden~b13d9276/",
+   "date": "2027-01-01T10:00:49+00:00",
+   "image": "https://image.volkskrant.nl/281571181/feature-crop/320/320/afbeelding"
+  },
+  {
+   "source": "The Guardian",
+   "topic": "clim",
+   "title": "Nature boys and girls – here’s your chance to get published in the Guardian",
+   "url": "https://www.theguardian.com/environment/2021/aug/27/nature-lovers-guardian-young-country-diary-writers",
+   "date": "2027-01-01T10:00:45+00:00"
+  },
+  {
+   "source": "NRC",
+   "topic": "nl",
+   "title": "Een gelukkig 2027! O ja, het wordt allemaal wel wat duurder",
+   "url": "https://www.nrc.nl/nieuws/2027/01/01/een-gelukkig-2027-o-ja-het-wordt-allemaal-wel-wat-duurder-a4944443",
+   "date": "2027-01-01T10:00:00+00:00",
+   "image": "https://images.nrc.nl/0yCRxor0VkdsA5oVwP21i-svELA=/1280x/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2026/12/28093424/010127ECO_2040154329_1.jpg"
+  },
+  {
+   "source": "NRC",
+   "topic": "nl",
+   "title": "In de herberg voor hongerige geesten is plek voor elk soort gerecht",
+   "url": "https://www.nrc.nl/nieuws/2027/01/01/in-de-herberg-voor-hongerige-geesten-is-plek-voor-elk-soort-gerecht-a4944155",
+   "date": "2027-01-01T10:00:00+00:00",
+   "image": "https://images.nrc.nl/8Z6xv1BjOWdX64yTrksulGIXbeU=/1280x/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2026/12/21150028/020127WEE_2040040476_1.jpg"
+  },
+  {
+   "source": "Wired",
+   "topic": "tech",
+   "title": "How to Start (and Keep) a Healthy Habit (2027)",
+   "url": "https://www.wired.com/story/how-to-start-and-keep-a-healthy-habit/",
+   "date": "2027-01-01T10:00:00+00:00",
+   "image": "https://media.wired.com/photos/6b28c8ad3b7ff4297f78c6ac/master/pass/GettyImages-2282015552.jpg"
+  },
+  {
+   "source": "New Scientist",
+   "topic": "sci",
+   "title": "Why the 2027 total solar eclipse will be especially spectacular",
+   "url": "https://www.newscientist.com/article/2601907-why-the-2027-total-solar-eclipse-will-be-especially-spectacular/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+   "date": "2027-01-01T10:00:00+00:00",
+   "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_322774106.jpg"
+  },
+  {
+   "source": "Al Jazeera",
+   "topic": "geo",
+   "title": "New Year protests erupt in Berlin over house evictions",
+   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/new-year-protests-erupt-in-berlin-over-house-evictions?traffic_source=rss",
+   "date": "2027-01-01T09:57:56+00:00"
+  },
+  {
+   "source": "NU.nl",
+   "topic": "nl",
+   "title": "Nederland wacht koude nieuwjaarsduik: 'Als je te brak bent, denk goed na'",
+   "url": "https://www.nu.nl/binnenland/6421525/nederland-wacht-koude-nieuwjaarsduik-als-je-te-brak-bent-denk-goed-na.html",
+   "date": "2027-01-01T09:52:22+00:00",
+   "image": "https://images.nu.nl/m/9mmxjldagke5_sqr256/1592/0/4000/4000/nederland-wacht-koude-nieuwjaarsduik-als-je-te-brak-bent-denk-goed-na.jpg"
+  },
+  {
+   "source": "NU.nl",
+   "topic": "nl",
+   "title": "WK voetbal, WK atletiek en 'Super WK' wielrennen: dit wordt sportjaar 2027",
+   "url": "https://www.nu.nl/sport-overig/6420598/wk-voetbal-wk-atletiek-en-super-wk-wielrennen-dit-wordt-sportjaar-2027.html",
+   "date": "2027-01-01T09:44:51+00:00",
+   "image": "https://images.nu.nl/m/f1xxvv7aun9k_sqr256/136/0/1078/1078/wk-voetbal-wk-atletiek-en-super-wk-wielrennen-dit-wordt-sportjaar-2027.jpg"
+  },
+  {
+   "source": "Al Jazeera",
+   "topic": "geo",
+   "title": "Groundbreaking law to create ‘smoke-free’ generation in the UK comes into force",
+   "url": "https://www.aljazeera.com/news/2027/1/1/groundbreaking-law-to-create-smoke-free-generation-in-the-uk-comes-into-force?traffic_source=rss",
+   "date": "2027-01-01T09:41:06+00:00"
+  },
+  {
+   "source": "NOS",
+   "topic": "nl",
+   "title": "Jongetje na dagen gered uit sneeuw na lawine in Indiaas dorp Kashmir",
+   "url": "https://nos.nl/l/2646072",
+   "date": "2027-01-01T09:38:49+00:00",
+   "image": "https://images.cdn.nos.nl/7/3/c/h/b/f/wF2TXjJeP9tHBGHs2nZRxb52qQmVFAQeAbjr7MH/8x385x3984x2241-1024x576.webp"
   },
   {
    "source": "NOS",
@@ -221,66 +453,12 @@
    "image": "https://images.nrc.nl/RgMf22YJqEoi00TlG44QaQk_J6Y=/1280x/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2026/12/11093314/121226LEV_2039554307_ouders2.jpg"
   },
   {
-   "source": "The Hindu",
-   "topic": "india",
-   "title": "New Year celebrations LIVE: World welcomes 2027 with hopes and reflection",
-   "url": "https://www.thehindu.com/news/international/new-year-celebrations-across-world-2027/article71876204.ece",
-   "date": "2027-01-01T09:25:47+00:00"
-  },
-  {
-   "source": "The Hindu",
-   "topic": "india",
-   "title": "Dog bite cases surge in Tamil Nadu; Salem district tops the list",
-   "url": "https://www.thehindu.com/news/national/tamil-nadu/dog-bite-cases-surge-in-tamil-nadu-salem-district-tops-the-list/article71877016.ece",
-   "date": "2027-01-01T09:21:48+00:00",
-   "image": "https://th-i.thgim.com/public/incoming/iwcp69/article71879366.ece/alternates/LANDSCAPE_1200/2315_23_3_2026_16_21_56_5_DOGS2_2.JPG"
-  },
-  {
-   "source": "The Hindu",
-   "topic": "india",
-   "title": "Nellore Mayor to give his ₹30,000 monthly salary to sanitation workers for five years",
-   "url": "https://www.thehindu.com/news/national/andhra-pradesh/nellore-mayor-to-give-his-30000-monthly-salary-to-sanitation-workers-for-five-years/article71879629.ece",
-   "date": "2027-01-01T09:21:32+00:00",
-   "image": "https://th-i.thgim.com/public/news/national/andhra-pradesh/x2ecmt/article71879674.ece/alternates/LANDSCAPE_1200/Nellore.jpeg"
-  },
-  {
-   "source": "The Hindu",
-   "topic": "india",
-   "title": "Indian national drowns at Australian beach, family seeks MEA’s help for emergency visas",
-   "url": "https://www.thehindu.com/news/national/indian-national-drowns-at-australian-beach-family-seeks-meas-help-for-emergency-visas/article71879604.ece",
-   "date": "2027-01-01T09:16:58+00:00",
-   "image": "https://th-i.thgim.com/public/news/national/chv8nj/article71879617.ece/alternates/LANDSCAPE_1200/Beach.jpg"
-  },
-  {
-   "source": "The Hindu",
-   "topic": "india",
-   "title": "Neither Govt nor Army present there knew about Gund Gul Sheikh situation for three days: Omar Abdullah",
-   "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/gurez-avalanche-jammu-and-kashmir-chief-minister-omar-abdullah-rescue-operations/article71879349.ece",
-   "date": "2027-01-01T09:16:45+00:00",
-   "image": "https://th-i.thgim.com/public/incoming/nqzv0c/article71879357.ece/alternates/LANDSCAPE_1200/PTI01_01_2027_RPT046A.jpg"
-  },
-  {
-   "source": "The Hindu",
-   "topic": "india",
-   "title": "J&K avalanche LIVE updates: Army airlifts 75 people from avalanche-hit Gurez sector; 107 rescued",
-   "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/jammu-kashmir-bandipora-gurez-avalanche-death-toll-rescue-operations-weather-today-live-updates-january-1-2027/article71878842.ece",
-   "date": "2027-01-01T09:15:20+00:00"
-  },
-  {
-   "source": "The Hindu",
-   "topic": "india",
-   "title": "India, Pakistan exchange list of nuclear installations",
-   "url": "https://www.thehindu.com/news/national/india-pakistan-exchange-list-of-nuclear-installations/article71879648.ece",
-   "date": "2027-01-01T09:11:00+00:00",
-   "image": "https://th-i.thgim.com/public/news/national/2blyhh/article71879658.ece/alternates/LANDSCAPE_1200/IndiaPak.jpg"
-  },
-  {
    "source": "NU.nl",
    "topic": "nl",
-   "title": "Rabobank laat klanten tijdelijk geen spaarrekening openen vanwege cyberdreiging",
-   "url": "https://www.nu.nl/economie/6421523/rabobank-laat-klanten-tijdelijk-geen-spaarrekening-openen-vanwege-cyberdreiging.html",
+   "title": "Rabobank laat klanten nu geen spaarrekening openen vanwege cyberdreiging",
+   "url": "https://www.nu.nl/economie/6421523/rabobank-laat-klanten-nu-geen-spaarrekening-openen-vanwege-cyberdreiging.html",
    "date": "2027-01-01T09:10:21+00:00",
-   "image": "https://images.nu.nl/m/4ifx887alxy6_sqr256/1990/0/4000/4000/rabobank-laat-klanten-tijdelijk-geen-spaarrekening-openen-vanwege-cyberdreiging.jpg"
+   "image": "https://images.nu.nl/m/4ifx887alxy6_sqr256/1990/0/4000/4000/rabobank-laat-klanten-nu-geen-spaarrekening-openen-vanwege-cyberdreiging.jpg"
   },
   {
    "source": "NOS",
@@ -305,14 +483,6 @@
    "url": "https://www.newscientist.com/article/2604780-the-new-scientist-book-clubs-verdict-on-the-age-of-alchemy-a-fantastic-romp-through-chemistry/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
    "date": "2027-01-01T09:00:00+00:00",
    "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI323627044.jpg"
-  },
-  {
-   "source": "de Volkskrant",
-   "topic": "nl",
-   "title": "Live: Minder vuurwerkslachtoffers in ziekenhuizen • Ook Oogziekenhuis meldt minder gewonden",
-   "url": "https://www.volkskrant.nl/binnenland/live-minder-vuurwerkslachtoffers-in-ziekenhuizen-ook-oogziekenhuis-meldt-minder-gewonden~b27d6b010/",
-   "date": "2027-01-01T08:54:00+00:00",
-   "image": "https://image.volkskrant.nl/281735828/feature-crop/320/320/dokter-willem-birkhoff-neemt-op-oudjaarsdag-alvast-voorbereidingen"
   },
   {
    "source": "NOS",
@@ -413,28 +583,12 @@
    "date": "2027-01-01T08:05:30+00:00"
   },
   {
-   "source": "BBC",
-   "topic": "geo",
-   "title": "More than 30 dead and dozens missing in Kashmir avalanche that buried village",
-   "url": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
-   "date": "2027-01-01T07:50:49+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3035/live/1e112a10-0584-11f2-aa76-ddabb8e2293b.jpg"
-  },
-  {
    "source": "NU.nl",
    "topic": "nl",
    "title": "Hooggerechtshof Californië wil niet alle doodstraffen omzetten in levenslang",
    "url": "https://www.nu.nl/buitenland/6421518/hooggerechtshof-californie-wil-niet-alle-doodstraffen-omzetten-in-levenslang.html",
    "date": "2027-01-01T07:48:24+00:00",
    "image": "https://images.nu.nl/m/yexxqs6asp2s_sqr256/359/0/3812/3812/hooggerechtshof-californie-wil-niet-alle-doodstraffen-omzetten-in-levenslang.jpg"
-  },
-  {
-   "source": "BBC",
-   "topic": "geo",
-   "title": "Trump says US working to get stranded Americans out of Cuba",
-   "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
-   "date": "2027-01-01T07:43:07+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ad9a/live/dbf4e3e0-0562-11f2-a92c-210c80b6c0cc.jpg"
   },
   {
    "source": "Mint",
@@ -451,41 +605,6 @@
    "url": "https://www.livemint.com/news/india/99446-crore-scheme-3-5-crore-jobs-pm-modi-to-distribute-71-000-appointment-letters-on-jan-2-check-venues-timings-11798786867584.html",
    "date": "2027-01-01T07:21:28+00:00",
    "image": "https://www.livemint.com/lm-img/img/2027/01/01/1600x900/logo/PTI12-06-2026-000362B-0_1798787919635_lac5_1798787941350_o2JR_3c142f34-8a89-445e-af92-e2dcc6d29ebf_yRHS.jpg"
-  },
-  {
-   "source": "Al Jazeera",
-   "topic": "geo",
-   "title": "Wembanyama makes San Antonio Spurs history in win over Charlotte Hornets",
-   "url": "https://www.aljazeera.com/sports/2027/1/1/victor-wembanyama-san-antonio-spurs-charlotte-hornets-nba-basketball?traffic_source=rss",
-   "date": "2027-01-01T07:19:03+00:00"
-  },
-  {
-   "source": "Al Jazeera",
-   "topic": "geo",
-   "title": "Eisenkot is carrying on Netanyahu’s settlement project",
-   "url": "https://www.aljazeera.com/opinions/2027/1/1/eisenkot-is-carrying-on-netanyahus-settlement-project?traffic_source=rss",
-   "date": "2027-01-01T07:10:41+00:00"
-  },
-  {
-   "source": "Al Jazeera",
-   "topic": "geo",
-   "title": "As Sudan war shifts to Ethiopian border, fears of a wider conflict mount",
-   "url": "https://www.aljazeera.com/news/2027/1/1/as-sudan-war-shifts-to-ethiopian-border-fears-of-a-wider-conflict-mount?traffic_source=rss",
-   "date": "2027-01-01T07:10:27+00:00"
-  },
-  {
-   "source": "Al Jazeera",
-   "topic": "geo",
-   "title": "Nigerian capital welcomes 2027 with first New Year fireworks",
-   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/nigerian-capital-welcomes-2027-with-first-new-year-fireworks?traffic_source=rss",
-   "date": "2027-01-01T07:08:24+00:00"
-  },
-  {
-   "source": "The Guardian",
-   "topic": "clim",
-   "title": "Could we fix the climate crisis by 2050? This is what it would take",
-   "url": "https://www.theguardian.com/environment/2027/jan/01/could-we-fix-the-climate-crisis-by-2050-what-it-would-take",
-   "date": "2027-01-01T07:00:13+00:00"
   },
   {
    "source": "Mint",
@@ -519,28 +638,12 @@
    "date": "2027-01-01T06:10:00+00:00"
   },
   {
-   "source": "de Volkskrant",
-   "topic": "nl",
-   "title": "Eerste ‘vuurwerkvrije’ jaarwisseling: nog steeds veel vuurwerk, noodbevelen, arrestaties en ME-charges, maar minder dan voorheen",
-   "url": "https://www.volkskrant.nl/binnenland/eerste-vuurwerkvrije-jaarwisseling-nog-steeds-veel-vuurwerk-noodbevelen-arrestaties-en-me-charges-maar-minder-dan-voorheen~b3545da8/",
-   "date": "2027-01-01T06:05:00+00:00",
-   "image": "https://image.volkskrant.nl/281738158/feature-crop/320/320/afbeelding"
-  },
-  {
    "source": "NOS",
    "topic": "nl",
    "title": "Wekdienst 1/1: Het nieuwe jaar is begonnen • Nieuwjaarsbrand Zwitserland wordt herdacht",
    "url": "https://nos.nl/l/2646055",
    "date": "2027-01-01T06:04:46+00:00",
    "image": "https://images.cdn.nos.nl/3/F/B/8/y/i/zpy5CpT97657hr3ZfWfGtKAdGrwFiuc8ZLuVfVn/0x0x1920x1080-1024x576.webp"
-  },
-  {
-   "source": "NU.nl",
-   "topic": "nl",
-   "title": "Jaar begint ondanks verbod met veel vuurwerk en belaagde hulpdiensten",
-   "url": "https://www.nu.nl/binnenland/6421513/jaar-begint-ondanks-verbod-met-veel-vuurwerk-en-belaagde-hulpdiensten.html",
-   "date": "2027-01-01T06:04:20+00:00",
-   "image": "https://images.nu.nl/m/91jxw35az66u_sqr256/0/0/3001/3001/jaar-begint-ondanks-verbod-met-veel-vuurwerk-en-belaagde-hulpdiensten.jpg"
   },
   {
    "source": "Wired",
@@ -591,22 +694,6 @@
    "image": "https://media.wired.com/photos/67b63b9c2c751893c256c1e8/master/pass/WIRED-Coupons-R2_13.png"
   },
   {
-   "source": "Wired",
-   "topic": "tech",
-   "title": "Google Workspace Promo Codes: 14% Off for January 2027",
-   "url": "https://www.wired.com/story/google-workspace-promo-code/",
-   "date": "2027-01-01T06:00:00+00:00",
-   "image": "https://media.wired.com/photos/67b63b967f8fc45af4896200/master/pass/WIRED-Coupons-R2_7.png"
-  },
-  {
-   "source": "Wired",
-   "topic": "tech",
-   "title": "Paramount+ Coupon Codes and Deals for January 2027",
-   "url": "https://www.wired.com/story/paramount-plus-coupon-code/",
-   "date": "2027-01-01T06:00:00+00:00",
-   "image": "https://media.wired.com/photos/67b63b985c0507c1bb18ab66/master/pass/WIRED-Coupons-R2_14.png"
-  },
-  {
    "source": "DW",
    "topic": "geo",
    "title": "Turkey: LGBTQ+ community under pressure expects worse in 2027",
@@ -641,6 +728,14 @@
    "title": "The strongest El Niño in decades is set to push up shipping and food prices in 2027",
    "url": "https://www.cnbc.com/2027/01/01/el-nino-shipping-costs-food-prices-2027.html",
    "date": "2027-01-01T05:01:01+00:00"
+  },
+  {
+   "source": "Financial Times",
+   "topic": "fin",
+   "title": "Big economies set to withstand AI jobs disruption in 2027, FT poll finds",
+   "url": "https://www.ft.com/content/be786d1e-2ac9-4f7f-a899-f5fbe545ae13?syn-25a6b1a6=1",
+   "date": "2027-01-01T05:00:19+00:00",
+   "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F92a28c51-4f97-46c9-b81c-7f500683f212.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down"
   },
   {
    "source": "Financial Times",
@@ -723,14 +818,6 @@
    "image": "https://images.nrc.nl/eMDATulQv5IT1_XDgK9j9Kgqoko=/1280x/filters:no_upscale()/s3/static.nrc.nl/taxonomy/6c04cea-Haagse%2520Zaken%2520-%2520Banner_2.jpg"
   },
   {
-   "source": "NRC",
-   "topic": "nl",
-   "title": "Legaal knallen in Duitsland, vuurwerktoeristen gaan de grens over",
-   "url": "https://www.nrc.nl/nieuws/2027/01/01/legaal-knallen-in-duitsland-vuurwerktoeristen-gaan-de-grens-over-a4945012",
-   "date": "2027-01-01T04:21:45+00:00",
-   "image": "https://images.nrc.nl/wdSohPYifML8EnF0Z__A33zjKWc=/1280x/filters:no_upscale()/s3/static.nrc.nl/hpe/47d174c-010127BIN_2040355461_4.jpg"
-  },
-  {
    "source": "BBC",
    "topic": "geo",
    "title": "Trump raises US auto tariffs on Canada in trade war escalation",
@@ -747,30 +834,6 @@
    "image": "https://images.nrc.nl/iiJAi7cl04A4-tLnlDmB7uak3aw=/1280x/filters:no_upscale()/s3/static.nrc.nl/taxonomy/93d656f-NRC%2520Vandaag_Item.jpg"
   },
   {
-   "source": "Mint",
-   "topic": "india",
-   "title": "New Year's Eve 2026: Swiggy gets 1.87 lakh cake orders, Instamart sees  ₹1.02 lakh gold coin purchase",
-   "url": "https://www.livemint.com/news/trends/new-years-eve-2026-swiggy-gets-1-87-lakh-cake-orders-instamart-sees-1-02-lakh-gold-coin-purchase-11798775196513.html",
-   "date": "2027-01-01T03:56:13+00:00",
-   "image": "https://www.livemint.com/lm-img/img/2027/01/01/1600x900/logo/b9a0671a-10f8-4dd8-a3f1-c6e23111a6ca_1798775634043_9l9u_1798775642400_i5Qy_ebc490f1-c1f6-4ee3-95d4-2f2ff659d0d7_1fAP.png"
-  },
-  {
-   "source": "Financial Times",
-   "topic": "fin",
-   "title": "Trump to hit Canadian cars with 35% tariff in escalation of trade war",
-   "url": "https://www.ft.com/content/84a0eb67-c37c-427c-9ffa-6889de124063?syn-25a6b1a6=1",
-   "date": "2027-01-01T03:19:36+00:00",
-   "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F84b33b09-1057-4b50-9e0f-afcd32fc0da0.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down"
-  },
-  {
-   "source": "NOS",
-   "topic": "nl",
-   "title": "Nachtelijke herdenking in Crans-Montana, jaar na fatale cafébrand",
-   "url": "https://nos.nl/l/2646049",
-   "date": "2027-01-01T02:58:03+00:00",
-   "image": "https://images.cdn.nos.nl/8/C/H/y/3/t/LMUe3zJjFrFfVF6hW6YVqL2PnhxepHU4VzLmVjr/1x313x3008x1692-1024x576.webp"
-  },
-  {
    "source": "Financial Times",
    "topic": "fin",
    "title": "Trump says ‘nothing imminent’ on Iran",
@@ -785,14 +848,6 @@
    "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
    "date": "2027-01-01T02:52:11+00:00",
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/303b/live/2bbd8e30-058c-11f2-a436-3fab1bbd7ef8.jpg"
-  },
-  {
-   "source": "de Volkskrant",
-   "topic": "nl",
-   "title": "Nooit ging er zo weinig de lucht in boven IJburg. ‘Dat verbod maakt het veel gezelliger. Ik vind het weer helemaal leuk’",
-   "url": "https://www.volkskrant.nl/binnenland/er-gaat-heus-nog-wel-wat-de-lucht-in-boven-ijburg-maar-nooit-was-het-zo-weinig-dat-verbod-maakt-het-veel-gezelliger-ik-vind-het-weer-helemaal-leuk~b10c88b0/",
-   "date": "2027-01-01T02:31:00+00:00",
-   "image": "https://image.volkskrant.nl/281742668/feature-crop/320/320/afbeelding"
   },
   {
    "source": "NRC",
@@ -816,38 +871,6 @@
    "title": "Trump seeks use of 1950s anti-communist law to target supporters of Cuban government",
    "url": "https://www.theguardian.com/us-news/2026/dec/31/trump-cuba-communist-law",
    "date": "2027-01-01T01:02:27+00:00"
-  },
-  {
-   "source": "NU.nl",
-   "topic": "nl",
-   "title": "In beeld | Zo verliep de jaarwisseling in Nederland en andere landen",
-   "url": "https://www.nu.nl/jaarwisseling/6421512/zo-verliep-de-jaarwisseling-in-nederland-en-andere-landen.html",
-   "date": "2027-01-01T00:52:12+00:00",
-   "image": "https://images.nu.nl/m/48sxbncaaqj0_sqr256/721/0/3739/3739/zo-verliep-de-jaarwisseling-in-nederland-en-andere-landen.jpg"
-  },
-  {
-   "source": "NRC",
-   "topic": "nl",
-   "title": "Briljant",
-   "url": "https://www.nrc.nl/puzzels/briljant/2027/01/01/",
-   "date": "2027-01-01T00:00:03+00:00",
-   "image": "https://images.nrc.nl/uhxyhJdbLS1dj1FcI7cxE81DOJ4=/1280x/filters:no_upscale():format(jpeg):fill(f8f8f8,true)/s3/static.nrc.nl/taxonomy/93ebd15-Briljant%2520-%2520Item.png"
-  },
-  {
-   "source": "NRC",
-   "topic": "nl",
-   "title": "Aan Zet",
-   "url": "https://www.nrc.nl/puzzels/aan-zet/2027/01/01/",
-   "date": "2027-01-01T00:00:03+00:00",
-   "image": "https://images.nrc.nl/v5zDYWrW96rAB71juapxxPoH6ME=/1280x/filters:no_upscale():format(jpeg):fill(f8f8f8,true)/s3/static.nrc.nl/taxonomy/06b57cb-AanZet_itemafbeelding.png"
-  },
-  {
-   "source": "NRC",
-   "topic": "nl",
-   "title": "Koprol",
-   "url": "https://www.nrc.nl/puzzels/koprol/2027/01/01/",
-   "date": "2027-01-01T00:00:03+00:00",
-   "image": "https://images.nrc.nl/3vFoaQmbIh0E67D2OlQ5XlxvRVk=/1280x/filters:no_upscale():format(jpeg):fill(f8f8f8,true)/s3/static.nrc.nl/taxonomy/81f2d02-Koprol_itemafbeelding.png"
   },
   {
    "source": "de Volkskrant",
@@ -879,27 +902,11 @@
    "date": "2026-12-31T23:20:27+00:00"
   },
   {
-   "source": "de Volkskrant",
-   "topic": "nl",
-   "title": "Een geraffineerde mix van maatschappijkritiek en wat plattere grappen: de oudejaarsformule van Claudia de Breij werkt",
-   "url": "https://www.volkskrant.nl/theater/een-geraffineerde-mix-van-maatschappijkritiek-en-wat-plattere-grappen-de-oudejaarsformule-van-claudia-de-breij-werkt~bc3db2e6/",
-   "date": "2026-12-31T23:01:12+00:00",
-   "image": "https://image.volkskrant.nl/281712440/feature-crop/320/320/afbeelding"
-  },
-  {
    "source": "The Guardian",
    "topic": "clim",
    "title": "Trump names EPA chief Lee Zeldin as acting US ambassador to UN",
    "url": "https://www.theguardian.com/us-news/2026/dec/31/trump-lee-zeldin-united-nations",
    "date": "2026-12-31T22:48:10+00:00"
-  },
-  {
-   "source": "NOS",
-   "topic": "nl",
-   "title": "Vuurwerkdode in Oldenzaal bij eerste jaarwisseling met vuurwerkverbod",
-   "url": "https://nos.nl/l/2646035",
-   "date": "2026-12-31T21:30:28+00:00",
-   "image": "https://images.cdn.nos.nl/7/E/L/u/k/r/3rHnPidEparZAQRrUKdv7hVVHtWS9hczcPFwkSg/1044x195x2304x1296-1024x576.webp"
   },
   {
    "source": "CNBC",
@@ -1007,13 +1014,6 @@
    "date": "2026-12-31T17:03:21+00:00"
   },
   {
-   "source": "CNBC",
-   "topic": "fin",
-   "title": "Energy investing outlook for 2027: Four themes to watch",
-   "url": "https://www.cnbc.com/2026/12/31/energy-investing-outlook-for-2027-four-themes-to-watch.html",
-   "date": "2026-12-31T17:02:05+00:00"
-  },
-  {
    "source": "DW",
    "topic": "geo",
    "title": "US: Trump signs aviation safety bill after deadly midair collision",
@@ -1081,6 +1081,14 @@
    "url": "https://nos.nl/l/2645994",
    "date": "2026-12-31T12:51:50+00:00",
    "image": "https://images.cdn.nos.nl/5/p/g/o/F/W/biSHtrXaBA9kEVcKwsGFjsn2642iNv3W6imMW7/0x417x4000x2250-1024x576.webp"
+  },
+  {
+   "source": "de Volkskrant",
+   "topic": "nl",
+   "title": "9-jarig Roma-meisje doodgeschoten in Hongarije, premier zinspeelt op racistisch motief",
+   "url": "https://www.volkskrant.nl/buitenland/9-jarig-roma-meisje-doodgeschoten-in-hongarije-premier-zinspeelt-op-racistisch-motief~b5c41fb4/",
+   "date": "2026-12-31T12:19:08+00:00",
+   "image": "https://image.volkskrant.nl/281732080/feature-crop/320/320/afbeelding"
   },
   {
    "source": "Ars Technica",
@@ -1369,14 +1377,6 @@
    "url": "https://nos.nl/l/2645833",
    "date": "2026-12-30T08:28:07+00:00",
    "image": "https://images.cdn.nos.nl/7/E/u/9/B/F/q6iHKeswMQW6nFPKooBZ2dYjcyf29XjbLxr6Z8R/304x800x2656x1494-1024x576.webp"
-  },
-  {
-   "source": "New Scientist",
-   "topic": "sci",
-   "title": "AI super-hackers will make masses of small attacks possible in 2027",
-   "url": "https://www.newscientist.com/article/2595175-ai-superhackers-will-make-masses-of-small-attacks-possible-in-2027/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-   "date": "2026-12-30T07:00:00+00:00",
-   "image": "https://www.newscientist.com/wp-content/uploads/2026/10/SEI_317861278.jpg"
   },
   {
    "source": "NOS",
